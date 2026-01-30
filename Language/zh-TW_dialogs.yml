@@ -1,0 +1,66 @@
+# 在這裡您可以編輯所有對話框
+#
+# 如果您遇到任何問題或有疑問：
+# Discord: https://discord.incredibleplugins.com
+#
+# Wiki: https://wiki.incredibleplugins.com/general/locale-and-config/dialogs
+
+dialogs:
+  input:
+    title: 輸入
+    inputs:
+      text:
+        label: 文本
+      player:
+        label: 玩家
+    buttons:
+      confirm:
+        label: '&a確認'
+        tooltip: 點擊此處確認您的輸入。
+      discard:
+        label: '&c放棄'
+        tooltip: 點擊放棄您的輸入。
+  land_create:
+    title: 創建新領地
+    inputs:
+      name:
+        label: 名稱
+      tag:
+        label: 標籤
+    bodies:
+      info:
+        text: 創建此領地將花費您 &4{cost}&r。如果空間足夠，將為您的新領地佔領 &3{chunks}&r 個區塊。
+      tag:
+        text: 標籤是您領地名稱的簡寫版本。
+        item:
+          material: NAME_TAG
+          hide-tooltip: true
+    buttons:
+      confirm:
+        label: '&a創建'
+        tooltip: 點擊此處創建一個新領地。
+      discard:
+        label: '&c放棄'
+        tooltip: 點擊放棄創建領地。
+  nation_create:
+    title: 創建新國家
+    inputs:
+      name:
+        label: 名稱
+      tag:
+        label: 標籤
+    bodies:
+      info:
+        text: 創建此國家將花費您 &4{cost}&r。
+      tag:
+        text: 標籤是您國家名稱的簡寫版本。
+        item:
+          material: NAME_TAG
+          hide-tooltip: true
+    buttons:
+      confirm:
+        label: '&a創建'
+        tooltip: 點擊此處創建一個新國家。
+      discard:
+        label: '&c放棄'
+        tooltip: 點擊放棄創建國家。

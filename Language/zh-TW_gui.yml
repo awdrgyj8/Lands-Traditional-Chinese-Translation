@@ -1,0 +1,3634 @@
+# 在這裡您可以編輯所有 GUI 選單
+#
+# 如果您遇到任何問題或有疑問：
+# Discord: https://discord.incredibleplugins.com
+#
+# Wiki: https://wiki.incredibleplugins.com/general/menus/gui-menus
+
+general:
+  all: '&a全部'
+  previous: '&8上一頁'
+  nation:
+    role:
+      capital: '&4&l首都'
+      land: '&2&l領地'
+    managed:
+      nation: '&c由國家管理'
+      land: '&c由領地管理'
+  inbox-filter:
+    general: 常規
+    members: '&e成員 ☺'
+    war: '&4戰爭 ⚔'
+    economy: '&c經濟 $'
+    relations: '&a外交關係'
+    posts: '&7公告'
+    storage: '&7倉庫'
+  wYes: '&a是'
+  search-by:
+    name: 名稱
+    tag: 標籤
+  war:
+    defenders: '&a防守方'
+    name:
+      nation: '&9國家 '
+      land: '&2領地 '
+    attackers: '&c進攻方'
+  value:
+    none: '&c無'
+    unlimited: '&a無限制'
+  enabled: '&a已啟用'
+  offline: '&c離線'
+  never: 從不
+  rentables:
+    cost: '&c成本'
+    price_blocks_ratio: '&a價格-方塊 比率'
+    size: '&e大小'
+    buy: '&a購買'
+    rent: '&e租賃'
+    rental: '&e租賃'
+    sell: '&a出售'
+  top:
+    sorting:
+      balance: 餘額
+      ratio-kd: 擊殺/死亡 (K/D)
+      level: 等級
+      chunks: 區塊數
+      members: 成員數
+      ratio-wl: 勝/敗 (W/L)
+  now: '&a現在'
+  wNo: '&c否'
+  disabled: '&c已禁用'
+  directions:
+    north: 北
+    east: 東
+    south: 南
+    west: 西
+
+physical:
+  selection:
+    lore:
+    - '&7使用此工具來建立選區。'
+    - '&7選區可用於：'
+    - ' &8• &e/claim (佔領)'
+    - ' &8• &e/unclaim (取消佔領)'
+    - ' &8• &e/assign (分配區域)'
+    name: '&2&l選區工具'
+    material: GOLDEN_HOE
+  capture_flag:
+    lore:
+    - '&7在戰爭期間將此旗幟'
+    - '&7放置在敵方領地以進行佔領。'
+    name: '&2&l佔領旗幟'
+    material: BEACON
+  currency:
+    name: ''
+    material: GOLD_INGOT
+  claim_block_radius:
+    lore:
+    - '&7您可以通過在野外放置此方塊'
+    - '&7來佔領周圍半徑內的區塊。'
+    - ''
+    - ' &8• &7擁有者：&3 {owner}'
+    - ' &8• &7半徑：&3 {radius} &8(&3= {chunks} 個區塊&8)'
+    name: '&2&l半徑佔領方塊'
+    material: GRASS_BLOCK
+  claim_block:
+    lore:
+    - '&7您可以通過在野外放置此方塊'
+    - '&7來佔領一個區塊。'
+    - ''
+    - ' &8• &7擁有者：&3 {owner}'
+    name: '&2&l佔領方塊'
+    material: GRASS_BLOCK
+  info:
+    lore:
+    - '&7使用此工具來獲取您所指'
+    - '&7領地的相關資訊。'
+    name: '&2&l資訊工具'
+    material: FEATHER
+  camp:
+    lore:
+    - '&7放置此物品以建立一個臨時營地，'
+    - '&7該營地將在 &5{time}&7 後被刪除。'
+    - ' &8• &7半徑：&3 {radius}'
+    - ' &8• &7營地無法擴張。'
+    name: '&2&l營地'
+    material: CAMPFIRE
+  main_block:
+    material: BELL
+
+common:
+  items:
+    default:
+      child_failure_message:
+        name: '&4&l失敗'
+        lore:
+        - '{message}'
+      child_success_message:
+        name: '&a&l成功'
+        lore:
+        - '{message}'
+      child_failure_teleport:
+        name: '&4&l傳送失敗'
+        lore:
+        - '&7傳送失敗，原因如下：'
+        - '&7{result}'
+      child_failure_player_trusted:
+        lore:
+        - '&7您已經是該領地的成員了。'
+        name: '&4&l已受信任'
+      child_failure_land_max-members:
+        lore:
+        - '&c您無法成為領地 &4{object}&c 的受信任成員。'
+        - ' &8• &7他們已達到成員數量上限。'
+        name: '&4&l成員已滿'
+      child_failure_permission:
+        lore:
+        - '&c您沒有權限執行此操作。'
+        name: '&4&l權限不足'
+      child_failure_teleport_enter:
+        lore:
+        - '&c您不被允許進入'
+        - '&c目的地所在的區域。'
+        - ' &8• &7領地擁有者可以給予您的'
+        - '   &7身份組相應的權限。'
+        name: '&4&l禁止進入'
+      child_failure_player_banned:
+        lore:
+        - '&c您無法加入此領地，'
+        - '&c因為您已被封禁。'
+        name: '&4&l您已被封禁'
+      refresh_page_previous:
+        lore:
+        - '&8✖ &7當前：{current} / {pages}'
+        name: '&c&l上一頁'
+        material: ARROW
+        slots: 38
+      child_failure_no-item:
+        lore:
+        - '&7您需要將庫存中的物品'
+        - '&7拖曳到此處。'
+        name: '&4&l游標處無物品'
+      child_failure_spawn_cooldown:
+        lore:
+        - '&c您必須再等待 &4{time}'
+        - '&c才能再次傳送到任何'
+        - '&c領地傳送點。'
+        name: '&4&l冷卻中'
+      child_failure_teleport_unsafe:
+        name: '&4&l不安全'
+        lore:
+        - '&c無法傳送到此目的地，'
+        - '&c因為該位置不安全。'
+      back:
+        lore:
+        - '&8✖ &7返回至'
+        - '   &7{back}。'
+        name: '&c&l返回'
+        material: RED_STAINED_GLASS_PANE
+        slots: 37
+      refresh_page_next:
+        lore:
+        - '&8✖ &7當前：{current} / {pages}'
+        name: '&a&l下一頁'
+        material: ARROW
+        slots: 44
+      child_failure_cost:
+        lore:
+        - '&7您需要 &c{cost} &7才能執行此操作。'
+        name: '&4&l餘額不足'
+      child_failure_spawn_cost:
+        lore:
+        - '&7您需要 &c{cost} &7來支付'
+        - '&7傳送費用。'
+        name: '&4&l餘額不足'
+      child_failure_noaccess_owner:
+        name: '&4&l不允許'
+        lore:
+        - '&7只有 {object} &7的擁有者可以這樣做。'
+      child_failure_spawn_teleport:
+        lore:
+        - '&c您不被允許傳送到'
+        - '&c這個特定的領地傳送點。'
+        - ' &8• &7領地擁有者可以給予您的'
+        - '   &7身份組相應的權限。'
+        name: '&4&l禁止傳送'
+      child_failure_spawn_war:
+        lore:
+        - '&c您目前無法傳送到'
+        - '&c這個特定的領地傳送點。'
+        - ' &8• &7他們目前正處於戰爭中，'
+        - '   &7戰爭將在 &5{time} &7後結束。'
+        name: '&4&l戰爭進行中'
+      child_failure_player_own-land:
+        lore:
+        - '&c身為領地擁有者，'
+        - '&c您無法加入其他領地。'
+        - ' &8• &7您必須先刪除您的領地：'
+        - '   &3/lands delete'
+        name: '&4&l您擁有一個領地'
+      child_failure_current-war:
+        lore:
+        - '&7只要 {object} &7正在參與戰爭，'
+        - '&7您就無法執行此操作。'
+        name: '&4&l目前處於戰爭中'
+      child_failure_membership-request_not-looking:
+        lore:
+        - '&c此領地目前不招收'
+        - '&c新成員。'
+        name: '&4&l不招收成員'
+      child_failure_page_previous:
+        name: '&4&l沒有上一頁'
+      child_success_player_trusted:
+        lore:
+        - '&7領地 &2{land} &7自動'
+        - '&7接受了您的請求。'
+        - ' &8• &7離開領地：'
+        - '   &e/lands leave'
+        name: '&a您現在已成為信任成員'
+      child_failure_page_next:
+        name: '&4&l沒有下一頁'
+      child_success_membership-request_revoked:
+        lore:
+        - '&7成功撤銷您的'
+        - '&7成員資格申請。'
+        name: '&c成員申請已撤銷'
+      child_failure_noaccess:
+        lore:
+        - '&c您不被允許執行此操作。'
+        - ' &8• &7{object} &7的擁有者可以給予您的'
+        - '   &7身份組相應的權限。'
+        - '   &7權限標誌：{flag}'
+        name: '&4&l不允許'
+      child_success_membership-request_sent:
+        lore:
+        - '&7他們現在可以接受您的成員資格'
+        - '&7申請了。'
+        name: '&a已發送成員申請'
+      child_failure_spawn_none:
+        lore:
+        - '&c此領地尚未設置傳送點。'
+        - ' &8• &7設置傳送點：'
+        - '   &e/lands setspawn'
+        name: '&4&l無傳送點'
+      child_failure_player_max-lands:
+        lore:
+        - '&c您無法再加入更多領地。'
+        - ' &8• &7您已達到同時加入'
+        - '   &7領地的最大數量限制。'
+        name: '&4&l領地數量已達上限'
+      category:
+        lore:
+        - '&8✖ &7更改領地的類別。'
+        - '  &8• &7其他人可以在 &3/lands list &7選單中'
+        - '    &7通過此類別篩選您的領地。'
+        name: '&6&l類別：{category}'
+        material: BOOKSHELF
+        slots: 40
+      category_members:
+        lore:
+        - '&8✖ &7更改領地的類別。'
+        - '  &8• &7其他人可以在 &3/lands list &7選單中'
+        - '    &7通過此類別篩選您的領地。'
+        - ''
+        - '  &8• &7只要您的領地類別設置為：'
+        - '    &7{looking}'
+        - '    &7其他人就可以在 &3/lands list'
+        - '    &7選單中申請加入此領地。'
+        name: '&6&l類別：{category}'
+        material: BOOKSHELF
+        slots: 40
+      child_failure_global-action:
+        name: '&4&l已啟用顯示所有區域'
+        lore:
+        - '&c如果您正在查看所有區域的條目，'
+        - '&c則無法禁用此功能。&7啟用 "&6&l僅查看區域&7"'
+        - '&7來更改此設置。'
+      war_attackers:
+        lore:
+        - '&8✖ &7查看所有進攻方領地。'
+        - '   &7玩家：{players}'
+        - ''
+        - '&6&l進度'
+        - ' &8• &7佔領數：{cap}'
+        - ' &8• &7擊殺數：{kills}'
+        - '   &3= {points} / {towin} &7獲勝積分'
+        - '   {bar}'
+        name: '&c&l進攻方 {object}'
+      war_defenders:
+        lore:
+        - '&8✖ &7查看所有防守方領地。'
+        - '   &7玩家：{players}'
+        - ''
+        - '&6&l進度'
+        - ' &8• &7佔領數：{cap}'
+        - ' &8• &7擊殺數：{kills}'
+        - '   &3= {points} / {towin} &7獲勝積分'
+        - '   {bar}'
+        name: '&a&l防守方 {object}'
+      war_points:
+        lore:
+        - '&7一個隊伍需要 &3{points} &7點數才能獲勝。'
+        - ' &8• &7擊殺：&3{p_kill} 點'
+        - ' &8• &7佔領：&3{p_cap} 點'
+        - '    &8• &7要佔領敵方區域，請在其內部'
+        - '      &7放置一面佔領旗幟。您可以在'
+        - '      &7此選單中查看其合成配方。'
+        - ''
+        - ' &8• &7如果沒有隊伍達到 {points} 點，戰爭'
+        - '   &7將在 &5{time} &7後超時結束。'
+        name: '&6&l點數分配'
+      child_failure_nation_none:
+        lore:
+        - '&c此身份組將部分由'
+        - '&c您未來可能加入的國家管理。'
+        - ' &8• &7您目前不屬於任何國家。'
+        name: '&4&l身份組由國家管理'
+      object_name:
+        lore:
+        - '&8✖ &7設置新名稱。'
+        - '    &8• &7&l當前：&7{name}'
+        name: '&6&l名稱'
+        material: PAPER
+      object_tag:
+        lore:
+        - '&8✖ &7設置新標籤。它是名稱的'
+        - '   &7簡短版本。'
+        - '    &8• &7&l當前：&7{tag}'
+        - ''
+        - '&8✖ &3丟棄'
+        - '   &7移除標籤。'
+        name: '&6&l標籤'
+        material: NAME_TAG
+      object_icon:
+        lore:
+        - '&8✖ &7將物品拖曳到此處以更改'
+        - '   &7圖標。'
+        - '&8✖ &3丟棄'
+        - '   &7重置為默認值。'
+        name: '&6&l圖標'
+        material: INHERIT
+      placeholder_1:
+        material: GRAY_STAINED_GLASS_PANE
+        hide-tooltip: true
+        slots: 1-45
+  size: 45
+  entries: 10-36
+  auto-correct: true
+gui:
+  area_various:
+    title: '&8雜項設定'
+    items:
+      default:
+        child_no-item:
+          lore:
+          - '&7您的主手必須持有'
+          - '&7一個物品。'
+          name: '&4&l手中無物品'
+        name:
+          lore:
+          - '&8✖ &7重新命名此區域。'
+          - '   &7當前：{name}'
+          name: '&6&l名稱'
+          material: NAME_TAG
+          slots: 20
+        icon:
+          lore:
+          - '&8✖ &7將物品拖曳到此處以更改圖標。'
+          - '    &8• &7這有助於您在區域選單中'
+          - '      &7識別此區域。'
+          name: '&6&l圖標'
+          material: INHERIT
+          slots: 26
+        description:
+          lore:
+          - '&8✖ &7更改此區域的描述。'
+          - '   &8• &7&l當前：'
+          - '     {description}'
+          name: '&6&l描述'
+          material: OAK_SIGN
+          slots: 23
+  role:
+    title: '&8{role}'
+    items:
+      default:
+        taxes_never:
+          lore:
+          - '&7此身份組無法更改此設置。'
+          name: '&6&l此身份組無需繳稅'
+          material: GOLD_INGOT
+          slots: 15
+        settings:
+          lore:
+          - '&8✖ &7切換動作權限，如破壞方塊、'
+          - '   &7開啟容器等。'
+          name: '&6&l動作權限'
+          material: IRON_PICKAXE
+          slots: 29
+        apply:
+          lore:
+          - '&8✖ &7是否應將此身份組（包含'
+          - '   &7其成員和權限）添加到新創建的區域？'
+          name: '&6&l添加到新區域：{apply}'
+          material: OAK_FENCE
+          slots: 14
+        members_ally:
+          lore:
+          - '&7所有未受信任且屬於'
+          - '&7盟友領地的玩家，都被分配此身份組。'
+          name: '&6&l身份組成員'
+          material: skin:e8b8c6a46d87cf86a55df214cf84bf45cca25edb9a676e96364dd6a6eea235b3
+          slots: 11
+        icon:
+          lore:
+          - '&8✖ &7將物品拖曳到此處以更改'
+          - '   &7身份組圖標。'
+          - '&8✖ &3丟棄'
+          - '   &7重置為默認值。'
+          name: '&6&l圖標'
+          material: INHERIT
+          slots: 13
+        taxes:
+          lore:
+          - '&8✖ &7此身份組的成員是否應'
+          - '   &7繳納稅款？'
+          - '   &8• &7領地將在 &5{time}&7 後收到'
+          - '     &7來自此身份組和區域的 &c{taxes} &7稅款。'
+          name: '&6&l繳納稅款：{current}'
+          material: GOLD_INGOT
+          slots: 15
+        apply_always:
+          lore:
+          - '&7此身份組（包含其成員和權限）'
+          - '&7總是會被添加到新創建的區域。'
+          - '&7此身份組無法切換此選項。'
+          name: '&6&l將身份組添加到新區域'
+          material: OAK_FENCE
+          slots: 14
+        members_visitor:
+          lore:
+          - '&7所有未受信任的玩家'
+          - '&7都被分配此身份組。'
+          name: '&6&l身份組成員'
+          material: skin:e8b8c6a46d87cf86a55df214cf84bf45cca25edb9a676e96364dd6a6eea235b3
+          slots: 11
+        child_failure_priority:
+          lore:
+          - '&c您不被允許編輯'
+          - '&c此身份組的設置。'
+          - ' &8• &7它的優先級高於您，'
+          - '   &7或者您是此身份組的成員。'
+          name: '&4&l身份組優先級'
+        members_nation:
+          lore:
+          - '&7所有未受信任且屬於'
+          - '&7您國家的玩家，都被分配此身份組。'
+          name: '&6&l身份組成員'
+          material: skin:e8b8c6a46d87cf86a55df214cf84bf45cca25edb9a676e96364dd6a6eea235b3
+          slots: 11
+        child_failure_access:
+          lore:
+          - '&c您不被允許編輯'
+          - '&c此區域中的身份組。'
+          - ' &8• &7領地擁有者可以給予您的'
+          - '   &7身份組相應的權限。'
+          name: '&4&l不允許'
+        management:
+          lore:
+          - '&8✖ &7切換管理權限，如'
+          - '   &7信任玩家、佔領土地等。'
+          name: '&6&l管理權限'
+          material: GOLD_INGOT
+          slots: 30
+        members:
+          lore:
+          - '&8✖ &7查看所有身份組成員。'
+          name: '&6&l身份組成員'
+          material: skin:e8b8c6a46d87cf86a55df214cf84bf45cca25edb9a676e96364dd6a6eea235b3
+          slots: 11
+        name:
+          lore:
+          - '&8✖ &7重新命名此身份組。'
+          - '   &7當前：{name}'
+          name: '&6&l重新命名'
+          material: NAME_TAG
+          slots: 12
+        child_failure_nation:
+          lore:
+          - '&c此身份組部分由'
+          - '&c您的國家管理。'
+          - ' &8• &7只有國家首都才能更改'
+          - '   &7此設置：&e/nations menu'
+          name: '&4&l身份組由國家管理'
+  list_nation_effects:
+    title: '&8增益效果'
+    items:
+      default:
+        child_failure_max:
+          lore:
+          - '&c您的國家已達到'
+          - '&c同時啟用 &4{max} &c個效果的最大數量。'
+          - ' &8• &7您可以通過達到更高的等級'
+          - '   &7來同時啟用更多效果。'
+          name: '&4&l達到最大數量'
+        child_failure_locked:
+          lore:
+          - '&7您的國家需要達到'
+          - '&3{level} &7級才能'
+          - '&7啟用此效果。'
+          name: '&4&l等級過低'
+        entry_object:
+          lore:
+          - '&8✖ &7是否應在您的國家領地內'
+          - '   &7啟用此效果？'
+          name: '&6&l{effect}：{active}'
+          material: POTION
+        entry_object_locked:
+          lore:
+          - '&7解鎖等級：{level}'
+          name: '&6&l{effect}'
+          material: POTION
+        entry_object_active:
+          lore:
+          - '&8✖ &7是否應在您的國家領地內'
+          - '   &7啟用此效果？'
+          enchanted: true
+          name: '&6&l{effect}：{active}'
+          material: POTION
+  nation:
+    title: '&8{level} {nation}'
+    items:
+      default:
+        role:
+          lore:
+          - '&8✖ &7配置國家成員'
+          - '   &7在屬於此國家的每個領地中'
+          - '   &7可以做什麼。'
+          name: '&6&l國家身份組'
+          material: INHERIT
+          slots: 30
+        level:
+          lore:
+          - '&8✖ &7查看等級進度和'
+          - '   &7屬性。'
+          name: '&6&l等級'
+          material: EXPERIENCE_BOTTLE
+          slots: 15
+        war:
+          lore:
+          - '&8✖ &7獲取關於'
+          - '   &7當前戰爭的資訊。'
+          name: '&c&l當前戰爭'
+          material: IRON_SWORD
+          slots: 12
+        taxes:
+          lore:
+          - '&8✖ &7根據大小對屬於此國家的'
+          - '   &7領地進行徵稅。'
+          name: '&6&l稅收'
+          material: GOLD_INGOT
+          slots: 29
+        child_failure_spawn_teleport:
+          lore:
+          - '&c您不被允許傳送到'
+          - '&n首都 &c的傳送點。'
+          - ' &8• &7首都擁有者可以給予您的'
+          - '   &7身份組相應的權限。'
+          name: '&4&l禁止傳送'
+        effects:
+          lore:
+          - '&8✖ &7設置在您國家內啟用的效果。'
+          - '   &7效果可以通過國家等級提升來解鎖。'
+          name: '&6&l效果'
+          material: POTION
+          slots: 31
+        spawn:
+          lore:
+          - '&8✖ &7傳送到首都的傳送點。'
+          name: '&6&l傳送點'
+          material: ENDER_PEARL
+          slots: 9
+        stats:
+          lore:
+          - '&7總玩家數：{members}'
+          - ''
+          - '&6&l經濟：'
+          - ' &8• &7國家'
+          - '   &7餘額：{balance}'
+          - '   &7國家將在 {upkeep_next}'
+          - '   &7支付 &c{upkeep} &7維護費。'
+          - ' &8• &4您的領地 &8({land}&8)'
+          - '   &7將在 {upkeep_next_land} 向國家'
+          - '   &7支付 &c{upkeep_land} &7維護費。'
+          name: '&6&l統計數據'
+          material: skin:d01afe973c5482fdc71e6aa10698833c79c437f21308ea9a1a095746ec274a0f
+          slots: 16
+        lands:
+          lore:
+          - '&8✖ &7管理屬於此國家的'
+          - '   &7領地。'
+          name: '&6&l領地'
+          material: skin:8449b9318e33158e64a46ab0de121c3d40000e3332c1574932b3c849d8fa0dc2
+          slots: 11
+        no-war:
+          lore:
+          - '&7您的國家沒有參與任何'
+          - '&7戰爭。一切都很和平。'
+          name: '&a&l和平'
+          material: WOODEN_SWORD
+          slots: 12
+        relations:
+          lore:
+          - '&8✖ &7管理您與其他'
+          - '   &7領地和國家的外交關係。'
+          name: '&6&l外交關係'
+          material: LIME_BANNER
+          slots: 14
+        inbox:
+          lore:
+          - '&8✖ &7打開高級視圖。'
+          - '&7收到的訊息：'
+          - '{inbox}'
+          name: '&6&l收件箱 &8(&7{amount}&8)'
+          material: skin:6bf3fcdccffd963e4334818108e1e9ae3a80566d0d3d2d4ab3051a2cd811348c
+          slots: 13
+        various:
+          lore:
+          - '&8✖ &7編輯國家名稱、標籤、'
+          - '   &7圖標等。'
+          name: '&6&l雜項設定'
+          material: BEACON
+          slots: 32
+        child_failure_spawn_none:
+          lore:
+          - '&c首都尚未設置傳送點。'
+          - ' &8• &7設置傳送點：'
+          - '   &e/lands setspawn'
+          name: '&4&l無傳送點'
+  list_area_invites:
+    title: '&8{area} &7> &8發送的邀請 & 請求'
+    items:
+      default:
+        entry_object_owner_land:
+          lore:
+          - '&7將此玩家設置為領地'
+          - '&2{land} &7的新擁有者。'
+          - ''
+          - '&6&l資訊'
+          - ' &8• &7發送時間：&5 {time}'
+          - ' &8• &7發送者：{sender}'
+          - ''
+          - '&8✖ &3丟棄'
+          - '   &7撤銷此邀請。'
+          name: '&e&l{player} &7- &6&l所有權轉讓請求'
+        entry_object_merge:
+          lore:
+          - '&7將領地 &2{merge} &7合併到此領地。'
+          - ''
+          - '&6&l資訊'
+          - ' &8• &7發送時間：&5 {time}'
+          - ' &8• &7發送者：{sender}'
+          - ' &8• &7接收者：{receiver}'
+          - ''
+          - '&8✖ &3丟棄'
+          - '   &7撤銷此邀請。'
+          name: '&e&l{merge} &7- &6&l合併請求'
+          material: INHERIT
+        entry_object_trust_area:
+          lore:
+          - '&7信任此玩家進入區域 &6{area}&7。'
+          - ''
+          - '&6&l資訊'
+          - ' &8• &7發送時間：&5 {time}'
+          - ' &8• &7發送者：{sender}'
+          - ''
+          - '&8✖ &3丟棄'
+          - '   &7撤銷此邀請。'
+          name: '&e&l{player} &7- &6&l成員邀請'
+          material: INHERIT
+        child_failure_access:
+          lore:
+          - '&c您不被允許在此區域'
+          - '&c撤銷邀請。'
+          - ' &8• &7領地擁有者可以給予您的身份組'
+          - '   &7權限來取消信任玩家。'
+          name: '&4&l不允許'
+        entry_object_trust_land:
+          lore:
+          - '&7信任此玩家進入整個'
+          - '&7領地 &2{land}&7。'
+          - ''
+          - '&6&l資訊'
+          - '&8• &7發送時間：&5 {time}'
+          - '&8• &7發送者：{sender}'
+          - '&8✖ &3丟棄'
+          - '   &7撤銷此邀請。'
+          name: '&e&l{player} &7- &6&l成員邀請'
+          material: INHERIT
+        entry_object_owner:
+          material: INHERIT
+  land_various:
+    title: '&8雜項設定'
+    items:
+      default:
+        title:
+          lore:
+          - '&8✖ &7更改進入領地的玩家'
+          - '   &7所看到的標題訊息。'
+          - '    &8• &7&l當前：'
+          - '      {title}'
+          - '    &8• &7&l可用變數'
+          - '      &8- &3%owner% &8= &7擁有者'
+          - '      &8- &3%level% &8= &7等級'
+          - '      &8- &3%nation% &8= &7國家'
+          - '      &8- &3%player% &8= &7進入的玩家'
+          - ''
+          - '&8✖ &9右鍵點擊'
+          - '   &7顯示標題：{show}'
+          name: '&6&l進入訊息'
+          material: OAK_SIGN
+          slots: 15
+        object_name:
+          slots: 11
+        object_tag:
+          slots: 13
+        object_icon:
+          slots: 17
+      patches:
+        all:
+          category:
+            slots: 32
+          category_members:
+            slots: 32
+  nation_various:
+    title: '&8雜項設定'
+    items:
+      default:
+        object_name:
+          slots: 20
+        object_tag:
+          slots: 23
+        object_icon:
+          slots: 26
+  taxes:
+    title: '&8稅收'
+    items:
+      default:
+        tax_area:
+          lore:
+          - '&7您的領地將在 &5{time} &7後'
+          - '&7從此區域的信任成員那裡收到總計 &a{revenue} &7的稅款。'
+          - ' &8• &7間隔：{interval}'
+          - ' &8• &7玩家只需為'
+          - '   &7他們受信任的區域繳稅。'
+          name: '&7&l稅額：&a {tax}'
+          material: GOLD_INGOT
+          slots: 23
+        refresh_minus-1:
+          name: '&c&l減少 {value}'
+          material: REDSTONE
+          slots: 20
+          data:
+            modify: 500
+        refresh_minus-2:
+          name: '&c&l減少 {value}'
+          material: REDSTONE
+          slots: 21
+          data:
+            modify: 50
+        refresh_minus-3:
+          name: '&c&l減少 {value}'
+          material: REDSTONE
+          slots: 22
+          data:
+            modify: 1
+        refresh_plus-3:
+          name: '&a&l增加 {value}'
+          material: GLOWSTONE_DUST
+          slots: 26
+          data:
+            modify: 500
+        refresh_plus-1:
+          name: '&a&l增加 {value}'
+          material: GLOWSTONE_DUST
+          slots: 24
+          data:
+            modify: 1
+        refresh_plus-2:
+          name: '&a&l增加 {value}'
+          material: GLOWSTONE_DUST
+          slots: 25
+          data:
+            modify: 50
+        child_failure_value_max:
+          lore:
+          - '&c您不能將稅額設置'
+          - '&c高於 &4{max}&c。'
+          name: '&4&l已達最大值'
+        tax_nation:
+          lore:
+          - '&7您的國家將在 &5{time} &7後'
+          - '&7收到 &a{revenue} &7作為來自此國家領地的稅款。'
+          - ' &8• &7間隔：{interval}'
+          - ' &8• &7此數值設定每個區塊的稅額。'
+          - '   &7因此較大的領地將需要支付更多。'
+          name: '&7&l稅額：&c {tax}'
+          material: GOLD_INGOT
+          slots: 23
+        child_failure_value_min:
+          lore:
+          - '&c您不能將稅額設置'
+          - '&c低於 &4{min}&c。'
+          name: '&4&l已達最小值'
+        child_failure_cooldown:
+          lore:
+          - '&c您目前無法更改'
+          - '&c稅額。'
+          - ' &8• &7您需要再等待'
+          - '   &5{time} &7才能'
+          - '   &7再次更改。'
+          name: '&4&l您需要等待'
+  main:
+    title: '&8主選單'
+    items:
+      default:
+        limitation:
+          lore:
+          - '&8• &7創建 &3{ownlands} &7個領地：'
+          - '  &e/lands create'
+          - '&8• &7每個領地佔領 &3{chunks} &7個區塊：'
+          - '  &e/lands claim'
+          - '&8• &7每個領地擁有 &3{members} &7個成員：'
+          - '  &e/lands trust'
+          - '&8• &7加入 &3{lands} &7個領地'
+          - '  &e/lands accept'
+          - '&8• &7為您受信任的領地提供'
+          - '  &7額外 &3{support-chunks} &7個佔領區塊支援。'
+          name: '&6&l您的限制'
+          material: INHERIT
+          slots: 17
+        rentable:
+          lore:
+          - '&8✖ &7查看設置為租賃的區域和'
+          - '   &7可購買的領地。'
+          name: '&6&l可租賃/購買'
+          material: OAK_FENCE
+          slots: 31
+        lands:
+          lore:
+          - '&8✖ &7管理您所屬的領地。'
+          - '    &8• &7擁有：{own}'
+          - '    &8• &7受信任：{trusted}'
+          name: '&2&l您的領地'
+          material: skin:8449b9318e33158e64a46ab0de121c3d40000e3332c1574932b3c849d8fa0dc2
+          slots: 11
+        flags:
+          lore:
+          - '&8✖ &7編輯個人設置。'
+          name: '&6&l設置'
+          material: skin:ec2ff244dfc9dd3a2cef63112e7502dc6367b0d02132950347b2b479a72366dd
+          slots: 32
+        invites:
+          lore:
+          - '&8✖ &7查看您收到的邀請。'
+          - '   &7其他領地可以邀請您加入，'
+          - '   &7請求您成為他們的新擁有者，'
+          - '   &7或請求將您的領地合併'
+          - '   &7到他們的領地中。'
+          - ''
+          - '    &8• &7數量：{invites}'
+          name: '&6&l邀請 & 請求'
+          material: WRITABLE_BOOK
+          slots: 13
+        nations:
+          lore:
+          - '&8✖ &7查看您所屬的國家。'
+          - '    &8• &7擁有：{own}'
+          - '    &8• &7受信任：{trusted}'
+          name: '&9&l您的國家'
+          material: skin:45587da7fe7336e8ab9f791ea5e2cfc8a827ca959567eb9d53a647babf948d5
+          slots: 12
+        all-lands:
+          lore:
+          - '&8✖ &7查看此伺服器的所有領地。'
+          - '    &8• &7總數：{lands}'
+          name: '&2&l所有領地'
+          material: skin:c9c8881e42915a9d29bb61a16fb26d059913204d265df5b439b3d792acd56
+          slots: 29
+        all-nations:
+          lore:
+          - '&8✖ &7查看此伺服器的所有國家。'
+          - '    &8• &7總數：{nations}'
+          name: '&9&l所有國家'
+          material: skin:cf40942f364f6cbceffcf1151796410286a48b1aeba77243e218026c09cd1
+          slots: 30
+        map:
+          name: '&6&l地圖'
+          lore:
+          - '&8✖ &7查看領地地圖。'
+          material: MAP
+          slots: 33
+      patches:
+        basic:
+          lands:
+            slots: 20
+          all-lands:
+            slots: 22
+          flags:
+            slots: 24
+          limitation:
+            slots: 26
+  list_land_claims:
+    title: '&8已佔領區塊'
+    items:
+      default:
+        entry_chunk:
+          lore:
+          - '&8✖ &7傳送到此區塊。'
+          - '   &8• &7世界：{world}'
+          - '   &8• &7X：{x}'
+          - '   &8• &7Z：{z}'
+          - '   &8• &7佔領日期：&5 {date}'
+          name: '&6&l{world}, {x}, {z}'
+          material: skin:8449b9318e33158e64a46ab0de121c3d40000e3332c1574932b3c849d8fa0dc2
+        entry_chunk_server:
+          lore:
+          - '&8✖ &7傳送到此區塊。'
+          - '   &8• &7伺服器：{server}'
+          - '&8• &7世界：{world}'
+          - '   &8• &7X：{x}'
+          - '   &8• &7Z：{z}'
+          - '   &8• &7佔領日期：&5 {date}'
+          name: '&e{server} &6&l{world}, {x}, {z}'
+          material: skin:8449b9318e33158e64a46ab0de121c3d40000e3332c1574932b3c849d8fa0dc2
+        refresh_toggle:
+          lore:
+          - '&8✖ &7點擊此處切換'
+          - '   &7世界。'
+          name: '&6&l世界：{world}'
+          material: skin:8449b9318e33158e64a46ab0de121c3d40000e3332c1574932b3c849d8fa0dc2
+          slots: 41
+        child_failure_cooldown:
+          lore:
+          - '&c您需要再等待 &4{time}'
+          - '&c才能再次執行此操作。'
+          name: '&4&l冷卻中'
+  list_admin_wilderness_roleflags:
+    title: '&8玩家權限'
+  list_war_lands:
+    title: '&8{team}'
+    items:
+      default:
+        entry_object:
+          lore:
+          - '{title}'
+          - '&8✖ &7查看關於此領地的資訊。'
+          name: '&2&l{land}'
+          material: INHERIT
+        entry_object_ally:
+          lore:
+          - '{title}'
+          - '&8✖ &7查看關於此領地的資訊。'
+          name: '&a&l盟友 &2&l{land}'
+          material: INHERIT
+  list_level_progress:
+    title: '&8等級進度'
+    items:
+      default:
+        next:
+          lore:
+          - '&7一旦滿足所有要求，'
+          - '&7{object} &7將達到此等級。'
+          - '&7&l屬性：'
+          - '{attributes}'
+          name: '&6&l下一級：&7 {level}'
+          material: BEACON
+          slots: 42
+        current:
+          lore:
+          - '&7屬性：'
+          - '{attributes}'
+          name: '&6&l當前等級：&7 {level}'
+          material: OAK_SIGN
+          slots: 40
+        entry_done:
+          lore:
+          - '{bar}&7 {progress}'
+          - '{description}'
+          name: '&a&l✔ {title}'
+          material: LIME_STAINED_GLASS
+        entry_loading:
+          lore:
+          - '&7正在計算當前進度。'
+          - '&7一旦完成，物品將會更新。'
+          - '{description}'
+          name: '&7&l? {title}'
+          material: GRAY_STAINED_GLASS
+        entry_progress:
+          lore:
+          - '{bar}&7 {progress}'
+          - '{description}'
+          name: '&c&l✘ {title}'
+          material: RED_STAINED_GLASS
+  mainblock:
+    title: '&8{level_prefix}{land}'
+    items:
+      default:
+        land:
+          name: '&6&l領地'
+          lore:
+          - '&8✖ &7打開 &2{land}&7 的領地選單。'
+          material: INHERIT
+          slots: 21
+        map:
+          name: '&6&l地圖'
+          lore:
+          - '&8✖ &7打開地圖選單。'
+          material: MAP
+          slots: 25
+        main:
+          name: '&6&l主選單'
+          lore:
+          - '&8✖ &7打開主選單。'
+          - '   &7切換個人設置，查看'
+          - '   &7伺服器所有領地等。'
+          material: skin:ad75fed3649f87a48e51169b57dcce6d4a8dc97db418f22d60d96c2a62b3e
+          slots: 23
+        mainblock_reposition:
+          name: '&c&l編輯主方塊'
+          lore:
+          - '&8✖ &b左鍵點擊'
+          - '   &7移除或重新定位主方塊。'
+          - '    &8• &7重新放置費用：&c {cost}'
+          - '&8✖ &9右鍵點擊'
+          - '   &7切換全息圖：{hologram}'
+          material: BELL
+          slots: 45
+  land:
+    title: '&8{level_prefix}{land}'
+    items:
+      default:
+        mainblock_set:
+          name: '&a&l放置主方塊'
+          lore:
+          - '&8✖ &7在您當前位置放置主方塊。'
+          - '   &7費用：&c {cost}'
+          material: BELL
+          slots: 45
+        level:
+          lore:
+          - '&8✖ &7查看等級進度和'
+          - '   &7屬性。'
+          name: '&6&l等級'
+          material: EXPERIENCE_BOTTLE
+          slots: 14
+        player-management:
+          lore:
+          - '&8✖ &7管理成員、封禁玩家、'
+          - '   &7邀請和成員申請。'
+          name: '&6&l玩家管理'
+          material: skin:e8b8c6a46d87cf86a55df214cf84bf45cca25edb9a676e96364dd6a6eea235b3
+          slots: 12
+        roles:
+          lore:
+          - '&8✖ &7查看區域 &6{area}&7'
+          - '   &7的身份組。'
+          name: '&6&l身份組'
+          material: skin:e8b8c6a46d87cf86a55df214cf84bf45cca25edb9a676e96364dd6a6eea235b3
+          slots: 30
+        taxes:
+          lore:
+          - '&8✖ &7查看區域 &6{area}&7'
+          - '   &7的稅收。'
+          name: '&6&l稅收'
+          material: GOLD_INGOT
+          slots: 31
+        areas:
+          lore:
+          - '&8✖ &7查看此領地的所有區域。'
+          - '   &7您也可以在此選單中'
+          - '   &7創建新區域。'
+          name: '&6&l區域'
+          material: OAK_FENCE
+          slots: 11
+        level_camp:
+          lore:
+          - '&c營地沒有等級。'
+          name: '&6&l等級'
+          material: EXPERIENCE_BOTTLE
+          slots: 14
+        land-settings:
+          lore:
+          - '&8✖ &7編輯區域 &6{area}&7'
+          - '   &7的自然權限。'
+          name: '&6&l自然權限'
+          material: skin:8449b9318e33158e64a46ab0de121c3d40000e3332c1574932b3c849d8fa0dc2
+          slots: 29
+        spawn:
+          lore:
+          - '&8✖ &b左鍵點擊'
+          - '   &7傳送到領地傳送點。'
+          - '&8✖ &bSHIFT + 左鍵點擊'
+          - '   &7設置傳送點。'
+          - '&8✖ &9SHIFT + 右鍵點擊'
+          - '   &7允許訪客傳送：{teleport}'
+          - '   &8• 這也可以在身份組選單中編輯。'
+          name: '&6&l傳送點'
+          material: ENDER_PEARL
+          slots: 9
+        child_failure_land:
+          name: '&4&l必須設置在領地內'
+          lore:
+          - '&c傳送點不能設置在'
+          - '&c野外或其他領地中。'
+        stats:
+          lore:
+          - '&7傳送點：{world}, x={x}, z={z}'
+          - '&7國家：{nation}'
+          - '&7佔領數：{chunks} / {chunks_max}'
+          - '&7成員：{members} / {members_max}'
+          - ''
+          - '&6&l經濟：'
+          - ' &8• &7領地'
+          - '   &7餘額：{balance}'
+          - '   &7下一個佔領費用：{chunk_cost}'
+          - '   &7在 {upkeep_next} 支付'
+          - '   &7維護費 &c{upkeep}。'
+          - ' &8• &4您'
+          - '   &7餘額：{balance_player}'
+          - '   &7在 {taxes_next} 支付'
+          - '   &7稅款 &c{taxes}。'
+          name: '&6&l統計數據'
+          material: skin:d01afe973c5482fdc71e6aa10698833c79c437f21308ea9a1a095746ec274a0f
+          slots: 16
+        various:
+          lore:
+          - '&8✖ &7編輯領地名稱、標籤、圖標'
+          - '   &7進入訊息、類別等。'
+          name: '&6&l雜項設定'
+          material: BEACON
+          slots: 32
+        relations_camp:
+          lore:
+          - '&c營地不能擁有任何外交關係。'
+          name: '&6&l外交關係'
+          material: LIME_BANNER
+          slots: 13
+        relations:
+          lore:
+          - '&8✖ &7管理您與其他'
+          - '   &7領地和國家的外交關係。'
+          name: '&6&l外交關係'
+          material: LIME_BANNER
+          slots: 13
+        inbox:
+          lore:
+          - '&8✖ &7打開高級視圖。'
+          - '&7收到的訊息：'
+          - '{inbox}'
+          name: '&6&l收件箱 &8(&7{amount}&8)'
+          material: skin:6bf3fcdccffd963e4334818108e1e9ae3a80566d0d3d2d4ab3051a2cd811348c
+          slots: 15
+        child_failure_mainblock_claim:
+          name: '&4&l必須放置在領地內'
+          lore:
+          - '&c主方塊必須放置在領地內。'
+          - '&7請確保您站在領地 &2{land}&7 內。'
+        child_failure_mainblock_space:
+          name: '&4&l空間不足'
+          lore:
+          - '&c目前位置空間不足，無法放置。'
+      patches:
+        basic:
+          stats:
+            name: '&6&l統計數據'
+            lore: '&7傳送點：{world}, x={x}, z={z}[newline]&7佔領數：{chunks} / {chunks_max}[newline]&7成員：
+              {members} / {members_max}'
+            material: skin:d01afe973c5482fdc71e6aa10698833c79c437f21308ea9a1a095746ec274a0f
+            slots: 17
+          members:
+            lore: '&8✖ &7管理成員。'
+            name: '&6&l成員'
+            material: skin:e8b8c6a46d87cf86a55df214cf84bf45cca25edb9a676e96364dd6a6eea235b3
+            slots: 11
+          roles:
+            slots: 13
+          inbox:
+            slots: 15
+          land-settings:
+            slots: 29
+          various:
+            slots: 31
+  list_area_settings:
+    title: '&8{area} &7> &8自然權限'
+    items:
+      default:
+        entry_phantom_spawn:
+          lore:
+          - '&8✖ &7允許幻翼自然生成。'
+          - '    &8• &7生怪磚不受此'
+          - '      &7權限影響。'
+          - '   &7已解鎖：{unlocked}'
+          name: '&6&l幻翼生成：{enabled}'
+          material: PHANTOM_SPAWN_EGG
+        child_failure_permission:
+          lore:
+          - '&c您沒有權限'
+          - '&c編輯此標誌。'
+          name: '&4&l權限不足'
+        entry_expiration_shield:
+          name: '&6&l過期保護：{enabled}'
+          lore:
+          - '&8✖ &7防止領地因不活躍而被刪除。'
+          - '    &8• &7此標誌僅對伺服器管理員可見。'
+          material: CLOCK
+        entry_peaceful:
+          name: '&6&l和平領地：{enabled}'
+          lore:
+          - '&8✖ &7將此領地排除在任何戰爭之外。'
+          - '    &8• &7此標誌僅對伺服器管理員可見。'
+          material: CAKE
+        entry_monster_spawn:
+          lore:
+          - '&8✖ &7允許怪物自然生成。'
+          - '    &8• &7影響生怪磚：{spawners} '
+          - '   &7已解鎖：{unlocked}'
+          name: '&6&l怪物生成：{enabled}'
+          material: SPAWNER
+        entry_copper_golem:
+          name: '&6&l銅魔像：{enabled}'
+          lore:
+          - '&8✖ &7允許來自此領地其他區域的'
+          - '   &7銅魔像？'
+          - '    &8• &7在野外生成的魔像'
+          - '      &7將始終被拒絕。'
+          material: COPPER_GOLEM_STATUE
+        entry_entity_griefing:
+          lore:
+          - '&8✖ &7允許實體破壞方塊？'
+          - '    &8• &7&l如果啟用：'
+          - '      &7苦力怕將能夠破壞'
+          - '      &7您的建築，閃電會'
+          - '      &7造成傷害等。'
+          - '   &7已解鎖：{unlocked}'
+          name: '&6&l實體破壞：{enabled}'
+          material: CREEPER_HEAD
+        entry_wither_attack_animal:
+          name: '&6&l凋靈攻擊動物：{enabled}'
+          lore:
+          - '&8✖ &7凋靈是否能夠傷害動物？'
+          - '    &8• &7它們始終可以傷害其他怪物。'
+          - '   &7已解鎖：{unlocked}'
+          material: skin:886dc0cfcaeecfe1ab69146e4d4f1190837076a67dec135fabda6271f375d01f
+        entry_snow_melt:
+          lore:
+          - '&8✖ &7雪和冰是否應該融化？'
+          - '    &8• &7&l如果禁用：'
+          - '      &7暴風雪和雪人將不會'
+          - '      &7用雪覆蓋地面。'
+          - '   &7已解鎖：{unlocked}'
+          name: '&6&l雪融化：{enabled}'
+          material: SNOWBALL
+        child_failure_priority:
+          lore:
+          - '&c您不被允許編輯'
+          - '&c此身份組的設置。'
+          - ' &8• &7它的優先級高於您，'
+          - '   &7或者您是此身份組'
+          - '   &7的成員。'
+          name: '&4&l身份組優先級'
+        entry_block_spreading:
+          name: '&6&l領地內方塊蔓延：{enabled}'
+          lore:
+          - '&8✖ &7允許方塊從此領地的其他區域'
+          - '   &7蔓延到此區域？'
+          - '    &8• &7這會影響紫水晶等方塊。'
+          - '    &8• &7來自野外的方塊永遠無法'
+          - '      &7蔓延到此區域。'
+          material: BUDDING_AMETHYST
+        entry_piston_griefing:
+          lore:
+          - '&8✖ &7允許來自野外或其他'
+          - '   &7領地/區域的活塞推入您的領地？'
+          - '    &8• &7&l如果啟用：'
+          - '      &7玩家將能夠使用活塞'
+          - '      &7從野外破壞您的領地。'
+          - '   &7已解鎖：{unlocked}'
+          name: '&6&l來自野外的活塞：{enabled}'
+          material: PISTON
+        child_failure_access:
+          lore:
+          - '&c您不被允許編輯'
+          - '&c此區域中的身份組。'
+          - ' &8• &7領地擁有者可以給予您的'
+          - '   &7身份組相應的權限。'
+          name: '&4&l不允許'
+        entry_general_admin:
+          lore:
+          - '&8✖ &7點擊切換：'
+          - '   &7已解鎖：{unlocked}'
+          - '&7描述：'
+          - ' &8• {desc}'
+          - ' &8• &7這是一個管理員權限。它僅適用於'
+          - '   &7管理員領地和 &e/lands admin wilderness&7。'
+          name: '&6&l{flag}：{enabled}'
+          material: INHERIT
+        entry_fire_spread:
+          lore:
+          - '&8✖ &7允許火焰在您的'
+          - '   &7領地內蔓延？'
+          - '    &8• &7來自野外的火焰'
+          - '      &7無法進入您的領地。'
+          - '   &7已解鎖：{unlocked}'
+          name: '&6&l火焰蔓延：{enabled}'
+          material: FLINT_AND_STEEL
+        entry_animal_spawn:
+          lore:
+          - '&8✖ &7允許動物生成？'
+          - '    &8• &7生怪磚不受此'
+          - '      &7權限影響。'
+          - '   &7已解鎖：{unlocked}'
+          name: '&6&l動物生成：{enabled}'
+          material: skin:bee8514892f3d78a32e8456fcbb8c6081e21b246d82f398bd969fec19d3c27b3
+        entry_plant_growth:
+          lore:
+          - '&8✖ &7植物是否應該生長？'
+          - '   &7已解鎖：{unlocked}'
+          name: '&6&l植物生長：{enabled}'
+          material: VINE
+        entry_tnt_griefing:
+          lore:
+          - '&8✖ &7允許 TNT 方塊破壞'
+          - '   &7方塊和實體？'
+          - '    &8• &7&l如果啟用：'
+          - '      &7玩家將能夠發射'
+          - '      &7TNT 到您的領地進行破壞。'
+          - '   &7已解鎖：{unlocked}'
+          name: '&6&lTNT 爆炸：{enabled}'
+          material: TNT
+        entry_leaf_decay:
+          lore:
+          - '&8✖ &7樹葉是否應在您的'
+          - '   &7領地內腐爛？'
+          - '   &7已解鎖：{unlocked}'
+          name: '&6&l樹葉腐爛：{enabled}'
+          material: OAK_LEAVES
+        entry_general_player:
+          lore:
+          - '&8✖ &7點擊切換：'
+          - '   &7已解鎖：{unlocked}'
+          - '&7描述：'
+          - '{desc}'
+          name: '&6&l{flag}：{enabled}'
+          material: INHERIT
+        entry_waterflow_allow:
+          lore:
+          - '&8✖ &7允許來自野外或其他'
+          - '   &7領地的水或岩漿流進您的'
+          - '   &7領地？'
+          - '    &8• &7&l如果啟用：'
+          - '      &7玩家將能夠通過在野外放置'
+          - '      &7水或岩漿來破壞您的領地。'
+          - '   &7已解鎖：{unlocked}'
+          name: '&6&l液體流動：{enabled}'
+          material: WATER_BUCKET
+  list_role_settings:
+    title: '&8權限'
+    items:
+      default:
+        entry_setting_edit_various:
+          lore:
+          - '&8✖ &7允許此身份組編輯雜項'
+          - '   &7設置，如名稱等？'
+          - '   &7已解鎖：{unlocked}'
+          name: '&6&l編輯雜項設置：{enabled}'
+          material: NAME_TAG
+        entry_plant:
+          lore:
+          - '&8✖ &7允許此身份組種植'
+          - '   &7農作物、樹苗、漿果、'
+          - '   &7甘蔗等？'
+          - '   &7已解鎖：{unlocked}'
+          name: '&6&l種植：{enabled}'
+          material: IRON_HOE
+        entry_balance_withdraw:
+          lore:
+          - '&8✖ &7允許此身份組從'
+          - '   &7領地銀行提取金錢？'
+          - '    &8• &7指令：&e/lands withdraw'
+          - '   &7已解鎖：{unlocked}'
+          name: '&6&l提取金錢：{enabled}'
+          material: GOLD_NUGGET
+        entry_player_untrust:
+          lore:
+          - '&8✖ &7允許此身份組取消信任玩家？'
+          - '    &8• &7他們將無法取消信任'
+          - '      &7擁有更高身份組的玩家'
+          - '      &7或是同一身份組的成員。'
+          - '   &7已解鎖：{unlocked}'
+          name: '&6&l取消信任玩家：{enabled}'
+          material: skin:548d7d1e03e1af145b0125ab841285672b421265da2ab915015f9058438ba2d8
+        entry_land_enter:
+          lore:
+          - '&8✖ &7允許此身份組進入此區域？'
+          - '    &8• &7無論此標誌如何設置，如果'
+          - '      &7戰鬥標記處於活動狀態且您正在戰鬥，'
+          - '      &7玩家可能仍能進入您的領地。'
+          - '   &7已解鎖：{unlocked}'
+          name: '&6&l進入此區域：{enabled}'
+          material: OAK_FENCE_GATE
+        entry_land_claim:
+          lore:
+          - '&8✖ &7允許此身份組佔領以及'
+          - '   &7取消佔領此領地的區塊？'
+          - '   &7已解鎖：{unlocked}'
+          name: '&6&l佔領與取消佔領：{enabled}'
+          material: IRON_SHOVEL
+        entry_ender_pearl:
+          lore:
+          - '&8✖ &7允許此身份組使用終界珍珠'
+          - '   &7和歌萊果傳送到此領地內。'
+          - '   &7已解鎖：{unlocked}'
+          name: '&6&l使用終界珍珠：{enabled}'
+          material: ENDER_PEARL
+        entry_shear:
+          lore:
+          - '&8✖ &7允許此身份組修剪'
+          - '   &7羊毛、蘑菇牛等？'
+          name: '&6&l修剪實體：{enabled}'
+          material: SHEARS
+        entry_attack_monster:
+          lore:
+          - '&8✖ &7允許此身份組攻擊怪物？'
+          - '    &8• &7&l如果禁用：'
+          - '      &7怪物也將無法攻擊他們。'
+          - '   &7已解鎖：{unlocked}'
+          name: '&6&l攻擊怪物：{enabled}'
+          material: ZOMBIE_HEAD
+        entry_harvest:
+          lore:
+          - '&8✖ &7允許此身份組收成'
+          - '   &7農作物、樹苗、漿果、'
+          - '   &7甘蔗等？'
+          name: '&6&l收成：{enabled}'
+          material: WHEAT
+        entry_fly:
+          lore:
+          - '&8✖ &7允許此身份組在此區域'
+          - '   &7使用 &e/fly？'
+          - '   &7已解鎖：{unlocked}'
+          name: '&6&l飛行：{enabled}'
+          material: FEATHER
+        entry_general_admin:
+          lore:
+          - '&8✖ &7點擊切換：'
+          - '   &7已解鎖：{unlocked}'
+          - '    &8• &7描述：'
+          - '      {desc}'
+          - ' &8• &7這是一個管理員權限。它僅適用於'
+          - '   &7管理員領地和 &e/lands admin wilderness&7。'
+          name: '&6&l{flag}：{enabled}'
+          material: INHERIT
+        entry_player_trust:
+          lore:
+          - '&8✖ &7允許此身份組信任'
+          - '   &7其他玩家？'
+          - '   &7已解鎖：{unlocked}'
+          name: '&6&l信任玩家：{enabled}'
+          material: skin:ffec3d25ae0d147c342c45370e0e43300a4e48a5b43f9bb858babff756144dac
+        entry_block_ignite:
+          lore:
+          - '&8✖ &7允許此身份組點燃方塊？'
+          - '   &7已解鎖：{unlocked}'
+          name: '&6&l點燃方塊：{enabled}'
+          material: FLINT_AND_STEEL
+        entry_war_manage:
+          lore:
+          - '&8✖ &7允許此身份組為您的領地'
+          - '   &7宣戰和管理戰爭？'
+          - '   &7已解鎖：{unlocked}'
+          name: '&6&l管理戰爭：{enabled}'
+          material: IRON_SWORD
+        entry_attack_player:
+          lore:
+          - '&8✖ &7允許此身份組攻擊玩家？'
+          - '    &8• &7&l戰鬥標記：'
+          - '      &7如果玩家在領地外攻擊了'
+          - '      &7另一名玩家，他們可能仍然'
+          - '      &7可以在您的領地內戰鬥。'
+          - '    &8• &7&l相互標誌：'
+          - '      &7他們只能攻擊那些'
+          - '      &7也可以攻擊他們的玩家。'
+          - '   &7已解鎖：{unlocked}'
+          name: '&6&l攻擊玩家：{enabled}'
+          material: IRON_SWORD
+        entry_trample_farmland:
+          lore:
+          - '&8✖ &7允許此身份組踩踏農地？'
+          - '   &7已解鎖：{unlocked}'
+          name: '&6&l踩踏農地：{enabled}'
+          material: FARMLAND
+        entry_elytra:
+          lore:
+          - '&8✖ &7允許此身份組在此區域'
+          - '   &7使用鞘翅或激流飛行？'
+          - '   &7已解鎖：{unlocked}'
+          name: '&6&l使用鞘翅與激流：{enabled}'
+          material: ELYTRA
+        entry_interact_villager:
+          lore:
+          - '&8✖ &7允許此身份組與村民交易？'
+          - '   &7已解鎖：{unlocked}'
+          name: '&6&l與村民交易：{enabled}'
+          material: EMERALD
+        child_failure_permission:
+          lore:
+          - '&c您沒有權限在任何領地'
+          - '&c切換此標誌。'
+          name: '&4&l權限不足'
+        child_failure_allow-edit:
+          name: '&4&l權限不可切換'
+          lore:
+          - '&c伺服器配置此身份組'
+          - '&c無法切換此權限。'
+        entry_player_setrole:
+          lore:
+          - '&8✖ &7允許此身份組為受信任'
+          - '   &7玩家設置身份組？'
+          - '    &8• &7他們將無法編輯優先級'
+          - '      &7高於他們的身份組。'
+          - '   &7已解鎖：{unlocked}'
+          name: '&6&l設置身份組：{enabled}'
+          material: skin:1e8ffbfd7890dfba8841166d688c93a88b6e8cac4d0260644cac9f3afd57c63e
+        entry_interact_general:
+          lore:
+          - '&8✖ &7允許此身份組與未被其他權限'
+          - '   &7覆蓋的方塊互動？'
+          - '   &7已解鎖：{unlocked}'
+          name: '&6&l一般互動：{enabled}'
+          material: STRING
+        child_failure_blacklist:
+          lore:
+          - '&c此標誌無法由國家切換。'
+          - ' &8• &7此國家的每個領地都可以'
+          - '   &7單獨配置它。'
+          name: '&4&l標誌由領地控制'
+        child_failure_cancelled:
+          name: '&4&l被插件取消'
+          lore:
+          - '&c切換此標誌已被'
+          - '&c第三方插件取消。'
+        child_failure_edit_owner:
+          lore:
+          - '&c您無法為您自己的'
+          - '&c擁有者身份組切換此標誌。'
+          - ' &8• &7這是為了防止您意外'
+          - '   &7剝奪自己的權利。'
+          name: '&4&l擁有者身份組'
+        entry_interact_mechanism:
+          lore:
+          - '&8✖ &7允許此身份組使用紅石'
+          - '   &7機關，如拉桿等？'
+          - '   &7已解鎖：{unlocked}'
+          name: '&6&l使用紅石：{enabled}'
+          material: REDSTONE
+        entry_land_claim_border:
+          lore:
+          - '&8✖ &7允許此身份組直接在此領地'
+          - '   &7邊界處為其領地佔領區塊。'
+          - '   &7已解鎖：{unlocked}'
+          name: '&6&l在邊界佔領土地：{enabled}'
+          material: IRON_BARS
+        entry_spawn_set:
+          lore:
+          - '&8✖ &7允許此身份組更改傳送點？'
+          - '   &7已解鎖：{unlocked}'
+          name: '&6&l設置傳送點：{enabled}'
+          material: ENDER_EYE
+        entry_player_ban:
+          lore:
+          - '&8✖ &7允許此身份組封禁或'
+          - '   &7解封玩家？'
+          - '    &8• &7他們將無法封禁擁有'
+          - '      &7更高身份組的玩家。'
+          - '   &7已解鎖：{unlocked}'
+          name: '&6&l管理封禁：{enabled}'
+          material: BARRIER
+        entry_item_pickup:
+          lore:
+          - '&8✖ &7允許此身份組拾取'
+          - '   &7或丟棄物品？'
+          - '   &7已解鎖：{unlocked}'
+          name: '&6&l拾取與丟棄物品：{enabled}'
+          material: HOPPER
+        child_failure_priority:
+          lore:
+          - '&c您不被允許'
+          - '&c編輯此身份組的設置。'
+          - ' &8• &7它的優先級高於您，'
+          - '   &7或者您是此身份組'
+          - '   &7的成員。'
+          name: '&4&l身份組優先級'
+        entry_block_place:
+          lore:
+          - '&8✖ &7允許此身份組放置方塊？'
+          - '   &7已解鎖：{unlocked}'
+          name: '&6&l放置方塊：{enabled}'
+          material: OAK_PLANKS
+        entry_setting_edit_land:
+          lore:
+          - '&8✖ &7允許此身份組編輯自然權限？'
+          - '   &7已解鎖：{unlocked}'
+          name: '&6&l編輯自然權限：{enabled}'
+          material: skin:8449b9318e33158e64a46ab0de121c3d40000e3332c1574932b3c849d8fa0dc2
+        entry_interact_container:
+          lore:
+          - '&8✖ &7允許此身份組打開容器？'
+          - '   &7已解鎖：{unlocked}'
+          name: '&6&l打開容器：{enabled}'
+          material: CHEST
+        child_failure_access:
+          lore:
+          - '&c您不被允許'
+          - '&c編輯此區域中的身份組。'
+          - ' &8• &7領地擁有者可以給予您的'
+          - '   &7身份組相應的權限。'
+          name: '&4&l不允許'
+        entry_no_damage:
+          name: '&6&l無傷害：{enabled}'
+          lore:
+          - '&8✖ &7使此身份組的成員免疫'
+          - '   &7PvP 或怪物以外的任何傷害。'
+          - '    &8• &7來自玩家或怪物的傷害'
+          - '      &7可以通過各自的標誌進行切換。'
+          - '    &8• &7此標誌僅對伺服器管理員可見。'
+          material: CAKE
+        entry_block_break:
+          lore:
+          - '&8✖ &7允許此身份組破壞方塊？'
+          - '   &7已解鎖：{unlocked}'
+          name: '&6&l破壞方塊：{enabled}'
+          material: IRON_PICKAXE
+        entry_setting_edit_role:
+          lore:
+          - '&8✖ &7允許此身份組編輯身份組'
+          - '   &7設置並創建新身份組？'
+          - '    &8• &7他們將無法編輯'
+          - '      &7自己的身份組權限。'
+          - '    &8• &7您應該只給予非常值得'
+          - '      &7信任的玩家此權限。'
+          - '   &7已解鎖：{unlocked}'
+          name: '&6&l編輯身份組設置：{enabled}'
+          material: skin:e8b8c6a46d87cf86a55df214cf84bf45cca25edb9a676e96364dd6a6eea235b3
+        entry_interact_trapdoor:
+          lore:
+          - '&8✖ &7允許此身份組打開活板門？'
+          - '   &7已解鎖：{unlocked}'
+          name: '&6&l打開活板門：{enabled}'
+          material: OAK_TRAPDOOR
+        entry_setting_edit_taxes:
+          lore:
+          - '&8✖ &7允許此身份組編輯稅收？'
+          - '    &8• &7您應該只給予非常值得'
+          - '      &7信任的玩家此權限。'
+          - '   &7已解鎖：{unlocked}'
+          name: '&6&l編輯稅收：{enabled}'
+          material: GOLD_INGOT
+        child_failure_nation:
+          lore:
+          - '&c此身份組部分由國家 &4{nation} &c管理。'
+          - ' &8• &7只有國家可以更改此標誌：'
+          - '   &e/nations menu'
+          name: '&4&l身份組由國家管理'
+        entry_attack_animal:
+          lore:
+          - '&8✖ &7允許此身份組攻擊動物？'
+          - '   &7已解鎖：{unlocked}'
+          name: '&6&l攻擊動物：{enabled}'
+          material: BOW
+        entry_spawn_teleport:
+          lore:
+          - '&8✖ &7允許此身份組傳送到'
+          - '   &7傳送點。'
+          - '   &7已解鎖：{unlocked}'
+          name: '&6&l傳送到傳送點：{enabled}'
+          material: ENDER_EYE
+        entry_vehicle_use:
+          lore:
+          - '&8✖ &7允許此身份組使用載具？'
+          - '   &7已解鎖：{unlocked}'
+          name: '&6&l使用載具：{enabled}'
+          material: MINECART
+        entry_area_assign:
+          lore:
+          - '&8✖ &7允許此身份組創建區域'
+          - '   &7和調整區域大小？'
+          - '   &7已解鎖：{unlocked}'
+          name: '&6&l分配區域：{enabled}'
+          material: OAK_FENCE
+        entry_general_player:
+          lore:
+          - '&8✖ &7點擊切換：'
+          - '   &7已解鎖：{unlocked}'
+          - '    &8• &7描述：'
+          - '      {desc}'
+          name: '&6&l{flag}：{enabled}'
+          material: INHERIT
+        entry_interact_door:
+          lore:
+          - '&8✖ &7允許此身份組打開門？'
+          - '   &7已解鎖：{unlocked}'
+          name: '&6&l開門：{enabled}'
+          material: IRON_DOOR
+  war-declaration_tribute:
+    title: '&8貢品'
+    items:
+      default:
+        cancel-declaration:
+          lore:
+          - '&8✖ &7取消此宣戰。'
+          name: '&c&l取消宣戰'
+          material: skin:548d7d1e03e1af145b0125ab841285672b421265da2ab915015f9058438ba2d8
+          slots: 37
+        send-declaration:
+          lore:
+          - '&8✖ &7發送此宣戰'
+          - '   &7給敵人。'
+          name: '&a&l發送宣戰'
+          material: skin:ffec3d25ae0d147c342c45370e0e43300a4e48a5b43f9bb858babff756144dac
+          slots: 45
+        refresh_minus-1:
+          name: '&c&l減少 {value}'
+          material: REDSTONE
+          slots: 20
+          data:
+            modify: 1000
+        refresh_minus-2:
+          name: '&c&l減少 {value}'
+          material: REDSTONE
+          slots: 21
+          data:
+            modify: 100
+        refresh_minus-3:
+          name: '&c&l減少 {value}'
+          material: REDSTONE
+          slots: 22
+          data:
+            modify: 1
+        child_max-tribute:
+          lore:
+          - '&c您不能將貢品價值'
+          - '&c設置高於 &c{max}&c。'
+          - ' &8• &7最大貢品取決於'
+          - '   &7敵人的餘額。'
+          name: '&4&l已達最大值'
+        refresh_plus-3:
+          name: '&a&l增加 {value}'
+          material: GLOWSTONE_DUST
+          slots: 26
+          data:
+            modify: 1000
+        refresh_plus-1:
+          name: '&a&l增加 {value}'
+          material: GLOWSTONE_DUST
+          slots: 24
+          data:
+            modify: 1
+        refresh_plus-2:
+          name: '&a&l增加 {value}'
+          material: GLOWSTONE_DUST
+          slots: 25
+          data:
+            modify: 100
+        tribute:
+          lore:
+          - '&7敵人需要支付此金額'
+          - '&7才能投降。'
+          - ' &8• &7&l最大貢品：&c {max}'
+          - '   &7這取決於敵人的'
+          - '   &7餘額。'
+          - ' &8• &7&l如果貢品設置為 0：'
+          - '   &7敵人將無法'
+          - '   &7投降。'
+          name: '&7&l貢品：&c {tribute}'
+          material: GOLD_INGOT
+          slots: 23
+  area:
+    title: '&8{area}'
+    items:
+      default:
+        land-settings:
+          lore:
+          - '&8✖ &7編輯自然相關標誌，如'
+          - '   &7怪物生成、植物生長等。'
+          name: '&6&l自然權限'
+          material: skin:8449b9318e33158e64a46ab0de121c3d40000e3332c1574932b3c849d8fa0dc2
+          slots: 29
+        child_failure_rented:
+          lore:
+          - '&c當此區域被出租或出售時，'
+          - '&c您無法為其設置稅收。'
+          - ' &8• &7當前租戶：&3 {player}'
+          name: '&4已出租'
+        child_failure_access:
+          lore:
+          - '&7區域擁有者可以給予您的'
+          - '&7身份組相應的權限。'
+          - ' &8• &7權限：{flag}'
+          name: '&4不允許'
+        player-management:
+          lore:
+          - '&8✖ &7管理成員、封禁玩家、'
+          - '   &7邀請和成員申請。'
+          name: '&6&l玩家管理'
+          material: skin:e8b8c6a46d87cf86a55df214cf84bf45cca25edb9a676e96364dd6a6eea235b3
+          slots: 11
+        various:
+          lore:
+          - '&8✖ &7編輯區域名稱和'
+          - '   &7描述。'
+          name: '&6&l雜項設定'
+          material: BEACON
+          slots: 32
+        spawn:
+          lore:
+          - '&8✖ &b左鍵點擊'
+          - '   &7傳送到此區域的傳送點。'
+          - '&8✖ &9右鍵點擊'
+          - '   &7設置傳送點。'
+          name: '&6&l傳送'
+          material: ENDER_PEARL
+          slots: 9
+        roles:
+          lore:
+          - '&8✖ &7管理此區域的身份組。'
+          - '   &8• &7來自默認區域的身份組'
+          - '     &7會自動添加到'
+          - '     &7此區域。'
+          name: '&6&l身份組'
+          material: skin:e8b8c6a46d87cf86a55df214cf84bf45cca25edb9a676e96364dd6a6eea235b3
+          slots: 30
+        taxes:
+          lore:
+          - '&8✖ &7管理此區域的稅收。'
+          - '   &7稅收是按區域收取的。'
+          name: '&6&l稅收'
+          material: GOLD_INGOT
+          slots: 31
+        rental_setup:
+          name: '&6&l設置租賃'
+          lore:
+          - '&8✖ &7設置此區域為出租或出售。'
+          material: INHERIT
+          slots: 34
+        rental_setup_land:
+          name: '&6&l出售領地'
+          lore:
+          - '&8✖ &7設置整個領地為出售。'
+          - '   &8• &7整個領地或其默認區域 &8(&6{area}&8)'
+          - '     &7只能出售，無法設置為租賃。'
+          material: INHERIT
+          slots: 34
+        rental_setup_change_sell:
+          name: '&6&l更改出售報價'
+          lore:
+          - '&8✖ &b左鍵點擊'
+          - '   &7更新購買報價數值。'
+          - '   &7當前：'
+          - '    &8• &7費用：&c {cost}'
+          - ''
+          - '&8✖ &3丟棄'
+          - '   &7移除此報價。'
+          material: INHERIT
+          slots: 34
+        rental_setup_change_rent:
+          name: '&6&l更改租賃報價'
+          lore:
+          - '&8✖ &b左鍵點擊'
+          - '   &7更新租賃報價數值。'
+          - '   &7當前：'
+          - '    &8• &7間隔：&5 {interval}'
+          - '    &8• &7每期間費用：&c {cost}'
+          - '    &8• &7最大時間：&5 {max-time}'
+          - ''
+          - '&8✖ &3丟棄'
+          - '   &7移除此報價。'
+          material: INHERIT
+          slots: 34
+        child_failure_spawn_area:
+          name: '&4&l必須在區域內'
+          lore:
+          - '&c傳送點必須設置在區域內。'
+          - '&7您目前沒有站在裡面。'
+        child_failure_spawn_none:
+          name: '&4&l未設置傳送點'
+          lore:
+          - '&c此區域沒有設置傳送點。'
+        child_success_spawn_set:
+          name: '&a傳送點已設置'
+          lore:
+          - '&7您在當前位置設置了傳送點。'
+  list_area_players:
+    title: '&8{area} &7> &8受信任的玩家'
+    items:
+      default:
+        trust:
+          lore:
+          - '&8✖ &7在此區域信任一名玩家。'
+          - '   &7可用名額：&3 {players} &8/&c {max}'
+          name: '&a&l信任玩家'
+          material: skin:ffec3d25ae0d147c342c45370e0e43300a4e48a5b43f9bb858babff756144dac
+          slots: 40
+        child_failure_edit_player_land:
+          lore:
+          - '&c您無法編輯此玩家。'
+          - ' &8• &7他們的身份組 &6{role} &7擁有高於'
+          - '   &7或等於您的優先級。'
+          name: '&4&l身份組優先級'
+        entry_area:
+          lore:
+          - '&7身份組：{role}'
+          - ''
+          - '&8✖ &b左鍵點擊'
+          - '   &7更多資訊'
+          - '&8✖ &bSHIFT + 左鍵點擊'
+          - '   &7▲ 晉升'
+          - '&8✖ &9SHIFT + 右鍵點擊'
+          - '   &7▼ 降級'
+          - '&8✖ &3丟棄'
+          - '   &7取消信任'
+          name: '&e&l{player}'
+          material: INHERIT
+        child_failure_edit_player_area:
+          lore:
+          - '&c您無法編輯此玩家。'
+          - ' &8• &7他們的身份組 &6{role} &7擁有高於'
+          - '   &7或等於您的優先級。'
+          name: '&4&l身份組優先級'
+        child_failure_max-players:
+          lore:
+          - '&7此領地已達到成員'
+          - '&7最大數量 &3{max} &7名。'
+          name: '&4&l受信任玩家已滿'
+        refresh_toggle:
+          lore:
+          - '&8✖ &7僅顯示在此區域 &8(&6{area}&8)'
+          - '   &7受信任的玩家？'
+          - '    &8• &6&l如果禁用：'
+          - '      &7將顯示整個領地的玩家。'
+          name: '&6&l僅查看區域：{current}'
+          material: HOPPER
+          slots: 41
+        global-action:
+          name: '&6&l對所有區域執行：{current}'
+          lore:
+          - '&8✖ &7在整個領地信任或取消信任玩家？'
+          - '   &8• &7如果禁用：僅對區域 &6{area}'
+          - '     &7信任/取消信任玩家。'
+          material: skin:c9c8881e42915a9d29bb61a16fb26d059913204d265df5b439b3d792acd56
+          slots: 44
+        child_failure_priority:
+          lore:
+          - '&c您不被允許'
+          - '&c編輯此身份組的設置。'
+          - ' &8• &7它的優先級高於您，'
+          - '   &7或者您是同一身份組'
+          - '   &7的成員。'
+          name: '&4&l身份組優先級'
+        entry_area_all:
+          lore:
+          - '&7在這些區域受信任：'
+          - '{areas}'
+          - ''
+          - '&8✖ &b左鍵點擊'
+          - '   &7查看更多資訊。'
+          - '&8✖ &3丟棄'
+          - '   &7取消信任'
+          name: '&e&l{player}'
+          material: INHERIT
+        child_failure_access:
+          lore:
+          - '&c您不被允許取消信任'
+          - '&c玩家。'
+          - ' &8• &7領地擁有者可以給予您的'
+          - '   &7身份組相應的權限。'
+          name: '&4&l無權限'
+        untrust:
+          lore:
+          - '&8✖ &7從此區域取消信任玩家。'
+          name: '&c&l取消信任玩家'
+          material: skin:548d7d1e03e1af145b0125ab841285672b421265da2ab915015f9058438ba2d8
+          slots: 42
+        child_failure_owner:
+          lore:
+          - '&c擁有者無法被取消信任。'
+          - ' &8• &7可以通過執行 &e/{cmd}'
+          - '   &7來設置新擁有者。'
+          name: '&4&l擁有者'
+        child_failure_tenant:
+          lore:
+          - '&c租戶無法被取消信任，'
+          - '&c且其身份組無法更改。'
+          - ' &8• &7可以通過執行 &e/{cmd}'
+          - '   &7來移除租戶。'
+          name: '&4&l租戶'
+        child_failure_setrole:
+          lore:
+          - '&c您不被允許設置身份組。'
+          - '&8• &7領地擁有者可以給予您的'
+          - '  &7身份組相應的權限。'
+          name: '&4&l無權限'
+        child_failure_self:
+          lore:
+          - '&7請使用 &e/lands leave'
+          - '&7來離開領地。'
+          name: '&4&l無法取消信任自己'
+  list_admin_lands:
+    title: '&8管理員領地'
+    items:
+      default:
+        add:
+          lore:
+          - '&8✖ &7將普通領地轉換為'
+          - '   &7管理員領地。'
+          name: '&a&l轉換為管理員領地'
+          material: skin:ffec3d25ae0d147c342c45370e0e43300a4e48a5b43f9bb858babff756144dac
+          slots: 40
+        entry_object:
+          lore:
+          - '{title}'
+          - '&8✖ &7打開領地選單。'
+          name: '&2&l{land}'
+          material: INHERIT
+        convert:
+          lore:
+          - '&8✖ &7將管理員領地轉換回'
+          - '   &7普通領地。'
+          name: '&e&l轉換回普通領地'
+          material: skin:1811917c644f04f56b68c9c71b33ac082c2601c24409be78c2063d4df2a86525
+          slots: 41
+        delete:
+          lore:
+          - '&8✖ &7完全刪除管理員領地。'
+          name: '&c&l完全刪除'
+          material: skin:548d7d1e03e1af145b0125ab841285672b421265da2ab915015f9058438ba2d8
+          slots: 42
+  list_player_nations:
+    title: '&8您的國家'
+    items:
+      default:
+        entry_nation_edit:
+          lore:
+          - '&7此國家已通過 &3/lands edit &8<&3capital&8>&7 設置為您的主要國家。'
+          - '&7指令將對此國家執行。'
+          - '&8✖ &7打開國家選單。'
+          - '&8✖ &9右鍵點擊'
+          - '   &7查看關於此國家的'
+          - '   &7一般資訊。'
+          name: '&9&l{nation}'
+          material: skin:eef425b4db7d62b200e89c013e421a9e110bfb27f2d8b9f5884d10104d00f4f4
+        entry_nation_own:
+          lore:
+          - '&7您擁有此國家。'
+          - ' &8• &7領地：{lands}'
+          - ' &8• &7區塊：{chunks}'
+          - ' &8• &7總成員：{members}'
+          - '&8✖ &7打開國家選單。'
+          - '&8✖ &9右鍵點擊'
+          - '   &7查看關於此國家的'
+          - '   &7一般資訊。'
+          name: '&9&l{nation}'
+          material: INHERIT
+        entry_nation:
+          lore:
+          - '&7您在此國家中受信任。'
+          - ' &8• &7領地：{lands}'
+          - ' &8• &7總區塊：{chunks}'
+          - ' &8• &7總成員：{members}'
+          - '&8✖ &7打開國家選單。'
+          - '&8✖ &9右鍵點擊'
+          - '   &7查看關於此國家的'
+          - '   &7一般資訊。'
+          name: '&9&l{nation}'
+          material: INHERIT
+  player-management:
+    title: '&8玩家管理'
+    items:
+      default:
+        members:
+          lore:
+          - '&8✖ &7管理成員。'
+          name: '&6&l成員'
+          material: skin:e8b8c6a46d87cf86a55df214cf84bf45cca25edb9a676e96364dd6a6eea235b3
+          slots: 11
+        members_online:
+          name: '&6&l在線成員'
+          lore:
+          - '&8✖ &7查看在線的成員。'
+          material: CLOCK
+          slots: 32
+        invites:
+          lore:
+          - '&8✖ &7管理發出的邀請。'
+          name: '&6&l邀請'
+          material: WRITABLE_BOOK
+          slots: 15
+        banned:
+          lore:
+          - '&8✖ &7管理封禁玩家。'
+          name: '&6&l封禁'
+          material: BARRIER
+          slots: 13
+        membership-requests:
+          lore:
+          - '&8✖ &7管理收到的成員申請。'
+          name: '&6&l成員申請'
+          material: BOOKSHELF
+          slots: 17
+  war:
+    title: '&8戰爭'
+    items:
+      default:
+        war_points_declaration:
+          lore:
+          - '&7一個隊伍需要 &3{points} &7點數才能獲勝。'
+          - ' &8• &7擊殺：&3{p_kill} 點'
+          - ' &8• &7佔領：&3{p_cap} 點'
+          - '    &8• &7要佔領敵方區域，請在其內部'
+          - '      &7放置一面佔領旗幟。您可以在'
+          - '      &7此選單中查看其合成配方。'
+          - ''
+          - ' &8• &7戰爭將開始於：&5 {time}'
+          name: '&6&l點數分配'
+          material: IRON_INGOT
+          slots: 13
+        child_failure_permission:
+          lore:
+          - '&c您不被允許對 &8({object}&8)'
+          - '&c執行此操作。'
+          - ' &8• &7擁有者可以給予您'
+          - '   &7執行此操作的權限。'
+          - '   &7權限標誌：{flag}'
+          name: '&4&l不允許'
+        child_failure_surrender:
+          lore:
+          - '&c敵人不允許'
+          - '&c您投降。'
+          - ' &8• &7這是因為他們沒有'
+          - '   &7設置貢品。他們可以在'
+          - '   &7戰爭選單中設置：&e/wars menu'
+          name: '&4&l投降被拒絕'
+        tribute_attacker_mutual:
+          lore:
+          - '&8✖ &7在此戰爭中投降'
+          - '   &7您將需要支付 &c{tribute-att}'
+          - '   &7作為給防守方的貢品。'
+          - '    &8• &7如果貢品等於 0：'
+          - '      &7防守方將無法'
+          - '      &7投降。'
+          - '    &8• &7&l如果防守方投降：'
+          - '      &7他們需要支付 &c{tribute}'
+          - '      &7給您。'
+          name: '&6&l貢品：&c {tribute}'
+          material: GOLD_INGOT
+          slots: 29
+        recipe:
+          lore:
+          - '&7點擊此處查看'
+          - '&7佔領旗幟的合成配方。'
+          name: '&6&l佔領旗幟配方'
+          material: BEACON
+          slots: 15
+        tribute_defender:
+          lore:
+          - '&8✖ &7在此戰爭中投降'
+          - '    &8• &7您將需要支付 &c{tribute}'
+          - '      &7作為給進攻方的貢品。'
+          - '    &8• &7如果貢品等於 0：'
+          - '      &7進攻方不接受'
+          - '      &7投降。'
+          name: '&6&l投降：&c {tribute}'
+          material: GOLD_INGOT
+          slots: 29
+        child_failure_none:
+          lore:
+          - '&c敵人 {enemy} &c沒有領地'
+          - '&c可以傳送。'
+          name: '&4&l無領地'
+        child_failure_attacker:
+          lore:
+          - '&7進攻方完全不允許'
+          - '&7在戰爭中投降。'
+          name: '&4&l無法投降'
+        flags:
+          name: '&6&l啟用標誌'
+          lore:
+          - '&7參與的玩家可以在受影響的領地中'
+          - '&7執行以下事情：'
+          - '{settings}'
+          material: IRON_PICKAXE
+          slots: 14
+        child_failure_cost:
+          lore:
+          - '&c您 &8({object}&8) &c沒有足夠的'
+          - '&c錢來支付 &4{tribute}&c 的貢品。'
+          name: '&4&l餘額不足'
+        spawn:
+          lore:
+          - '&7傳送到敵人邊界。'
+          name: '&6&l傳送點'
+          material: ENDER_PEARL
+          slots: 9
+        declaration_start:
+          lore:
+          - '&7戰爭將在 &5{time} &7後開始。'
+          - '&7在那之前，每個隊伍都有時間準備。'
+          name: '&6&l開始'
+          material: CLOCK
+          slots: 15
+        tribute_attacker:
+          lore:
+          - '&8✖ &b左鍵點擊'
+          - '   &7更改此戰爭的貢品價值。'
+          - '    &8• &7如果貢品等於 0：'
+          - '      &7防守方將無法'
+          - '      &7投降。'
+          - '    &8• &7如果防守方投降：'
+          - '      &7防守方需要支付 &c{tribute}'
+          - '      &7給您。'
+          - ''
+          - '&8✖ &9右鍵點擊'
+          - '   &7如果您作為進攻方想要'
+          - '   &7投降，您將需要支付'
+          - '   &c{tribute-att} &7給防守方。'
+          name: '&6&l貢品：&c {tribute}'
+          material: GOLD_INGOT
+          slots: 29
+        war_attackers:
+          material: IRON_SWORD
+          slots: 11
+        war_defenders:
+          material: SHIELD
+          slots: 12
+        war_points:
+          material: IRON_INGOT
+          slots: 13
+  list_wars:
+    title: '&8進行中的戰爭'
+    items:
+      default:
+        entry_object:
+          name: '{attacker}&7 對戰 {defender}'
+          lore:
+          - ' &8• &7進度：&3 {points} / {points_towin} &7點'
+          - '   {points_bar}'
+          - ''
+          - ' &8• &7超時：&5{timeout}'
+          - ' &8• &7進攻方：{attacker}'
+          - ' &8• &7防守方：{defender}'
+          material: IRON_SWORD
+  admin_main:
+    title: '&8管理員主選單'
+    items:
+      default:
+        lands:
+          lore:
+          - '&8✖ &7查看和管理管理員領地。'
+          - '    &8• &7要進一步編輯管理員領地，執行'
+          - '      &3/lands edit &8<&3land&8>&7，就像'
+          - '      &7您對普通領地所做的一樣。'
+          - '    &8• &7管理員領地無需支付任何維護費'
+          - '      &7且不能參與戰爭。雖然'
+          - '      &7其擁有者自動設置為'
+          - '      &7"Server"，您仍然可以通過'
+          - '      &7執行 &3/lands setowner &7來更改它。'
+          name: '&6&l管理管理員領地'
+          material: skin:8449b9318e33158e64a46ab0de121c3d40000e3332c1574932b3c849d8fa0dc2
+          slots: 25
+        child_failure_world:
+          lore:
+          - '&c您當前所在的世界'
+          - '&c必須是 Lands 佔領世界。'
+          - ' &8• &7您可以通過編輯'
+          - '   &7"claim-worlds_list" 選項'
+          - '   &7在配置中添加佔領世界。'
+          name: '&4&l非 Lands 世界'
+        wilderness:
+          lore:
+          - '&8✖ &7切換野外的身份組和'
+          - '   &7自然權限。'
+          name: '&6&l野外權限'
+          material: NAME_TAG
+          slots: 21
+  list_membership-requests:
+    title: '&8成員申請'
+    items:
+      default:
+        child_failure_player_own-land:
+          lore:
+          - '&c無法信任此玩家，因為'
+          - '&c他們現在擁有自己的領地。'
+          - '&7他們必須先刪除他們的領地。'
+          name: '&4&l擁有自己的領地'
+        child_failure_land_max-members:
+          lore:
+          - '&c{object}&7 已達到其成員'
+          - '&c最大數量。'
+          name: '&4&l無法再信任更多'
+        child_failure_player_banned:
+          lore:
+          - '&c無法信任玩家 &4{player}&c，'
+          - '&c因為他們已被封禁。'
+          - ' &8• &7解封：&e/lands unban'
+          name: '&4&l已被封禁'
+        entry_object:
+          lore:
+          - '&7時間：&5{time}&7 前'
+          - ''
+          - '&8✖ &b左鍵點擊'
+          - '   &7接受申請並信任他們。'
+          - '&8✖ &9右鍵點擊'
+          - '   &7關於他們的更多資訊。'
+          - '&8✖ &3丟棄'
+          - '   &7拒絕申請。'
+          name: '&6&l{name}'
+          material: INHERIT
+        membership_accept:
+          lore:
+          - '&8✖ &7成員申請是否應'
+          - '   &7自動被接受？'
+          - '  &8• &7這意味著任何人都可以'
+          - '    &7加入您的領地。'
+          - '  &8• &7新成員將獲得'
+          - '    &7{role} &7身份組。'
+          name: '&6&l自動接受：{status}'
+          material: REDSTONE
+          slots: 42
+        child_failure_player_max-lands:
+          lore:
+          - '&c該玩家已達到他們可以同時'
+          - '&c加入的領地最大數量。'
+          name: '&4&l無法加入更多領地'
+      patches:
+        all:
+          category:
+            slots: 40
+          category_members:
+            slots: 40
+  list_player_lands:
+    title: '&8您的領地'
+    items:
+      default:
+        entry_land_own:
+          lore:
+          - '&7您擁有此領地。'
+          - ' &8• &7國家：&9 {nation}'
+          - ' &8• &7區塊：&3 {chunks} &7/&c {max-chunks}'
+          - '&8✖ &b左鍵點擊'
+          - '   &7管理此領地。'
+          - '&8✖ &bSHIFT + 左鍵點擊'
+          - '   &7選擇為 &e/lands edit &7領地。'
+          - '   &7指令將對'
+          - '   &7此領地執行。'
+          - '&8✖ &9右鍵點擊'
+          - '   &7查看關於此領地的'
+          - '   &7一般資訊。'
+          name: '&2&l{land}'
+          material: INHERIT
+        entry_camp_edit:
+          lore:
+          - '&7您已將此營地設置為您的'
+          - '&e/lands edit &7領地。指令將'
+          - '&7對此領地執行。'
+          - '&7營地是無法擴張且'
+          - '&7無需支付維護費的領地。'
+          - '&7&l此營地將在：'
+          - '&5~{time} &7後過期'
+          - '&8✖ &b左鍵點擊'
+          - '   &7管理此營地。'
+          - '&8✖ &bSHIFT + 左鍵點擊'
+          - '   &7選擇為 &e/lands edit &7領地。'
+          - '   &7指令將對'
+          - '   &7此領地執行。'
+          - '&8✖ &9右鍵點擊'
+          - '   &7查看關於此營地的'
+          - '   &7一般資訊。'
+          name: '&2&l{land}'
+          material: INHERIT
+        entry_camp_own:
+          lore:
+          - '&7您擁有此營地。營地是無法'
+          - '&7擴張且無需支付維護費的'
+          - '&7領地。'
+          - '&7&l此營地將在：'
+          - '&5~{time} &7後過期'
+          - '&8✖ &b左鍵點擊'
+          - '   &7管理此營地。'
+          - '&8✖ &bSHIFT + 左鍵點擊'
+          - '   &7選擇為 &e/lands edit &7領地。'
+          - '   &7指令將對'
+          - '   &7此領地執行。'
+          - '&8✖ &9右鍵點擊'
+          - '   &7查看關於此營地的'
+          - '   &7一般資訊。'
+          name: '&2&l{land}'
+          material: INHERIT
+        entry_camp:
+          lore:
+          - '&7您在此營地中受信任。'
+          - '&7營地是無法擴張且'
+          - '&7無需支付維護費的領地。'
+          - '&7&l此營地將在：'
+          - '&5~{time} &7後過期'
+          - '&8✖ &b左鍵點擊'
+          - '   &7管理此營地。'
+          - '&8✖ &bSHIFT + 左鍵點擊'
+          - '   &7選擇為 &e/lands edit &7領地。'
+          - '   &7指令將對'
+          - '   &7此領地執行。'
+          - '&8✖ &9右鍵點擊'
+          - '   &7查看關於此營地的'
+          - '   &7一般資訊。'
+          name: '&2&l{land}'
+          material: INHERIT
+        entry_land:
+          lore:
+          - '&7您在此領地中受信任。'
+          - ' &8• &7國家：&9 {nation}'
+          - ' &8• &7區塊：&3 {chunks} &7/&c {max-chunks}'
+          - '&8✖ &b左鍵點擊'
+          - '   &7管理此領地。'
+          - '&8✖ &bSHIFT + 左鍵點擊'
+          - '   &7選擇為 &e/lands edit &7領地。'
+          - '   &7指令將對'
+          - '   &7此領地執行。'
+          - '&8✖ &9右鍵點擊'
+          - '   &7查看關於此領地的'
+          - '   &7一般資訊。'
+          name: '&2&l{land}'
+          material: INHERIT
+        entry_land_edit:
+          lore:
+          - '&7您已將此領地設置為您的'
+          - '&e/lands edit &7領地。指令將'
+          - '&7對此領地執行。'
+          - '&8✖ &b左鍵點擊'
+          - '   &7管理此領地。'
+          - '&8✖ &bSHIFT + 左鍵點擊'
+          - '   &7選擇為 &e/lands edit &7領地。'
+          - '   &7指令將對'
+          - '   &7此領地執行。'
+          - '&8✖ &9右鍵點擊'
+          - '   &7查看關於此領地的'
+          - '   &7一般資訊。'
+          name: '&2&l{land}'
+          material: skin:eef425b4db7d62b200e89c013e421a9e110bfb27f2d8b9f5884d10104d00f4f4
+  player_invite:
+    title: '&8{land}'
+    items:
+      default:
+        child_failure_banned:
+          lore:
+          - '&c您無法加入領地 &4{land} &c的'
+          - '&c區域 &4{area}&c，因為他們'
+          - '&c已封禁您。'
+          name: '&4&l您已被封禁'
+        deny:
+          lore:
+          - '&8✖ &7拒絕此邀請。'
+          name: '&c&l拒絕'
+          material: RED_STAINED_GLASS_PANE
+          slots: 24-27
+        accept_owner:
+          lore:
+          - '&8✖ &7接受此邀請。'
+          - '   &7稅款：&c {tax}'
+          - '   &7維護費：&c {upkeep}'
+          name: '&a&l接受'
+          material: LIME_STAINED_GLASS_PANE
+          slots: 19-22
+        accept_merge:
+          lore:
+          - '&8✖ &7接受將您的領地 &2{merge}'
+          - '   &7合併到 &2{land} &7的請求。'
+          name: '&a&l接受'
+          material: LIME_STAINED_GLASS_PANE
+          slots: 19-22
+        accept_trust:
+          lore:
+          - '&8✖ &7接受此邀請。'
+          - '   &7稅款：&c {tax}'
+          name: '&a&l接受'
+          material: LIME_STAINED_GLASS_PANE
+          slots: 19-22
+        child_failure_inviteOwner:
+          lore:
+          - '&c您無法加入此領地。'
+          - ' &8• &7您不被允許同時擁有'
+          - '   &7自己的領地並在另一個'
+          - '   &7領地中受信任。'
+          name: '&4&l領地擁有者邀請'
+        child_failure_lands:
+          lore:
+          - '&c您無法加入另一個領地。'
+          - ' &8• &7您已達到您可以受信任的'
+          - '   &7領地最大數量 &3{max} &7個。'
+          name: '&4&l領地數量上限'
+        child_failure_members:
+          lore:
+          - '&c無法在領地 &4{land} &c中信任您。'
+          - ' &8• &7他們已達到成員'
+          - '   &7最大數量 &3{max} &7名。'
+          name: '&4&l成員已滿'
+        child_failure_war:
+          lore:
+          - '&c您目前無法加入領地'
+          - '&4{land}&c，因為他們正參與'
+          - '&c一場即將到來或進行中的戰爭。'
+          name: '&4&l參與戰爭中'
+        info:
+          lore:
+          - ' &8• &7區域：&6 {area}'
+          - ' &8• &7領地：&2 {land}'
+          - ' &8• &7接收時間：&5 {time}'
+          - ' &8• &7發送者：{sender}'
+          name: '&6&l資訊'
+          material: OAK_SIGN
+          slots: 23
+  list_rentables:
+    title: '&8可租賃'
+    items:
+      default:
+        refresh_type:
+          lore:
+          - '&8✖ &7顯示可購買'
+          - '   &7或可租賃的物件？'
+          name: '&7&l類型：{type}'
+          material: COMPARATOR
+          slots: 42
+        entry_land_buy:
+          lore:
+          - '&8• &7費用：&c {costs}'
+          - '&8✖ &7傳送'
+          name: '&a&l購買領地：&2 {land}'
+          material: INHERIT
+        entry_area_buy:
+          lore:
+          - '&8• &7大小：{size} 方塊'
+          - '&8• &7費用：&c {costs}'
+          - '&8• &7領地：{land}'
+          - '&8✖ &7傳送'
+          name: '&a&l購買：&6 {area}'
+          material: INHERIT
+        refresh_sort:
+          lore:
+          - '&8✖ &7點擊切換排序模式。'
+          name: '&7&l排序方式：{mode}'
+          material: HOPPER
+          slots: 41
+        entry_area_rent:
+          lore:
+          - '&8• &7大小：{size} 方塊'
+          - '&8• &7費用：每 &5{time} &c{costs}'
+          - '&8• &7最大時間：{max}'
+          - '&8• &7領地：{land}'
+          - '&8✖ &7傳送'
+          name: '&e&l租賃：&6 {area}'
+          material: INHERIT
+        child_failure_cooldown:
+          lore:
+          - '&7您需要再等待 &5{time}'
+          - '&7才能再次傳送到報價地點。'
+          name: '&4&l冷卻中'
+  action-confirm:
+    title: '&8確認此操作'
+    items:
+      default:
+        confirm:
+          name: '&a&l確認'
+          material: LIME_STAINED_GLASS_PANE
+          slots:
+          - 1-4
+          - 10-13
+          - 19-22
+          - 28-31
+          - 37-40
+          sound_click: entity.player.levelup
+        cancel:
+          name: '&c&l取消'
+          material: RED_STAINED_GLASS_PANE
+          slots:
+          - 6-9
+          - 15-18
+          - 24-27
+          - 33-36
+          - 42-45
+          sound_click: block.anvil.hit
+        info:
+          lore:
+          - '&7點擊 &a&l確認 &7以確認或'
+          - '&c&l取消 &7以中止此操作。'
+          name: '&6&l確認此操作'
+          material: OAK_SIGN
+          slots:
+          - 5
+          - 14
+          - 23
+          - 32
+          - 41
+  admin_wilderness:
+    title: '&8野外權限'
+    items:
+      default:
+        management:
+          lore:
+          - '&8✖ &7編輯來自第三方插件的'
+          - '   &7管理員權限，這些權限'
+          - '   &7可在野外切換。'
+          name: '&6&l管理權限'
+          material: GOLD_INGOT
+          slots: 23
+        action:
+          lore:
+          - '&8✖ &7編輯動作權限，如'
+          - '   &7破壞方塊等。'
+          name: '&6&l動作權限'
+          material: IRON_PICKAXE
+          slots: 20
+        landflags:
+          lore:
+          - '&8✖ &7切換自然權限，如'
+          - '   &7怪物生成等。'
+          name: '&6&l自然權限'
+          material: skin:8449b9318e33158e64a46ab0de121c3d40000e3332c1574932b3c849d8fa0dc2
+          slots: 26
+  object_info:
+    title: '&8{object}'
+    items:
+      default:
+        membership-request_not-looking:
+          lore:
+          - '&c此領地目前不招收'
+          - '&c新成員。'
+          name: '&6&l申請加入'
+          material: BOOKSHELF
+          slots: 33
+        level:
+          lore:
+          - '&8✖ &7點擊此處查看關於'
+          - '   &7當前和下一等級的資訊。'
+          name: '&6&l等級'
+          material: BEACON
+          slots: 15
+        created:
+          lore:
+          - '&5{date}'
+          name: '&6&l已創建'
+          material: CLOCK
+          slots: 11
+        players:
+          lore:
+          - '&e{players}'
+          name: '&6&l玩家 &8(&7{amount}&8)'
+          material: skin:e8b8c6a46d87cf86a55df214cf84bf45cca25edb9a676e96364dd6a6eea235b3
+          slots: 13
+        lands:
+          lore:
+          - '&e{lands}'
+          name: '&6&l領地 &8(&7{amount}&8)'
+          material: skin:8449b9318e33158e64a46ab0de121c3d40000e3332c1574932b3c849d8fa0dc2
+          slots: 13
+        membership-request:
+          lore:
+          - '&8✖ &b左鍵點擊'
+          - '   &7申請加入。'
+          - '&8✖ &9右鍵點擊'
+          - '   &7撤銷加入申請。'
+          name: '&6&l申請加入'
+          material: BOOKSHELF
+          slots: 33
+        war:
+          lore:
+          - ' &8• &7勝：{won}'
+          - ' &8• &7敗：{lost}'
+          - '   &8= &7勝率：&3 {wlr}'
+          - '&6&l擊殺比率：'
+          - ' &8• &7擊殺：{kills}'
+          - ' &8• &7死亡：{deaths}'
+          - '   &8= &7KDR：&3 {kdr}'
+          - '&8• &7佔領：{captures}'
+          name: '&6&l勝率：'
+          material: IRON_SWORD
+          slots: 31
+        level_camp:
+          lore:
+          - '&c營地沒有等級。'
+          name: '&6&l等級'
+          material: BEACON
+          slots: 15
+        relations:
+          lore:
+          - '&8✖ &7查看外交關係。'
+          name: '&6&l外交關係'
+          material: LIME_BANNER
+          slots: 29
+  list_admin_wilderness_landflags:
+    title: '&8自然權限'
+  list_area_roles:
+    title: '&8{area} &7> &8身份組'
+    items:
+      default:
+        child_failure_max-roles:
+          lore:
+          - '&c此區域已達到'
+          - '&c&4 {max} &c個身份組的最大數量。'
+          name: '&4&l身份組已滿'
+        child_failure_access:
+          lore:
+          - '&c您不被允許在此區域'
+          - '&c編輯身份組。'
+          - ' &8• &7領地擁有者可以給予您的'
+          - '   &7身份組相應的權限。'
+          name: '&4&l不允許'
+        entry_object_system_priority:
+          lore:
+          - '&8✖ &b左鍵點擊'
+          - '   &7編輯此身份組。'
+          - '&8✖ &bSHIFT + 左鍵點擊'
+          - '   &7提高優先級'
+          - '&8✖ &9SHIFT + 右鍵點擊'
+          - '   &7降低優先級'
+          name: '&7&l{role}'
+          material: INHERIT
+        entry_object_normal:
+          lore:
+          - '&8✖ &b左鍵點擊'
+          - '   &7編輯此身份組。'
+          - '&8✖ &bSHIFT + 左鍵點擊'
+          - '   &7提高優先級'
+          - '&8✖ &9SHIFT + 右鍵點擊'
+          - '   &7降低優先級'
+          - '&8✖ &3丟棄'
+          - '   &7刪除此身份組。'
+          name: '&7&l{role}'
+          material: INHERIT
+        entry_object_system:
+          lore:
+          - '&8✖ &b左鍵點擊'
+          - '   &7編輯此身份組。'
+          name: '&7&l{role}'
+          material: INHERIT
+        create:
+          lore:
+          - '&8✖ &7創建一個新身份組。'
+          - '   &7可用：&3 {roles} &8/&c {max}'
+          name: '&a&l創建身份組'
+          material: skin:ffec3d25ae0d147c342c45370e0e43300a4e48a5b43f9bb858babff756144dac
+          slots: 40
+        child_failure_required:
+          lore:
+          - '&c您無法刪除此身份組。'
+          - ' &8• &7玩家管理需要'
+          - '   &7使用它。'
+          name: '&4&l身份組為必需'
+        delete:
+          lore:
+          - '&8✖ &7刪除此區域的一個身份組。'
+          name: '&c&l刪除身份組'
+          material: skin:548d7d1e03e1af145b0125ab841285672b421265da2ab915015f9058438ba2d8
+          slots: 42
+        child_failure_priority:
+          lore:
+          - '&c您不被允許編輯'
+          - '&c此身份組的設置。'
+          - ' &8• &7它的優先級高於您，'
+          - '   &7或者您是它的成員。'
+          name: '&4&l身份組優先級'
+  list_player_map:
+    title: 地圖
+    items:
+      default:
+        entry_chunk_position:
+          name: '&6&l當前位置'
+          lore:
+          - '&7這是您的當前位置。'
+          material: INHERIT
+        entry_chunk_wilderness:
+          name: '&2野外'
+          lore:
+          - '&8✖ &7點擊以佔領此區塊。'
+          material: GREEN_STAINED_GLASS_PANE
+        entry_chunk_untrusted:
+          name: '&4{land}'
+          lore:
+          - '&c您在此區塊未受信任。'
+          - '&8✖ &7查看關於此領地的資訊。'
+          material: RED_STAINED_GLASS_PANE
+        entry_chunk_owner:
+          name: '&a{land}'
+          lore:
+          - '&7您擁有此領地。'
+          - '&8✖ &7打開此領地的選單。'
+          material: LIME_STAINED_GLASS_PANE
+        entry_chunk_trusted:
+          name: '&e{land}'
+          lore:
+          - '&7您在此區塊受信任。'
+          - '&8✖ &7打開此領地的選單。'
+          material: YELLOW_STAINED_GLASS_PANE
+        refresh_move_up:
+          name: '&6&l向{direction}導航'
+          material: skin:45c588b9ec0a08a37e01a809ed0903cc34c3e3f176dc92230417da93b948f148
+          slots: 5
+        refresh_move_down:
+          name: '&6&l向{direction}導航'
+          material: skin:1cb8be16d40c25ace64e09f6086d408ebc3d545cfb2990c5b6c25dabcedeacc
+          slots: 50
+        refresh_move_left:
+          name: '&6&l向{direction}導航'
+          material: skin:76ebaa41d1d405eb6b60845bb9ac724af70e85eac8a96a5544b9e23ad6c96c62
+          slots: 19
+        refresh_move_right:
+          name: '&6&l向{direction}導航'
+          material: skin:8399e5da82ef7765fd5e472f3147ed118d981887730ea7bb80d7a1bed98d5ba
+          slots: 27
+        refresh_reset-pos:
+          name: '&6&l重置位置'
+          lore:
+          - '&8✖ &7重置當前位置。'
+          material: skin:22e4ad83c4938d9e5fc589e60c8010be2480e08d834529cec0da13bdf2538555
+          slots: 54
+        back:
+          slots: 46
+    size: 54
+    entries: 1-54
+  list_player_invites:
+    title: '&8收到的邀請 & 請求'
+    items:
+      default:
+        entry_object_owner:
+          lore:
+          - '&8✖ &7回應此邀請並查看更多資訊。'
+          name: '&2&l{land} &7- &6&l成為擁有者'
+          material: INHERIT
+        entry_object_merge:
+          lore:
+          - '&8✖ &7決定是否要將您的'
+          - '   &7領地 &2{merge}&7 合併到 &2{land}&7。'
+          name: '&2&l{land} &7- &6&l合併您的領地'
+          material: INHERIT
+        entry_object_trust:
+          lore:
+          - '&8✖ &7回應此邀請並查看更多資訊。'
+          name: '&2&l{land} &7- &6&l成員邀請'
+          material: INHERIT
+  list_land_areas:
+    title: '&8區域'
+    items:
+      default:
+        child_failure_rented:
+          lore:
+          - '&c當此區域被出租或出售時，'
+          - '&c您無法編輯它。'
+          - ' &8• &7當前租戶：&3 {player}'
+          name: '&4&l已出租'
+        entry_area_default:
+          lore:
+          - '&7{description}'
+          - '&8✖ &7打開此區域的'
+          - '   &7選單。'
+          name: '&6&l{area}'
+          material: INHERIT
+        child_failure_access:
+          lore:
+          - '&c您不被允許在此領地'
+          - '&c刪除區域。'
+          - ' &8• &7領地擁有者可以給予您的'
+          - '   &7身份組權限來分配區域。'
+          name: '&4&l不允許'
+        entry_area:
+          lore:
+          - '&7{description}'
+          - ''
+          - '&8✖ &7管理此區域。'
+          - '&8✖ &3丟棄'
+          - '   &7刪除此區域。'
+          name: '&6&l{area}'
+          material: INHERIT
+        create:
+          lore:
+          - '&8✖ &7為此領地創建一個新區域。'
+          - '   &7可用：&3 {areas} &8/&c {max}'
+          name: '&a&l創建區域'
+          material: skin:ffec3d25ae0d147c342c45370e0e43300a4e48a5b43f9bb858babff756144dac
+          slots: 40
+        entry_area-setup:
+          lore:
+          - '&81. &7執行 &e/lands selection &7並'
+          - '   &7選擇左下和右上角。'
+          - '&82. &7執行 &e/{cmd}'
+          - '  &7將選區分配給此區域。'
+          - '&8✖ &3丟棄'
+          - '   &7刪除此區域。'
+          name: '&c&l設置'
+          material: ACACIA_FENCE
+        child_failure_untrusted:
+          lore:
+          - '&c您不被允許打開'
+          - '&c此區域的選單。'
+          - ' &8• &7您需要在此區域'
+          - '   &7受信任。'
+          name: '&4&l未受信任'
+        child_failure_default:
+          lore:
+          - '&c您無法刪除此領地的'
+          - '&c默認區域。'
+          - ' &8• &7新佔領的土地將屬於它。'
+          name: '&4&l默認區域'
+        child_failure_max-areas:
+          lore:
+          - '&c此領地已達到'
+          - '&c&4 {max} &c個區域的最大數量。'
+          name: '&4&l區域已滿'
+        delete:
+          lore:
+          - '&8✖ &7刪除此領地的一個'
+          - '   &7區域。'
+          name: '&c&l刪除區域'
+          material: skin:548d7d1e03e1af145b0125ab841285672b421265da2ab915015f9058438ba2d8
+          slots: 42
+  list_area_banned:
+    title: '&8{area} &7> &8封禁玩家'
+    items:
+      default:
+        unban:
+          lore:
+          - '&8✖ &7從此區域解封玩家。'
+          name: '&a&l解封玩家'
+          material: skin:548d7d1e03e1af145b0125ab841285672b421265da2ab915015f9058438ba2d8
+          slots: 42
+        entry_area_all:
+          lore:
+          - '&7在這些區域被封禁：'
+          - '{areas}'
+          - ''
+          - '&8✖ &7查看更多資訊。'
+          - '&8✖ &3丟棄'
+          - '   &7解封'
+          name: '&e&l{player}'
+          material: INHERIT
+        entry_area:
+          lore:
+          - '&7此玩家在此區域被封禁。'
+          - '&8✖ &7查看更多資訊。'
+          - '&8✖ &3丟棄'
+          - '   &7解封'
+          name: '&e&l{player}'
+          material: INHERIT
+        refresh_toggle:
+          lore:
+          - '&8✖ &7僅顯示在此區域 &8(&6{area}&8)'
+          - '   &7被封禁的玩家？'
+          - '    &8• &6&l如果禁用：'
+          - '      &7將顯示整個領地的封禁。'
+          - '      &7也允許您封禁或解封'
+          - '      &7整個領地的玩家。'
+          name: '&6&l僅查看區域：{current}'
+          material: HOPPER
+          slots: 41
+        global-action:
+          name: '&6&l對所有區域執行：{current}'
+          lore:
+          - '&8✖ &7在整個領地封禁或解封玩家？'
+          - '   &8• &7如果禁用：僅對區域 &6{area}'
+          - '     &7封禁/解封玩家。'
+          material: skin:c9c8881e42915a9d29bb61a16fb26d059913204d265df5b439b3d792acd56
+          slots: 44
+        ban:
+          lore:
+          - '&8✖ &7從此區域封禁玩家。'
+          - '    &8• &7被封禁的玩家將無法'
+          - '      &7進入或傳送到這裡。'
+          name: '&c&l封禁玩家'
+          material: skin:ffec3d25ae0d147c342c45370e0e43300a4e48a5b43f9bb858babff756144dac
+          slots: 40
+  war_capture_recipe:
+    title: '&8佔領旗幟配方'
+  war_info:
+    title: '&8戰爭資訊'
+    items:
+      default:
+        war_attackers:
+          material: IRON_SWORD
+          slots: 21
+        war_defenders:
+          material: SHIELD
+          slots: 23
+        war_points:
+          material: IRON_INGOT
+          slots: 25
+  list_role_players:
+    title: '&8玩家'
+    items:
+      default:
+        entry_object:
+          lore:
+          - '&7此玩家為您的領地提供'
+          - '&7&3{support} &7個額外的佔領支援。'
+          name: '&e&l{player}'
+          material: INHERIT
+          slots: 10-36
+  list_all:
+    title: '&8所有'
+    items:
+      default:
+        refresh_toggle-allowed:
+          lore:
+          - '&8✖ &7僅顯示您被允許'
+          - '   &7進入並傳送到傳送點'
+          - '   &7的領地？'
+          name: '&6&l僅公開：{only-allowed}'
+          material: OAK_DOOR
+          slots: 42
+        refresh_toggle-category:
+          lore:
+          - '&8✖ &7僅顯示屬於此類別'
+          - '   &7的領地？'
+          - '   &8• &7類別描述：'
+          - '     {description}'
+          name: '&6&l類別：{category}'
+          material: BOOKSHELF
+          slots: 41
+        entry_land_looking:
+          lore:
+          - ' &8• &7{sorting}：{value}'
+          - ' &8• &7類別：{category}'
+          - ' &8• &7標題：'
+          - '   &7{title}'
+          - ''
+          - '&8✖ &b左鍵點擊'
+          - '   &7傳送到此領地'
+          - '   &7的傳送點。'
+          - '&8✖ &9右鍵點擊'
+          - '   &7查看更多資訊。'
+          - ''
+          - '&6&l成員申請'
+          - '&8✖ &bSHIFT + 左鍵點擊'
+          - '   &7申請加入。'
+          - '&8✖ &9SHIFT + 右鍵點擊'
+          - '   &7撤銷加入申請。'
+          name: '&6&l#{pos} &2&l{land}'
+          material: INHERIT
+        entry_nation:
+          lore:
+          - ' &8• &7{sorting}：{value}'
+          - ' &8• &7標籤：{tag}'
+          - ' &8• &7領地：{lands}'
+          - ''
+          - '&8✖ &b左鍵點擊'
+          - '   &7傳送到首都的傳送點。'
+          - '&8✖ &9右鍵點擊'
+          - '   &7查看更多資訊。'
+          name: '&6&l#{pos} &2&l{nation}'
+          material: INHERIT
+        refresh_sorting:
+          lore:
+          - '&8✖ &7切換排序模式。'
+          name: '&6&l排序：{current}'
+          material: HOPPER
+          slots: 40
+        refresh_search:
+          lore:
+          - '&8✖ &b左鍵點擊'
+          - '   &7搜尋：{search}'
+          - '&8✖ &9右鍵點擊'
+          - '   &7搜尋方式：{mode}'
+          - '&8✖ &3丟棄'
+          - '   &7重置搜尋'
+          name: '&6&l搜尋'
+          material: SPYGLASS
+          slots: 43
+        entry_land:
+          lore:
+          - ' &8• &7{sorting}：{value}'
+          - ' &8• &7類別：{category}'
+          - ' &8• &7標籤：{tag}'
+          - ' &8• &7標題：'
+          - '   &7{title}'
+          - ''
+          - '&8✖ &b左鍵點擊'
+          - '   &7傳送到此領地'
+          - '   &7的傳送點。'
+          - '&8✖ &9右鍵點擊'
+          - '   &7查看更多資訊。'
+          name: '&6&l#{pos} &2&l{land}'
+          material: INHERIT
+  list_inbox:
+    title: '&8收件箱'
+    items:
+      default:
+        refresh_filter:
+          lore:
+          - '&8✖ &7切換訊息類型。'
+          - '   &7當前：&3 {type}'
+          name: '&6&l按類型過濾'
+          material: HOPPER
+          slots: 40
+        entry_object:
+          lore:
+          - '{message}'
+          - ''
+          - '&8✖ &7點擊以移除。'
+          name: '&6&l#{id}&7 {date}'
+          material: PAPER
+          slots: 10-36
+        refresh_clear:
+          lore:
+          - '&8✖ &7移除所有收件箱訊息。'
+          name: '&6&l清除'
+          material: BARRIER
+          slots: 41
+        child_failure_owner:
+          lore:
+          - '&7只有領地擁有者可以移除'
+          - '&7收件箱訊息。'
+          name: '&4&l擁有者'
+        refresh_post:
+          name: '&a&l創建公告'
+          lore:
+          - '&8✖ &7為您的領地成員發佈資訊。'
+          - '   &7他們將會收到通知。'
+          material: WRITABLE_BOOK
+          slots: 42
+  list_player_flags:
+    title: '&8個人設置'
+    items:
+      default:
+        entry_enter_messages:
+          lore:
+          - '&8✖ &7顯示領地進入和離開訊息？'
+          - '   &7已解鎖：{unlocked}'
+          name: '&6&l進出訊息：{enabled}'
+          material: OAK_SIGN
+        entry_receive_invites:
+          lore:
+          - '&8✖ &7允許其他領地向您發送'
+          - '   &7邀請以加入他們？'
+          - '   &7已解鎖：{unlocked}'
+          name: '&6&l接收邀請：{enabled}'
+          material: WRITABLE_BOOK
+        entry_show_inbox:
+          lore:
+          - '&8✖ &7接收關於您領地中發生'
+          - '   &7的重要事件通知？'
+          - '   &7已解鎖：{unlocked}'
+          name: '&6&l顯示收件箱：{enabled}'
+          material: skin:6bf3fcdccffd963e4334818108e1e9ae3a80566d0d3d2d4ab3051a2cd811348c
+        entry_general_player:
+          lore:
+          - '&8✖ &7點擊切換：'
+          - '   &7已解鎖：{unlocked}'
+          - '&7描述：'
+          - '{desc}'
+          name: '&6&l{flag}：{enabled}'
+          material: INHERIT
+  player_info:
+    title: '&8玩家 {player}'
+    items:
+      default:
+        max-chunks:
+          lore:
+          - '&7如果他們是您領地的成員，'
+          - '&7將為您的領地提供 &3{chunks} &7個額外的佔領支援。'
+          name: '&6&l佔領支援'
+          material: skin:8449b9318e33158e64a46ab0de121c3d40000e3332c1574932b3c849d8fa0dc2
+          slots: 22
+        lands:
+          lore:
+          - '{lands}'
+          name: '&6&l領地 &8(&7{amount}&8)'
+          material: OAK_SIGN
+          slots: 24
+        areas:
+          lore:
+          - '&7此玩家在領地 &2{land} &7的'
+          - '&7以下區域受信任：'
+          - '{areas}'
+          name: '&6&l受信任區域 &8(&7{amount}&8)'
+          material: OAK_FENCE
+          slots: 26
+        time:
+          lore:
+          - '&8• &7最後在線：&5{seen}'
+          - '   &7離線時間：&5{offline}'
+          - '&8• &7遊戲時間：&5{playtime}'
+          name: '&6&l最後上線與遊戲時間'
+          material: CLOCK
+          slots: 20
+  relations:
+    title: '&8外交關係'
+    items:
+      default:
+        offer_received:
+          lore:
+          - '&8✖ &7管理收到的請求。'
+          name: '&6&l收到的請求'
+          material: skin:3b83bbccf4f0c86b12f6f79989d159454bf9281955d7e2411ce98c1b8aa38d8
+          slots: 26
+        offer_sent:
+          lore:
+          - '&8✖ &7管理發出的請求。'
+          name: '&6&l發出的請求'
+          material: skin:3e4f2f9698c3f186fe44cc63d2f3c4f9a241223acf0581775d9cecd7075
+          slots: 24
+        enemies:
+          lore:
+          - '&8✖ &7管理敵人。'
+          name: '&c&l敵人'
+          material: RED_BANNER
+          slots: 22
+        allies:
+          lore:
+          - '&8✖ &7管理盟友。'
+          name: '&a&l盟友'
+          material: LIME_BANNER
+          slots: 20
+  list_relation:
+    title: '&8外交關係'
+    items:
+      default:
+        add:
+          lore:
+          - '&7最大數量：{max}'
+          name: '&8✖ &a&l添加'
+          material: skin:ffec3d25ae0d147c342c45370e0e43300a4e48a5b43f9bb858babff756144dac
+          slots: 40
+        entry_offer_neutral_sender:
+          lore:
+          - '&8• &7擁有者：{owner}'
+          - '&8• &7等級：{level}'
+          - ''
+          - '&7如果他們接受此請求，你們'
+          - '&7將不再是敵人。'
+          - ''
+          - '&8✖ &bSHIFT + 左鍵點擊'
+          - '   &7查看更多資訊。'
+          - '&8✖ &3丟棄'
+          - '   &7撤銷此請求。'
+          name: '&c&l{object}'
+          material: INHERIT
+        entry_offer_ally_sender:
+          lore:
+          - '&8• &7擁有者：{owner}'
+          - '&8• &7等級：{level}'
+          - ''
+          - '&7如果他們接受此請求，你們'
+          - '&7將成為盟友。'
+          - ''
+          - '&8✖ &bSHIFT + 左鍵點擊'
+          - '   &7查看更多資訊。'
+          - '&8✖ &3丟棄'
+          - '   &7撤銷此請求。'
+          name: '&c&l{object}'
+          material: INHERIT
+        remove:
+          name: '&8✖ &c&l移除'
+          material: skin:548d7d1e03e1af145b0125ab841285672b421265da2ab915015f9058438ba2d8
+          slots: 42
+        entry_offer_neutral_receiver:
+          lore:
+          - '&8• &7擁有者：{owner}'
+          - '&8• &7等級：{level}'
+          - ''
+          - '&8✖ &b左鍵點擊'
+          - '   &7接受此和平請求。'
+          - '   &7你們將不再是敵人。'
+          - '&8✖ &bSHIFT + 左鍵點擊'
+          - '   &7查看更多資訊。'
+          - '&8✖ &3丟棄'
+          - '   &7拒絕此請求。'
+          name: '&c&l{object}'
+          material: INHERIT
+        child_failure_war:
+          lore:
+          - '&c當 {object} &c正參與一場即將到來'
+          - '&c或進行中的對抗 &4{enemy} &c的戰爭時，'
+          - '&c您無法管理此項。'
+          name: '&4&l即將到來或進行中的戰爭'
+        add_nation:
+          lore:
+          - '&c所有外交關係由您領地所屬的'
+          - '&c國家 &4{nation} &c管理。'
+          name: '&6&l由國家管理'
+          material: skin:ffec3d25ae0d147c342c45370e0e43300a4e48a5b43f9bb858babff756144dac
+          slots: 40
+        child_failure_max_allies:
+          lore:
+          - '&4{object} &c已達到其'
+          - '&c&4 {max} &c個盟友的最大數量。'
+          name: '&4&l盟友已滿'
+        entry_offer_ally_receiver:
+          lore:
+          - '&8• &7擁有者：{owner}'
+          - '&8• &7等級：{level}'
+          - ''
+          - '&8✖ &b左鍵點擊'
+          - '   &7接受此結盟請求。'
+          - '   &7你們將成為盟友。'
+          - '&8✖ &bSHIFT + 左鍵點擊'
+          - '   &7查看更多資訊。'
+          - '&8✖ &3丟棄'
+          - '   &7拒絕此請求。'
+          name: '&c&l{object}'
+          material: INHERIT
+        entry_ally:
+          lore:
+          - '&8• &7擁有者：{owner}'
+          - '&8• &7等級：{level}'
+          - ''
+          - '&8✖ &bSHIFT + 左鍵點擊'
+          - '   &7查看更多資訊。'
+          - '&8✖ &3丟棄'
+          - '   &7移除盟友。'
+          name: '&a&l盟友 {object}'
+          material: INHERIT
+        remove_nation:
+          lore:
+          - '&c所有外交關係由您領地所屬的'
+          - '&c國家 &4{nation} &c管理。'
+          name: '&6&l由國家管理'
+          material: skin:548d7d1e03e1af145b0125ab841285672b421265da2ab915015f9058438ba2d8
+          slots: 42
+        entry_enemy:
+          lore:
+          - '&8• &7擁有者：{owner}'
+          - '&8• &7等級：{level}'
+          - ''
+          - '&8✖ &bSHIFT + 左鍵點擊'
+          - '   &7查看更多資訊。'
+          - '&8✖ &3丟棄'
+          - '   &7發送停戰請求。'
+          name: '&c&l敵人 {object}'
+          material: INHERIT
+        child_failure_nation:
+          lore:
+          - '&c所有外交關係由您領地所屬的'
+          - '&c國家 &4{nation} &c管理。'
+          name: '&4&l由國家管理'
+        child_war:
+          lore:
+          - '&c當 {object} &c處於戰爭中時，'
+          - '&c您無法執行此操作。'
+          name: '&4&l目前處於戰爭中'
+        child_failure_max_enemies:
+          lore:
+          - '&4{object} &c已達到其'
+          - '&c&4 {max} &c個敵人的最大數量。'
+          name: '&4&l敵人已滿'
+  object_info_relations:
+    title: '&8外交關係'
+    items:
+      default:
+        enemies:
+          lore:
+          - '&8✖ &7查看敵人。'
+          - '   &8• &7數量：{enemies}'
+          name: '&c&l敵人'
+          material: RED_BANNER
+          slots: 25
+        allies:
+          lore:
+          - '&8✖ &7查看盟友。'
+          - '   &8• &7數量：{allies}'
+          name: '&a&l盟友'
+          material: LIME_BANNER
+          slots: 21
+  list_land_storage:
+    title: '&8{land} 的倉庫'
+  list_members_online:
+    title: '&8在線成員'
+    items:
+      default:
+        entry_area:
+          name: '&e&l{player}'
+          lore:
+          - '&7身份組：{role}'
+          material: INHERIT
+        entry_area_all:
+          name: '&e&l{player}'
+          material: INHERIT
+        entry_nation:
+          name: '&e&l{player}'
+          material: INHERIT
+        refresh_toggle:
+          lore:
+          - '&8✖ &7僅顯示在此區域 &8(&6{area}&8)'
+          - '   &7受信任的玩家？'
+          - '    &8• &6&l如果禁用：'
+          - '      &7將顯示整個領地的玩家。'
+          name: '&6&l僅查看區域：{current}'
+          material: HOPPER
+          slots: 41
+  list_nation_lands:
+    title: '&8國家成員'
+    items:
+      default:
+        trust:
+          lore:
+          - '&8✖ &7邀請領地加入您的國家。'
+          - '   &7可用：&3 {lands} &8/&c {max}'
+          name: '&a&l邀請領地'
+          material: skin:ffec3d25ae0d147c342c45370e0e43300a4e48a5b43f9bb858babff756144dac
+          slots: 39
+        members_online:
+          name: '&6&l在線成員'
+          lore:
+          - '&8✖ &7查看在線的成員。'
+          material: CLOCK
+          slots: 41
+        entry_object:
+          lore:
+          - '&7標題：'
+          - '&7{title}'
+          - ''
+          - '&8✖ &b左鍵點擊'
+          - '   &7查看資訊。'
+          - '&8✖ &3丟棄'
+          - '   &7從國家移除領地。'
+          name: '&2&l{prefix}{land}'
+          material: INHERIT
+        untrust:
+          lore:
+          - '&8✖ &7從您的國家取消信任領地。'
+          name: '&c&l取消信任領地'
+          material: skin:548d7d1e03e1af145b0125ab841285672b421265da2ab915015f9058438ba2d8
+          slots: 43
+  rental_setup:
+    title: '{type} 設置'
+    items:
+      default:
+        type:
+          name: '&6&l類型：{type}'
+          lore:
+          - '&8✖ &7在租賃和出售之間切換。'
+          material: OAK_SIGN
+          slots: 32
+        interval:
+          name: '&6&l間隔：{interval}'
+          lore:
+          - '&8✖ &7租戶在每延長 &5{interval}'
+          - '   &7的租期時，需支付 &c{cost}&7。'
+          material: CLOCK
+          slots: 12
+        max-time:
+          name: '&6&l最大總時間：{max-time}'
+          lore:
+          - '&8✖ &7更改玩家租賃此區域的'
+          - '   &7最大總時間。'
+          material: CLOCK
+          slots: 16
+        cost_rental:
+          name: '&6&l每期間費用：&c {cost}'
+          lore:
+          - '&8✖ &7更改租戶每 &5{interval}'
+          - '   &7需支付的費用。'
+          material: GOLD_INGOT
+          slots: 14
+        cost_sell:
+          name: '&6&l總費用：&c {cost}'
+          lore:
+          - '&8✖ &7更改買家需支付的費用。'
+          material: GOLD_INGOT
+          slots: 14
+        confirm_rental:
+          name: '&a&l確認'
+          lore:
+          - '&8✖ &7設置此區域為租賃。'
+          - '   &8• &7間隔：&5 {interval}'
+          - '   &8• &7每 {interval} 費用：&c {cost}'
+          - '   &8• &7最大總時間：&5 {max-time}'
+          material: LIME_STAINED_GLASS_PANE
+          slots: 45
+        confirm_sell:
+          name: '&a&l確認'
+          lore:
+          - '&8✖ &7設置此區域為出售。'
+          - '   &8• &7總費用：&c {cost}'
+          material: LIME_STAINED_GLASS_PANE
+          slots: 45
+  select_time:
+    title: 時間
+    items:
+      default:
+        refresh_d_plus:
+          name: '&a&l+{value} 天'
+          material: GLOWSTONE_DUST
+          slots: 24
+          data:
+            modify: 1
+        refresh_d_minus:
+          name: '&c&l-{value} 天'
+          material: REDSTONE
+          slots: 22
+          data:
+            modify: -1
+        refresh_h_plus:
+          name: '&a&l+{value} 小時'
+          material: GLOWSTONE_DUST
+          slots: 25
+          data:
+            modify: 1
+        current:
+          name: '&6&l當前：&5 {time}'
+          material: CLOCK
+          slots: 23
+        refresh_h_minus:
+          name: '&c&l-{value} 小時'
+          material: REDSTONE
+          slots: 21
+          data:
+            modify: -1
+        refresh_m_plus:
+          name: '&a&l+{value} 分鐘'
+          material: GLOWSTONE_DUST
+          slots: 26
+          data:
+            modify: 5
+        refresh_m_minus:
+          name: '&c&l-{value} 分鐘'
+          material: REDSTONE
+          slots: 20
+          data:
+            modify: -5
+        confirm:
+          name: '&a&l確認'
+          material: LIME_STAINED_GLASS_PANE
+          slots: 45
+  select_value:
+    title: 數值
+    items:
+      default:
+        refresh_plus-1:
+          name: '&a+{value}'
+          material: GLOWSTONE_DUST
+          slots: 26
+          data:
+            modify: 1
+        refresh_plus-2:
+          name: '&a+{value}'
+          material: GLOWSTONE_DUST
+          slots: 25
+          data:
+            modify: 50
+        refresh_plus-3:
+          name: '&a+{value}'
+          material: GLOWSTONE_DUST
+          slots: 24
+          data:
+            modify: 500
+        current:
+          name: '&6&l當前：{value}'
+          material: GOLD_INGOT
+          slots: 23
+        refresh_minus-3:
+          name: '&c-{value}'
+          material: GLOWSTONE_DUST
+          slots: 22
+          data:
+            modify: -500
+        refresh_minus-2:
+          name: '&c-{value}'
+          material: GLOWSTONE_DUST
+          slots: 21
+          data:
+            modify: -50
+        refresh_minus-1:
+          name: '&c-{value}'
+          material: GLOWSTONE_DUST
+          slots: 20
+          data:
+            modify: -1
+        confirm:
+          name: '&a&l確認'
+          material: LIME_STAINED_GLASS_PANE
+          slots: 45
+skulls:
+  area_default:
+    material: DARK_OAK_FENCE
+  area_sub:
+    material: OAK_FENCE
+common_sounds:
+  # 當項目在選單中設置時播放的音效。
+  set:
+    # 每個以 [item_type]_failure_<name> 開頭的項目都會設置此音效。
+    # 您仍然可以在其部分中覆蓋任何項目的 "sound_set"。
+    failure: entity.villager.no
+    success: entity.player.levelup
+common_item-model:
+  items:
+    default:
+      # 這只是一個示例，將每個玩家頭顱顯示為第三方插件 Nexo 的 2D 頭顱模型。
+      player_head:
+        enabled: false
+        material: PLAYER_HEAD
+        item-model: nexo:2d_player_head

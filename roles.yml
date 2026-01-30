@@ -1,0 +1,247 @@
+# 在此文件中，您可以編輯/新增預設職位。
+# 請注意，每個配置區塊（職位區塊）的名稱與職位名稱必須是唯一的。
+# 您必須插入有效的 YAML 格式。要驗證您的格式，可以將此文件的內容粘貼到這裡：https://yaml-online-parser.appspot.com
+# 職位及其權限標籤的解釋：https://wiki.incredibleplugins.com/lands/configuration/roles-and-their-flags
+# 請注意，更改此文件中的選項可能需要重新載入伺服器/重啟。
+
+# 預設領地職位。您也可以添加自己的預設職位。
+# 職位的優先級是遞減的（最高職位 -> 最低）。
+land:
+  # 職位設定選單中應顯示哪些權限標籤？
+  # 您仍然可以在下方設定預設值，並透過從此列表中刪除它們來隱藏它們。
+  # 此列表的順序也定義了它們在選單中的排序。
+  display:
+    - BLOCK_PLACE
+    - BLOCK_BREAK
+    - BLOCK_IGNITE
+    - PLANT
+    - HARVEST
+    - TRAMPLE_FARMLAND
+    - SHEAR
+    - ITEM_PICKUP
+    - INTERACT_GENERAL
+    - INTERACT_CONTAINER
+    - INTERACT_DOOR
+    - INTERACT_TRAPDOOR
+    - INTERACT_MECHANISM
+    - INTERACT_VILLAGER
+    - VEHICLE_USE
+    - ATTACK_PLAYER
+    - ATTACK_ANIMAL
+    - ATTACK_MONSTER
+    - LAND_ENTER
+    - FLY
+    - ELYTRA
+    - SPAWN_TELEPORT
+    - ENDER_PEARL
+    - PLAYER_TRUST
+    - PLAYER_SETROLE
+    - PLAYER_UNTRUST
+    - PLAYER_BAN
+    - LAND_CLAIM
+    - LAND_CLAIM_BORDER
+    - SPAWN_SET
+    - BALANCE_WITHDRAW
+    - AREA_ASSIGN
+    - WAR_MANAGE
+    - SETTING_EDIT_LAND
+    - SETTING_EDIT_ROLE
+    - SETTING_EDIT_TAXES
+    - SETTING_EDIT_VARIOUS
+
+  # 在這裡，您可以添加自己的預設職位或編輯現有職位。如果有權限，玩家仍然可以在其領地選單中創建新職位。
+  # 注意：職位的順序將影響職位的初始優先級。意味著頂部的職位具有最高優先級，底部的職位優先級最低。
+  ################################################################################################################################
+  # 每當 Lands 添加新標籤時，如果標籤作者指定，所有現有的領地都將應用該標籤。                                                  #
+  # 但對於未來的領地創建，您需要在此處正確配置。如果有利新標籤，Lands 將始終在後台和管理員遊戲內帳號發送彈出通知。           #
+  # 您可以使用 /lands admin land <land | *> resetFlag <flag | all> 強制同步/重設標籤。                                       #
+  ################################################################################################################################
+  roles:
+    # 注意：所有者 (owner) 職位無法刪除。
+    owner:
+      name: '&4&l領主'
+      # 圖標支援 Minecraft URL 數值（例如：https://minecraft-heads.com/）和一般材質名稱。
+      icon: 'skin:83f642814fa2551e7763d04060c532adea51015cbfe030cbb78e82c92092a6fb'
+      # 預設權限值。請注意，這些僅適用於新創建的領地。所有者職位的標籤只能由伺服器管理員切換。
+      # 使用 ALL 而不是列表將賦予此職位所有玩家權限。僅限管理員領地的標籤不會為此職位設置。
+      default: 'ALL'
+
+    # 此職位無法刪除，但僅在區域被租用或在管理員領地中可見。
+    tenant:
+      name: '&6&l租戶'
+      icon: 'skin:d831830a7bd3b1ab05beb98dc2f9fc5ea550b3cf649fd94d483da7cd39f7c063'
+      # 是否允許領地為此職位切換特定權限標籤？他們只能在區域「未」被租用時執行此操作。
+      # 警告：請記住，這可能允許領地出租區域，但根據 "allow-edit" 列表，租戶可能幾乎沒有權限。
+      # 您可以將 "all" 添加到列表中以允許他們切換此職位的所有權限標籤。
+      # 注意：他們仍然需要標籤的一般切換權限。這些可以在維基中找到。
+      allow-toggle-flags: []
+      # 預設權限值。請注意，這些僅適用於新的租賃。
+      # 只有管理員領地可以更改遊戲內部的這些權限。這可以防止領地濫用此功能，出售租戶無權進行任何操作的區域。
+      default:
+        - BLOCK_PLACE
+        - BLOCK_BREAK
+        - PLANT
+        - HARVEST
+        - SHEAR
+        - INTERACT_GENERAL
+        - INTERACT_DOOR
+        - INTERACT_TRAPDOOR
+        - INTERACT_CONTAINER
+        - INTERACT_MECHANISM
+        - INTERACT_VILLAGER
+        - BLOCK_IGNITE
+        - ATTACK_PLAYER
+        - ATTACK_ANIMAL
+        - ATTACK_MONSTER
+        - FLY
+        - ELYTRA
+        - LAND_ENTER
+        - SPAWN_TELEPORT
+        - ENDER_PEARL
+        - VEHICLE_USE
+        - ITEM_PICKUP
+        - TRAMPLE_FARMLAND
+        - PLAYER_TRUST
+        - PLAYER_SETROLE
+        - PLAYER_UNTRUST
+        - PLAYER_BAN
+
+    # 此職位可以刪除，以防您不需要它。
+    admin:
+      name: '&c&l管理員'
+      icon: 'skin:548e2397834b1a16b15b71a52175ed8ae6919366dfecd3882a85f8236ff5d1d4'
+      # 此職位的成員是否應自動添加到新的子區域？
+      parent: true
+      # 預設權限值。請注意，這些僅適用於新領地創建。如果標籤列在上面的「display」下，玩家以後可以在其領地選單中更改它們。
+      default:
+        - BLOCK_PLACE
+        - BLOCK_BREAK
+        - PLANT
+        - HARVEST
+        - SHEAR
+        - INTERACT_GENERAL
+        - INTERACT_DOOR
+        - INTERACT_TRAPDOOR
+        - INTERACT_CONTAINER
+        - INTERACT_MECHANISM
+        - INTERACT_VILLAGER
+        - BLOCK_IGNITE
+        - ATTACK_PLAYER
+        - ATTACK_ANIMAL
+        - ATTACK_MONSTER
+        - FLY
+        - ELYTRA
+        - LAND_ENTER
+        - SPAWN_TELEPORT
+        - ENDER_PEARL
+        - VEHICLE_USE
+        - ITEM_PICKUP
+        - TRAMPLE_FARMLAND
+        - PLAYER_TRUST
+        - PLAYER_SETROLE
+        - PLAYER_UNTRUST
+        - PLAYER_BAN
+        - SETTING_EDIT_LAND
+        - SETTING_EDIT_ROLE
+
+    # 注意：成員 (member) 職位無法刪除。
+    member:
+      name: '&e&l成員'
+      icon: 'skin:e8b8c6a46d87cf86a55df214cf84bf45cca25edb9a676e96364dd6a6eea235b3'
+      default:
+        - BLOCK_PLACE
+        - BLOCK_BREAK
+        - PLANT
+        - HARVEST
+        - SHEAR
+        - INTERACT_GENERAL
+        - INTERACT_DOOR
+        - INTERACT_TRAPDOOR
+        - INTERACT_CONTAINER
+        - INTERACT_MECHANISM
+        - INTERACT_VILLAGER
+        - BLOCK_IGNITE
+        - ATTACK_PLAYER
+        - ATTACK_ANIMAL
+        - ATTACK_MONSTER
+        - FLY
+        - ELYTRA
+        - LAND_ENTER
+        - SPAWN_TELEPORT
+        - ENDER_PEARL
+        - TRAMPLE_FARMLAND
+        - VEHICLE_USE
+        - ITEM_PICKUP
+
+    # 此職位可以刪除，以防您不需要它。
+    # 如果您啟用了國家，並希望同一國家的玩家能夠賦予特定標籤的訪問權限，我們建議保留它。
+    nation:
+      name: '&9&l國民'
+      icon: 'skin:45587da7fe7336e8ab9f791ea5e2cfc8a827ca959567eb9d53a647babf948d5'
+      default:
+        - INTERACT_GENERAL
+        - INTERACT_DOOR
+        - INTERACT_TRAPDOOR
+        - INTERACT_MECHANISM
+        - INTERACT_VILLAGER
+        - ATTACK_PLAYER
+        - ATTACK_ANIMAL
+        - ATTACK_MONSTER
+        - FLY
+        - ELYTRA
+        - SPAWN_TELEPORT
+        - ENDER_PEARL
+        - LAND_ENTER
+        - VEHICLE_USE
+        - ITEM_PICKUP
+        - LAND_CLAIM_BORDER
+
+      # 國家對其屬下領地的「國民」職位具有控制權。
+      # 在這裡您可以指定國家應該能夠為其領地的國民職位切換哪些權限標籤。
+      # 國民職位可以在國家選單中編輯 -> /nations menu
+      toggleable-by-nation:
+        - INTERACT_GENERAL
+        - INTERACT_DOOR
+        - INTERACT_TRAPDOOR
+        - INTERACT_MECHANISM
+        - INTERACT_VILLAGER
+        - ATTACK_PLAYER
+        - ATTACK_ANIMAL
+        - ATTACK_MONSTER
+        - FLY
+        - SPAWN_TELEPORT
+        - ENDER_PEARL
+        - LAND_ENTER
+        - VEHICLE_USE
+        - ITEM_PICKUP
+        - LAND_CLAIM_BORDER
+
+    # 此職位可以刪除，以防您不需要它。
+    ally:
+      name: '&a&l盟友'
+      icon: 'skin:2567251d71b6f3a4dc03fa01e441de7edf9354794e74aec16c04f141ddf31c70'
+      default:
+        - INTERACT_GENERAL
+        - INTERACT_DOOR
+        - INTERACT_TRAPDOOR
+        - INTERACT_MECHANISM
+        - INTERACT_VILLAGER
+        - ATTACK_PLAYER
+        - ATTACK_ANIMAL
+        - ATTACK_MONSTER
+        - FLY
+        - SPAWN_TELEPORT
+        - ENDER_PEARL
+        - LAND_ENTER
+        - VEHICLE_USE
+        - ITEM_PICKUP
+        - LAND_CLAIM_BORDER
+
+    # 注意：訪客 (visitor) 職位無法刪除。
+    visitor:
+      name: '&8&l未信任者'
+      icon: 'skin:126ec1ca185b47aad39f931db8b0a8500ded86a127a204886ed4b3783ad1775c'
+      default:
+        - LAND_ENTER
+        - ITEM_PICKUP
+        - ATTACK_MONSTER

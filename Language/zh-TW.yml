@@ -1,0 +1,1989 @@
+# 在這裡您可以編輯所有聊天訊息
+#
+# 如果您遇到任何問題或有疑問：
+# Discord: https://discord.incredibleplugins.com
+#
+# Wiki: https://wiki.incredibleplugins.com/general/menus/gui-menus
+
+general:
+  prefix:
+    normal: '&8[&2領地&8] '
+    help: '&8[&2領地&8] &7用法： '
+  wYes: '&a是'
+  wNo: '&c否'
+  value:
+    none: '&8無'
+    unlimited: '&a無限'
+  disabled: '&c已停用'
+  wilderness: '&a荒野'
+  server: 伺服器
+  affiliation:
+    land: '&8[&2{land}&8]'
+    nation: '&8[&9{nation} &8|&2 {land}&8]'
+  relation:
+    ally: '&a盟友'
+    enemy: '&c敵人'
+    neutral: '&7中立'
+  day:
+    sunday: 星期日
+    monday: 星期一
+    tuesday: 星期二
+    wednesday: 星期三
+    thursday: 星期四
+    friday: 星期五
+    saturday: 星期六
+  land:
+    title:
+      land:
+        normal: '&7等級 %level% &7屬於 &3%owner%&7。'
+        levels-disabled: '&7屬於 &3%owner%&7。'
+      camp: '&3%owner% &7的營地。'
+      admin: '&7此領地屬於伺服器。'
+    default-area: 預設
+  area:
+    description:
+      default: '&7新佔領的區域將屬於此區域。'
+      sub: '&7這是一個子區域，可以擁有特殊的權限標誌和成員。'
+      rented: '&a此區域由玩家 {player} 租用。'
+      sold: '&a此區域已出售給玩家 {player}。'
+  time:
+    days: 天
+    hours: 小時
+    minutes: 分鐘
+    seconds: 秒
+  status:
+    online: '&a在線'
+    offline: '&c離線'
+  top:
+    hologram:
+      land:
+        title: '&7&m━━━━━━━━━━━━━━<━&r &2領地排行 Top 10 &8(&7總計： {total}&8) &7&m━>━━━━━━━━━━━━━━'
+        entry: '&c#{pos} &2{object} &7{sorting}：&3 {value}'
+        footer: '&7&m━━━━━━━━━━━━━━<━&r &2領地排行 Top 10 &8(&7總計： {total}&8) &7&m━>━━━━━━━━━━━━━━'
+      nation:
+        title: '&7&m━━━━━━━━━━━━━━<━&r &2國家排行 Top 10 &8(&7總計： {total}&8) &7&m━>━━━━━━━━━━━━━━'
+        entry: '&c#{pos} &2{object} &7{sorting}：&3 {value}'
+        footer: '&7&m━━━━━━━━━━━━━━<━&r &2國家排行 Top 10 &8(&7總計： {total}&8) &7&m━>━━━━━━━━━━━━━━'
+  integration:
+    dynmap:
+      land:
+        description: '<div class="\&quot;infowindow\&quot;"><span style="font-size:
+          200%;"><span style="color: {land_color};">{land}</span><br /></span>{title}</div>
+          <ul> <li class="\&quot;infowindow\&quot;">等級： {level}</li> <li class="\&quot;infowindow\&quot;">餘額：
+          {balance}</li> <li class="\&quot;infowindow\&quot;">區塊數： {chunks}</li>
+          <li class="\&quot;infowindow\&quot;">玩家 ({members_amount})： {members}</li>
+          </ul>'
+        spawn: '<div class="\&quot;infowindow\&quot;"><span style="font-size: 200%;"><span
+          style="color: {land_color};">重生點</span></span></div> <div class="\&quot;infowindow\&quot;"><br
+          />向非信任玩家開放： {public}</div> <ul> <li>如果此重生點向非信任玩家開放，
+          任何人都可以通過輸入 /lands spawn {land} 傳送到這裡。</li> </ul>'
+      nation:
+        description: '<div class="\&quot;infowindow\&quot;"><span style="font-size:
+          200%;"><span style="color: {land_color};">{land}</span><br /></span>{title}</div>
+          <ul> <li class="\&quot;infowindow\&quot;">等級： {level}</li> <li class="\&quot;infowindow\&quot;">餘額：
+          {balance}</li> <li class="\&quot;infowindow\&quot;">區塊數： {chunks}</li>
+          <li class="\&quot;infowindow\&quot;">玩家 ({members_amount})： {members}</li>
+          </ul> <p><strong>此領地屬於國家 {nation}：</strong></p> <ul>
+          <li>等級： {level_nation}</li> <li>首都： {capital}</li> <li>領地 (數量：
+          {lands_amount}，玩家： {members_amount_nation})： {lands}</li> </ul>'
+      capital:
+        spawn: '<div class="\&quot;infowindow\&quot;"><span style="font-size: 200%;"><span
+          style="color: {land_color};">首都重生點</span><br /></span>此
+          重生點屬於國家 {nation} 的首都。</div><div class="\&quot;infowindow\&quot;"><br
+          />向非信任玩家開放： {public}</div><ul><li>如果此重生點向非信任玩家開放，
+          任何人都可以通過輸入 /lands spawn {land} 傳送到這裡。</li></ul>'
+    bluemap:
+      land:
+        description: '<div class="\&quot;infowindow\&quot;"><span style="font-size:
+          200%;"><span style="color: {land_color};">{land}</span><br /></span>{title}</div>
+          <ul> <li class="\&quot;infowindow\&quot;">等級： {level}</li> <li class="\&quot;infowindow\&quot;">餘額：
+          {balance}</li> <li class="\&quot;infowindow\&quot;">區塊數： {chunks}</li>
+          <li class="\&quot;infowindow\&quot;">玩家 ({members_amount})： {members}</li>
+          </ul>'
+        spawn: '領地 {land} 的重生點。向非信任玩家開放： {public}。如果此重生點
+          向非信任玩家開放，任何人都可以通過輸入 /lands spawn {land}
+          傳送到這裡。'
+      nation:
+        description: '<div class="\&quot;infowindow\&quot;"><span style="font-size:
+          200%;"><span style="color: {land_color};">{land}</span><br /></span>{title}</div>
+          <ul> <li class="\&quot;infowindow\&quot;">等級： {level}</li> <li class="\&quot;infowindow\&quot;">餘額：
+          {balance}</li> <li class="\&quot;infowindow\&quot;">區塊數： {chunks}</li>
+          <li class="\&quot;infowindow\&quot;">玩家 ({members_amount})： {members}</li>
+          </ul> <p><strong>此領地屬於國家 {nation}：</strong></p> <ul>
+          <li>等級： {level_nation}</li> <li>首都： {capital}</li> <li>領地 (數量：
+          {lands_amount}，玩家： {members_amount_nation})： {lands}</li> </ul>'
+      capital:
+        spawn: '<div class="\&quot;infowindow\&quot;"><span style="font-size: 200%;"><span
+          style="color: {land_color};">首都重生點</span><br /></span>此
+          重生點屬於國家 {nation} 的首都。</div><div class="\&quot;infowindow\&quot;"><br
+          />向非信任玩家開放： {public}</div><ul><li>如果此重生點向非信任玩家開放，
+          任何人都可以通過輸入 /lands spawn {land} 傳送到這裡。</li></ul>'
+    squaremap:
+      land:
+        description: '<div class="\&quot;infowindow\&quot;"><span style="font-size:
+          200%;"><span style="color: {land_color};">{land}</span><br /></span>{title}</div>
+          <ul> <li class="\&quot;infowindow\&quot;">等級： {level}</li> <li class="\&quot;infowindow\&quot;">餘額：
+          {balance}</li> <li class="\&quot;infowindow\&quot;">區塊數： {chunks}</li>
+          <li class="\&quot;infowindow\&quot;">玩家 ({members_amount})： {members}</li>
+          </ul>'
+        spawn: '<div class="\&quot;infowindow\&quot;"><span style="font-size: 200%;"><span
+          style="color: {land_color};">重生點</span></span></div> <div class="\&quot;infowindow\&quot;"><br
+          />向非信任玩家開放： {public}</div> <ul> <li>如果此重生點向非信任玩家開放，
+          任何人都可以通過輸入 /lands spawn {land} 傳送到這裡。</li> </ul>'
+      nation:
+        description: '<div class="\&quot;infowindow\&quot;"><span style="font-size:
+          200%;"><span style="color: {land_color};">{land}</span><br /></span>{title}</div>
+          <ul> <li class="\&quot;infowindow\&quot;">等級： {level}</li> <li class="\&quot;infowindow\&quot;">餘額：
+          {balance}</li> <li class="\&quot;infowindow\&quot;">區塊數： {chunks}</li>
+          <li class="\&quot;infowindow\&quot;">玩家 ({members_amount})： {members}</li>
+          </ul> <p><strong>此領地屬於國家 {nation}：</strong></p> <ul>
+          <li>等級： {level_nation}</li> <li>首都： {capital}</li> <li>領地 (數量：
+          {lands_amount}，玩家： {members_amount_nation})： {lands}</li> </ul>'
+      capital:
+        spawn: '<div class="\&quot;infowindow\&quot;"><span style="font-size: 200%;"><span
+          style="color: {land_color};">首都重生點</span><br /></span>此
+          重生點屬於國家 {nation} 的首都。</div><div class="\&quot;infowindow\&quot;"><br
+          />向非信任玩家開放： {public}</div><ul><li>如果此重生點向非信任玩家開放，
+          任何人都可以通過輸入 /lands spawn {land} 傳送到這裡。</li></ul>'
+    pl3xmap:
+      land:
+        description: '<div class="\&quot;infowindow\&quot;"><span style="font-size:
+          200%;"><span style="color: {land_color};">{land}</span><br /></span>{title}</div>
+          <ul> <li class="\&quot;infowindow\&quot;">等級： {level}</li> <li class="\&quot;infowindow\&quot;">餘額：
+          {balance}</li> <li class="\&quot;infowindow\&quot;">區塊數： {chunks}</li>
+          <li class="\&quot;infowindow\&quot;">玩家 ({members_amount})： {members}</li>
+          </ul>'
+        spawn: '<div class="\&quot;infowindow\&quot;"><span style="font-size: 200%;"><span
+          style="color: {land_color};">重生點</span></span></div> <div class="\&quot;infowindow\&quot;"><br
+          />向非信任玩家開放： {public}</div> <ul> <li>如果此重生點向非信任玩家開放，
+          任何人都可以通過輸入 /lands spawn {land} 傳送到這裡。</li> </ul>'
+      nation:
+        description: '<div class="\&quot;infowindow\&quot;"><span style="font-size:
+          200%;"><span style="color: {land_color};">{land}</span><br /></span>{title}</div>
+          <ul> <li class="\&quot;infowindow\&quot;">等級： {level}</li> <li class="\&quot;infowindow\&quot;">餘額：
+          {balance}</li> <li class="\&quot;infowindow\&quot;">區塊數： {chunks}</li>
+          <li class="\&quot;infowindow\&quot;">玩家 ({members_amount})： {members}</li>
+          </ul> <p><strong>此領地屬於國家 {nation}：</strong></p> <ul>
+          <li>等級： {level_nation}</li> <li>首都： {capital}</li> <li>領地 (數量：
+          {lands_amount}，玩家： {members_amount_nation})： {lands}</li> </ul>'
+      capital:
+        spawn: '<div class="\&quot;infowindow\&quot;"><span style="font-size: 200%;"><span
+          style="color: {land_color};">首都重生點</span><br /></span>此
+          重生點屬於國家 {nation} 的首都。</div><div class="\&quot;infowindow\&quot;"><br
+          />向非信任玩家開放： {public}</div><ul><li>如果此重生點向非信任玩家開放，
+          任何人都可以通過輸入 /lands spawn {land} 傳送到這裡。</li></ul>'
+  map:
+    wilderness: '&2▉ '
+    yours: '&a▉ '
+    trusted: '&e▉ '
+    others: '&c▉ '
+    position: '&9▉ '
+    info:
+      wilderness: ' &2▉ &7= 荒野'
+      yours: ' &a▉ &7= 你的領地'
+      trusted: ' &e▉ &7= 信任的領地'
+      others: ' &c▉ &7= 其他領地'
+      position: ' &9▉ &7= 你的位置'
+    hover:
+      wilderness: '&7此區塊是荒野。點擊以佔領。'
+      yours: '&7此領地為你所有。點擊顯示關於領地 &3{land} &7的資訊。'
+      trusted: '&7你在這個領地是被信任的。點擊顯示關於領地 &3{land} &7的資訊。'
+      others: '&7你在這個領地不被信任。點擊顯示關於領地 &3{land} &7的資訊。'
+      position: '&7這是你目前的位置。'
+  inbox:
+    general:
+      created: '&7領地 {0} &7已建立。'
+      renamed: '&7{0} 將名稱從 {1} 更改為 {2}。'
+      post: '{0}:&7 {1}'
+    member:
+      join: '&7玩家 {0} 已加入。'
+      leave: '&7玩家 {0} 已離開。'
+      ban: '&c玩家 {0} 已被封禁。'
+      owner: '&7玩家 {0} 現在是新領主。'
+    storage:
+      entry: '&r{item}&r x {amount}'
+      message: '&7玩家 {0} 修改了倉庫。取出物品： {1}&7 - 放入物品：
+        {2}'
+    economy:
+      upkeep:
+        alert:
+          land:
+            normal: '&c你需要在 {1} 內支付 &4{0}&c 的維護費，但 {2} 的資金不足。'
+            delete: '&c你需要在 {1} 內支付 &4{0}&c 的維護費，但 {2} 的資金不足。 &7這將導致最近佔領的部分領地被取消佔領。請確保存入足夠資金以防止發生這種情況。'
+          nation:
+            normal: '&c你需要在 {1} 內支付 &4{0}&c 的維護費，但 {2} 的資金不足。'
+            delete: '&c你需要在 {1} 內支付 &4{0}&c 的維護費，但 {2} 的資金不足。 &7這將導致國家被刪除。請確保存入足夠資金以防止發生這種情況。'
+        warning: '&c無法支付維護費： {0}'
+        unclaim: '&c無法支付 {0} 的完整維護費。最近佔領的 {1} 個區塊已被取消佔領。'
+        paid: '&7已支付維護費： {0} 新餘額： {1}'
+        nation: '&c國家 {0}&c 未能從其首都餘額中支付 {1} 的維護費，因此已被刪除。'
+      bank:
+        withdraw: '&c玩家 {0} 取出了 {1}。新餘額： {2}'
+        deposit: '&7玩家 {0} 存入了 {1}。新餘額： {2}'
+      taxes:
+        warning: '&c玩家 {0} 無法支付稅金。'
+        untrusted: '&c玩家 {0} 無法支付稅金。他們已被取消信任。'
+        received: '&7從領地成員收到總計 {0} 的稅金。新餘額： {1}'
+    war:
+      shield: '&7獲得額外的戰爭護盾時間 {0}&7。總計： {1}'
+      start: '&7與 {0} &7的戰爭已經開始。超時：&5 {1}'
+      declaration:
+        sent: '&7已對 {0} &7宣戰。戰爭將在&5 {1} &7後開始。'
+        received: '&c{0} &c已對我們宣戰。 &7戰爭將在&5 {1} &7後開始。'
+        mutual:
+          sent: '&7已向 {0} &7發送戰爭請求。他們需要接受。'
+          received: '&c{0} &c發送了戰爭請求。接受： &e/wars declare {1}'
+          denied: '&7{0} &7拒絕了相互宣戰。'
+      surrender:
+        sent: '&c在戰爭中投降。支付了 {0} 作為對敵人的賠款。'
+        received: '&7敵人 {0} &7已投降。收到 {1} 作為賠款。'
+      end:
+        won: '&7我們贏得了與敵人 {0} &7的戰爭，得分 &3{1} &7分。 &7他們只有 &3{2} &7分。戰爭持續了 &5{3}&7。'
+        draw: '&7與 {0} &7的戰爭以平局結束，得分 &3{1} &7分。'
+        lost: '&7我們輸掉了與敵人 {0} &7的戰爭，得分 &3{1} &7分。 &7他們有 &3{2} &7分。戰爭持續了 &5{3}&7。'
+    nation:
+      general:
+        created: '&7國家 {0} &7已建立。'
+      member:
+        join: '&7領地 {0} 已加入。'
+        leave: '&7領地 {0} 已離開。'
+      economy:
+        upkeep:
+          warning: '&c無法支付 {0} 的維護費。'
+          paid: '&7已支付維護費： - {0}'
+        taxes:
+          warning: '&c領地 {0} 無法支付稅金。'
+          untrusted: '&c領地 {0} 無法支付稅金。他們已被移除。'
+          received: '&7從各領地收到總計 {0} 的稅金。新餘額： {1}'
+    relation:
+      ally:
+        offer: '&7{0} &7想要與我們結盟。'
+        accepted: '&7我們現在與 {0} &7結盟了。'
+        remove: '&7我們不再與 {0} &7結盟。'
+      enemy:
+        add: '&7我們現在是 {0} &7的敵人。'
+        offer: '&7{0} &7不再想與我們為敵。'
+        accepted: '&7我們不再是 {0} &7的敵人。'
+  combat-logout: '{player} 因為在戰鬥中離開伺服器而死亡 (戰鬥標記)。'
+  wars:
+    object:
+      enemy: '&c敵人'
+      ally: '&a盟友'
+    nametag:
+      enemy: '&c敵人 &8| '
+      ally: '&a盟友 &8| '
+    state:
+      preparation: '&a準備中'
+      fight: '&c戰鬥'
+  command:
+    argument:
+      optional: '&8[&e{arg}&8]'
+      required: '&8<&e{arg}&8>'
+      type:
+        land: 領地
+        land_or_here: 領地 | 這裡
+        nation: 國家
+        cmd: 指令
+        area: 區域
+        player: 玩家
+        name: 名稱
+        tag: 標籤
+        number: 數字
+        confirm: 確認
+        funds: 資金
+        menu: 選單
+        world: 世界
+        args: 參數
+        page: 頁碼
+        database: 資料庫
+        holder: 領地 | 國家
+        plugin: 插件
+        role: 職位
+        flag: 標誌
+        radius: 半徑
+        context: 上下文
+        boolean: true | false
+        flag_or_all: 標誌 | 全部
+        amount: 數量
+        tribute: 貢品
+        y-min: y-min
+        y-max: y-max
+        silent: 靜默
+        sorting: 排序
+        preparation_time: 準備時間
+        category: 分類
+        ally: 盟友
+        enemy: 敵人
+        here: 這裡
+        permission: 權限
+
+help:
+  help:
+    root:
+      header: '[NoPrefix][T]&7&l&m━━&e&l<<<<&7&l&m━[H]&7點擊這裡導航到上一頁。[/H][C]{cmd} {previous}[/C][/T] &2領地指令 &7第 &3{page} &7頁，共 &3{pages} &7頁 [T]&7&l&m━&e&l>>>>&7&l&m━━[H]&7點擊這裡跳轉到下一頁。[/H][C]{cmd} {next}[/C][/T]'
+      footer: |
+        [NoPrefix]
+        &7點擊下方的箭頭進行導航。
+        [T]&7&l&m━━&e&l<<<<&7&l&m━[H]&7點擊這裡導航到上一頁。[/H][C]{cmd} {previous}[/C][/T] &2領地指令 &7第 &3{page} &7頁，共 &3{pages} &7頁 [T]&7&l&m━&e&l>>>>&7&l&m━━[H]&7點擊這裡跳轉到下一頁。[/H][C]{cmd} {next}[/C][/T]
+    sub:
+      unknown: |
+        &c子指令 &4{command} &c不存在。
+          [T]&7✖ 查看指令： &e/{cmd} &8[點擊][H]&7點擊這裡獲取可用指令列表[/H][C]{cmd}[/C][/T]
+      header: '[NoPrefix][T]&7&l&m━━━━━&e&l<<<<&7&l&m━[H]&7點擊這裡導航到上一頁。[/H][C]{cmd} {previous}[/C][/T] &2子指令 &7第 &3{page} &7頁，共 &3{pages} &7頁 [T]&7&l&m━&e&l>>>>&7&l&m━━━━━[H]&7點擊這裡跳轉到下一頁。[/H][C]{cmd} {next}[/C][/T]'
+      footer: |
+        [NoPrefix]
+        &7點擊下方的箭頭進行導航。
+        [T]&7&l&m━━━━━&e&l<<<<&7&l&m━[H]&7點擊這裡導航到上一頁。[/H][C]{cmd} {previous}[/C][/T] &2子指令 &7第 &3{page} &7頁，共 &3{pages} &7頁 [T]&7&l&m━&e&l>>>>&7&l&m━━━━━[H]&7點擊這裡跳轉到下一頁。[/H][C]{cmd} {next}[/C][/T]
+  command:
+    lands:
+      help: '[T]&e{parent} {subcmd} {args} - &7獲取幫助[H]&7點擊執行。[/H][C]{fullcmd}[/C][/T]'
+      edit: '[T]&e{parent} {subcmd} {args} &8- &7進入領地編輯模式[H]&7編輯領地用於 /lands claim 等指令。 &7點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+      confirmtp: '[T]&e{parent} {subcmd} &8- &7確認不安全傳送目的地[H]&7點擊執行。[/H][C]{fullcmd}[/C][/T]'
+      claim:
+        main: '[T]&e{parent} {subcmd} {args} &8- &7佔領區塊[H]&7使用不同的技術進行佔領 &8(&e/selection&7, fill, auto, radius&8)&7。 &7點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+        auto: '[T]&e{parent} {subcmd} &8- &7移動時自動佔領[H]&7這將在移動時佔領你進入的所有區塊。點擊執行。[/H][C]{fullcmd}[/C][/T]'
+        fill: '[T]&e{parent} {subcmd} &8- &7佔領形狀內的區塊[H]&7佔領形狀內的所有區塊以填滿它。點擊執行。[/H][C]{fullcmd}[/C][/T]'
+        radius: '[T]&e{parent} {subcmd} {args} &8- &7佔領半徑範圍[H]&7佔領指定半徑內的所有區塊。點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+      
+      create: '[T]&e{parent} {subcmd} {args} &8- &7建立領地[H]&7點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+      createcamp: '[T]&e{parent} {subcmd} {args} &8- &7建立營地[H]&7點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+      merge: '[T]&e{parent} {subcmd} {args} &8- &7合併領地到當前領地[H]&7點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+      storage: '[T]&e{parent} {subcmd} &8- &7打開領地倉庫[H]&7點擊執行。[/H][C]{fullcmd}[/C][/T]'
+      leave: '[T]&e{parent} {subcmd} {args} &8- &7離開領地或區域[H]&7如果你想離開當前位置的區域，請在指令後附加 "here"。
+        點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+      unclaim:
+        main: '[T]&e{parent} {subcmd} &8- &7取消佔領區塊[H]&7這也支持 &e/lands selection&7。 &7點擊執行。[/H][C]{fullcmd}[/C][/T]'
+        radius: '[T]&e{parent} {subcmd} {args} &8- &7取消佔領半徑範圍[H]&7取消佔領指定半徑內的所有區塊。點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+        auto: '[T]&e{parent} {subcmd} &8- &7移動時自動取消佔領[H]&7這將在移動時取消佔領你進入的所有區塊。點擊執行。[/H][C]{fullcmd}[/C][/T]'
+        all: '[T]&e{parent} {subcmd} &8- &7取消佔領所有區塊[H]&7點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+      delete: '[T]&e{parent} delete {args} &8- &7刪除領地或區域[H]&7點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+      trust: '[T]&e{parent} {subcmd} {args} &8- &7信任玩家[H]&7使用 * 作為區域名稱以信任玩家到整個領地。 &7點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+      untrust: '[T]&e{parent} {subcmd} {args} &8- &7取消信任玩家[H]&7使用 * 作為區域名稱以從整個領地取消信任玩家。 &7點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+      setRole: '[T]&e{parent} {subcmd} {args} &8- &7設置職位[H]&7點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+      accept: '[T]&e{parent} {subcmd} {args} &8- &7接受邀請[H]&7你可以通過執行 /lands invites 查看所有收到的邀請。 &7點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+      deny: '[T]&e{parent} {subcmd} {args} &8- &7拒絕邀請[H]&7點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+      view:
+        main: '[T]&e{parent} {subcmd} {args} &8- &7佔領資訊[H]&7此指令也會可視化附近的領地。 &7點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+        disable: '[T]&e{parent} {subcmd} &8- &7停用可視化[H]&7停用當前的 &e/lands view &7可視化。點擊執行。[/H][C]{fullcmd}[/C][/T]'
+        here: '[T]&e{parent} {subcmd} &8- &7可視化子區域[H]&7可視化你當前所在的子區域。 &7點擊執行。[/H][C]{fullcmd}[/C][/T]'
+        stay: '[T]&e{parent} {subcmd} &8- &7鎖定 Y 軸位置[H]&7可視化將不再跟隨你的高度。 &7點擊執行。[/H][C]{fullcmd}[/C][/T]'
+      
+      menu: '[T]&e{parent} {subcmd} {args} &8- &7打開選單[H]&7點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+      setSpawn: '[T]&e{parent} {subcmd} &8- &7設置領地重生點[H]&7點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+      spawn: '[T]&e{parent} {subcmd} {args} &8- &7傳送到領地[H]&7點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+      wild: '[T]&e{parent} {subcmd} {args} &8- &7傳送到隨機位置[H]&7點擊執行。[/H][C]{fullcmd}[/C][/T]'
+      top: '[T]&e{parent} {subcmd} &8- &7顯示領地排行[H]&7點擊執行。[/H][C]{fullcmd}[/C][/T]'
+      selection:
+        main: '[T]&e{parent} {subcmd} {args} &8- &7選擇模式[H]&7使用此指令，你可以調整子區域的大小或將選擇擴展到無限 Y 軸高度。
+          &7點擊執行。[/H][C]{fullcmd}[/C][/T]'
+        assign: '[T]&e{parent} {subcmd} {args} &8- &7調整子區域大小[H]&7點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+        expand: '[T]&e{parent} {subcmd} &8- &7擴展選擇[H]&7點擊執行。[/H][C]{fullcmd}[/C][/T]'
+      chat: '[T]&e{parent} {subcmd} {args} &8- &7領地聊天[H]&7點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+      rename: '[T]&e{parent} {subcmd} {args} &8- &7重命名領地[H]&7點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+      teleport: '[T]&e{parent} {subcmd} {args} &8- &7傳送到區塊[H]&7點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+      invites: '[T]&e{parent} {subcmd} &8- &7顯示收到的邀請[H]&7點擊執行。[/H][C]{fullcmd}[/C][/T]'
+      info: '[T]&e{parent} {subcmd} {args} &8- &7查看領地資訊[H]&7點擊執行。[/H][C]{fullcmd}[/C][/T]'
+      player: '[T]&e{parent} {subcmd} {args} &8- &7查看玩家資訊[H]&7點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+      map:
+        main: '[T]&e{parent} {subcmd} &8- &7查看地圖[H]&7點擊執行。[/H][C]{fullcmd}[/C][/T]'
+        chat: '[T]&e{parent} {subcmd} &8- &7在聊天中查看地圖[H]&7點擊執行。[/H][C]{fullcmd}[/C][/T]'
+        link: '[T]&e{parent} {subcmd} &8- &7獲取網頁地圖連結[H]&7點擊執行。[/H][C]{fullcmd}[/C][/T]'
+      balance: '[T]&e{parent} {subcmd} {args} &8- &7查詢餘額[H]&7點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+      deposit: '[T]&e{parent} {subcmd} {args} &8- &7存入資金[H]&7點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+      withdraw: '[T]&e{parent} {subcmd} {args} &8- &7取出資金[H]&7點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+      list: '[T]&e{parent} {subcmd} {args} &8- &7列出所有領地[H]&7點擊執行。[/H][C]{fullcmd}[/C][/T]'
+      assign: '[T]&e{parent} {subcmd} {args} &8- &7將選擇分配給區域[H]&7點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+      setowner: '[T]&e{parent} {subcmd} {args} &8- &7轉讓所有權[H]&7點擊
+        複製。[/H][SC]{fullcmd}[/SC][/T]'
+      ban: '[T]&e{parent} {subcmd} {args} &8- &7封禁玩家[H]&7點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+      unban: '[T]&e{parent} {subcmd} {args} &8- &7解封玩家[H]&7點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+      taxes: '[T]&e{parent} {subcmd} &8- &7顯示即將到來的稅款[H]&7點擊
+        執行。[/H][C]{fullcmd}[/C][/T]'
+      upkeep: '[T]&e{parent} {subcmd} &8- &7顯示即將到來的維護費。[H]&7點擊
+        執行。[/H][C]{fullcmd}[/C][/T]'
+      unstuck: '[T]&e{parent} {subcmd} &8- &7傳送出陷阱[H]&7萬一你被困在領地中。 &7點擊執行。[/H][C]{fullcmd}[/C][/T]'
+      claimlist: '[T]&e{parent} {subcmd} {args} &8- &7列出你的領地佔領區[H]&7此
+        指令將顯示你領地所有的 /lands claim 位置。 &7點擊執行。[/H][C]{fullcmd}[/C][/T]'
+      rent:
+        main: '[T]&e{parent} {subcmd} {args} &8- &7管理出租[H]&7管理你當前位置的出租區域。 &7點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+        cancel: '[T]&e{parent} {subcmd} &8- &7取消承租[H]&7取消你當前位置子區域的承租。 &7點擊執行。[/H][C]{fullcmd}[/C][/T]'
+        info: '[T]&e{parent} {subcmd} &8- &7顯示資訊[H]&7顯示關於你當前位置子區域的出租資訊。 &7點擊執行。[/H][C]{fullcmd}[/C][/T]'
+        list: '[T]&e{parent} {subcmd} &8- &7查看所有出租優惠[H]&7查看所有領地的出租優惠。 &7點擊執行。[/H][C]{fullcmd}[/C][/T]'
+        remove:
+          main: '[T]&e{parent} {subcmd} {args} &8- &7管理當前出租[H]&7管理你當前位置的出租區域。 &7點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+          offer: '[T]&e{parent} {subcmd} &8- &7移除優惠[H]&7玩家將無法
+            延長他們的租期。 &7點擊執行。[/H][C]{fullcmd}[/C][/T]'
+          tenant: '[T]&e{parent} {subcmd} &8- &7移除租戶[H]&7通過支付補償金來移除當前
+            租戶。 &7點擊執行。[/H][C]{fullcmd}[/C][/T]'
+      level: '[T]&e{parent} {subcmd} &8- &7查看等級進度[H]&7查看解鎖下一個等級的進度以及當前和下一個等級的福利。
+        &7點擊執行。[/H][C]{fullcmd}[/C][/T]'
+      relations:
+        main: '[T]&e{parent} {subcmd} {args} &8- &7管理關係[H]&7添加領地
+          和國家作為你的盟友或敵人。點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+        allies:
+          main: '[T]&e{parent} {subcmd} {args} &8- &7管理盟友[H]&7添加領地和
+            國家作為你的盟友。點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+          add: '[T]&e{parent} {subcmd} {args} &8- &7添加盟友[H]&7添加領地或國家
+            作為你的盟友。點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+          remove: '[T]&e{parent} {subcmd} {args} &8- &7移除盟友[H]&7結束與
+            盟友的關係。點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+        enemies:
+          main: '[T]&e{parent} {subcmd} {args} &8- &7管理敵人[H]&7添加領地
+            和國家作為你的敵人。點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+          add: '[T]&e{parent} {subcmd} {args} &8- &7添加敵人[H]&7宣告一個領地或
+            國家為敵人。點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+          remove: '[T]&e{parent} {subcmd} {args} &8- &7移除敵人[H]&7發送中立化
+            請求給敵人。點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+      
+      admin:
+        main: '[T]&e{parent} {subcmd} {args} &8- &7管理員指令[H]&7點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+        listperms: '[T]&e{parent} {subcmd} {args} &8- &7列出玩家擁有的權限
+          [H]&7點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+        debug:
+          main: '[T]&e{parent} {subcmd} &8- &7顯示已加載的數據統計[H]&7點擊
+            執行。[/H][C]{fullcmd}[/C][/T]'
+          tasks: '[T]&e{parent} {subcmd} &8- &7任務統計[H]&7點擊執行。[/H][C]{fullcmd}[/C][/T]'
+        reload: '[T]&e{parent} {subcmd} &8- &7重載配置和訊息[H]&7點擊
+          執行。[/H][C]{fullcmd}[/C][/T]'
+        about: '[T]&e{parent} {subcmd} &8- &7顯示關於 Lands 的資訊[H]&7點擊
+          執行。[/H][C]{fullcmd}[/C][/T]'
+        chatspy: '[T]&e{parent} {subcmd} {args} &8- &7監聽聊天[H]&7點擊
+          複製。[/H][SC]{fullcmd}[/SC][/T]'
+        dismiss: '[T]&e{parent} {subcmd} {args} &8- &7忽略通知[H]&7點擊執行。[/H][C]{fullcmd}[/C][/T]'
+        import: '[T]&e{parent} {subcmd} {args} &8- &7從第三方導入領地數據[H]&7點擊
+          複製。[/H][SC]{fullcmd}[/SC][/T]'
+        menu: '[T]&e{parent} {subcmd} {args} &8- &7打開管理員選單[H]&7點擊執行。[/H][C]{fullcmd}[/C][/T]'
+        deleteinactive: '[T]&e{parent} {subcmd} &8- &7刪除不活躍的玩家/領地[H]&7點擊
+          執行。[/H][C]{fullcmd}[/C][/T]'
+        migratedb: '[T]&e{parent} {subcmd} {args} &8- &7遷移資料庫[H]&7點擊
+          複製。[/H][SC]{fullcmd}[/SC][/T]'
+        player:
+          main: '[T]&e{parent} {subcmd} {args} &8- &7特殊玩家管理[H]&7點擊
+            複製。[/H][SC]{fullcmd}[/SC][/T]'
+          menu: '[T]&e{parent} {subcmd} &8- &7打開玩家選單[H]&7點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+          delete: '[T]&e{parent} {subcmd} &8- &7刪除玩家及其領地[H]&7點擊
+            複製。[/H][SC]{fullcmd}[/SC][/T]'
+          give:
+            main: '[T]&e{parent} {subcmd} {args} &8- &7給予玩家[H]&7點擊
+              複製。[/H][SC]{fullcmd}[/SC][/T]'
+            camp: '[T]&e{parent} {subcmd} {args} &8- &7給予營地物品[H]&7點擊
+              複製。[/H][SC]{fullcmd}[/SC][/T]'
+            captureflag: '[T]&e{parent} {subcmd} {args} &8- &7給予佔領旗幟[H]&7點擊
+              複製。[/H][SC]{fullcmd}[/SC][/T]'
+            claimblock: '[T]&e{parent} {subcmd} {args} &8- &7給予佔領方塊[H]&7點擊
+              複製。[/H][SC]{fullcmd}[/SC][/T]'
+            first-join-items: '[T]&e{parent} {subcmd} {args} &8- &7給予啟用的首次
+              加入物品[H]&7點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+            permission: '[T]&e{parent} {subcmd} {args} &8- &7修改數字權限[H]&7點擊
+              複製。[/H][SC]{fullcmd}[/SC][/T]'
+        
+        resetworld: '[T]&e{parent} {subcmd} {args} &8- &7刪除世界中的所有領地數據[H]&7點擊
+          複製。[/H][SC]{fullcmd}[/SC][/T]'
+        hologram:
+          main: '[T]&e{parent} {subcmd} {args} &8- &7管理排行榜全息圖[H]&7點擊
+            複製。[/H][SC]{fullcmd}[/SC][/T]'
+          create: '[T]&e{parent} {subcmd} {args} &8- &7建立全息圖[H]&7點擊
+            複製。[/H][SC]{fullcmd}[/SC][/T]'
+          delete: '[T]&e{parent} {subcmd} &8- &7刪除附近的全息圖[H]&7點擊
+            執行。[/H][C]{fullcmd}[/C][/T]'
+          list: '[T]&e{parent} {subcmd} &8- &7列出全息圖[H]&7點擊執行。[/H][C]{fullcmd}[/C][/T]'
+        land:
+          main: '[T]&e{parent} {subcmd} {args} &8- &7特殊領地管理[H]&7點擊
+            複製。[/H][SC]{fullcmd}[/SC][/T]'
+          setflag: '[T]&e{parent} {subcmd} {args} &8- &7設置標誌狀態[H]&7點擊
+            複製。[/H][SC]{fullcmd}[/SC][/T]'
+          resetflag: '[T]&e{parent} {subcmd} {args} &8- &7重置標誌狀態為 roles.yml[H]&7點擊
+            複製。[/H][SC]{fullcmd}[/SC][/T]'
+          removespawn: '[T]&e{parent} {subcmd} {args} &8- &7移除領地重生點[H]&7點擊
+            複製。[/H][SC]{fullcmd}[/SC][/T]'
+          addrole: '[T]&e{parent} {subcmd} {args} &8- &7添加來自 roles.yml 的自定義職位[H]&7點擊
+            複製。[/H][SC]{fullcmd}[/SC][/T]'
+          menu: '[T]&e{parent} {subcmd} &8- &7打開領地選單[H]&7點擊執行。[/H][C]{fullcmd}[/C][/T]'
+          syncpermissions: '[T]&e{parent} {subcmd} &8- &7同步權限限制[H]&7點擊
+            執行。[/H][C]{fullcmd}[/C][/T]'
+          bank:
+            main: '[T]&e{parent} {subcmd} &8- &7編輯銀行餘額[H]&7點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+            modify: '[T]&e{parent} {subcmd} {args} &8- &7增加 (+) 或減少 (-) 資金[H]&7點擊
+              複製。[/H][SC]{fullcmd}[/SC][/T]'
+            set: '[T]&e{parent} {subcmd} {args} &8- &7設置資金[H]&7點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+          shield:
+            main: '[T]&e{parent} {subcmd} &8- &7編輯護盾時間[H]&7點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+            modify: '[T]&e{parent} {subcmd} {args} &8- &7增加 (+) 或減少 (-) 時間[H]&7點擊
+              複製。[/H][SC]{fullcmd}[/SC][/T]'
+            set: '[T]&e{parent} {subcmd} {args} &8- &7設置時間[H]&7點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+    
+    wars:
+      menu: '[T]&e{parent} {subcmd} {args} &8- &7打開戰爭選單[H]&7點擊執行。[/H][C]{fullcmd}[/C][/T]'
+      deny: '[T]&e{parent} {subcmd} &8- &7拒絕相互宣戰[H]&7點擊
+        執行。[/H][C]{fullcmd}[/C][/T]'
+      spawn: '[T]&e{parent} {subcmd} &8- &7傳送到敵人[H]&7點擊執行。[/H][C]{fullcmd}[/C][/T]'
+      declare: '[T]&e{parent} {subcmd} {args} - &7宣戰[H]&7點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+      list: '[T]&e{parent} {subcmd} - &7查看進行中的戰爭[H]&7點擊執行。[/H][C]{fullcmd}[/C][/T]'
+      info:
+        main: '[T]&e{parent} {subcmd} {args} &8- &7戰爭資訊[H]&7點擊執行。[/H][C]{fullcmd}[/C][/T]'
+        captureflag: '[T]&e{parent} {subcmd} &8- &7查看佔領旗幟配方[H]&7點擊
+          執行。[/H][C]{fullcmd}[/C][/T]'
+      admin:
+        main: '[T]&e{parent} {subcmd} {args} &8- &7特殊戰爭管理[H]&7點擊
+          複製。[/H][SC]{fullcmd}[/SC][/T]'
+        start: '[T]&e{parent} {subcmd} {args} &8- &7開始戰爭[H]&7點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+        end: '[T]&e{parent} {subcmd} {args} &8- &7結束戰爭[H]&7點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+    
+    nations:
+      chat: '[T]&e{parent} {subcmd} {args} &8- &7國家聊天[H]&7點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+      trust: '[T]&e{parent} {subcmd} {args} &8- &7邀請領地[H]&7點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+      untrust: '[T]&e{parent} {subcmd} {args} &8- &7移除領地[H]&7點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+      accept: '[T]&e{parent} {subcmd} {args} &8- &7接受邀請[H]&7點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+      deny: '[T]&e{parent} {subcmd} {args} &8- &7拒絕邀請[H]&7點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+      menu: '[T]&e{parent} {subcmd} {args} &8- &7選單[H]&7點擊執行。[/H][C]{fullcmd}[/C][/T]'
+      create: '[T]&e{parent} {subcmd} {args} &8- &7建立國家[H]&7點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+      delete: '[T]&e{parent} {subcmd} &8- &7刪除國家[H]&7點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+      leave: '[T]&e{parent} {subcmd} &8- &7離開國家[H]&7點擊執行。[/H][C]{fullcmd}[/C][/T]'
+      spawn: '[T]&e{parent} {subcmd} &8- &7首都重生點[H]&7點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+      rename: '[T]&e{parent} {subcmd} &8- &7重命名國家[H]&7點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+      setcapital: '[T]&e{parent} {subcmd} {args} &8- &7設置首都[H]&7點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+      level: '[T]&e{parent} {subcmd} &8- &7查看等級進度[H]&7查看解鎖下一個等級的進度以及當前和下一個等級的福利。
+        &7點擊執行。[/H][C]{fullcmd}[/C][/T]'
+      info: '[T]&e{parent} {subcmd} {args} &8- &7查看國家資訊[H]&7點擊
+        執行。[/H][C]{fullcmd}[/C][/T]'
+      list: '[T]&e{parent} {subcmd} {args} &8- &7列出所有國家[H]&7點擊執行。[/H][C]{fullcmd}[/C][/T]'
+      top: '[T]&e{parent} {subcmd} &8- &7顯示國家排行[H]&7點擊執行。[/H][C]{fullcmd}[/C][/T]'
+      relations:
+        main: '[T]&e{parent} {subcmd} {args} &8- &7管理關係[H]&7添加領地
+          和國家作為你的盟友或敵人。點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+        allies:
+          main: '[T]&e{parent} {subcmd} {args} &8- &7管理盟友[H]&7添加領地和
+            國家作為你的盟友。點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+          add: '[T]&e{parent} {subcmd} {args} &8- &7添加盟友[H]&7添加領地或國家
+            作為你的盟友。點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+          remove: '[T]&e{parent} {subcmd} {args} &8- &7移除盟友[H]&7結束與
+            盟友的關係。點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+        enemies:
+          main: '[T]&e{parent} {subcmd} {args} &8- &7管理敵人[H]&7添加領地
+            和國家作為你的敵人。點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+          add: '[T]&e{parent} {subcmd} {args} &8- &7添加敵人[H]&7宣告一個領地或
+            國家為敵人。點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+          remove: '[T]&e{parent} {subcmd} {args} &8- &7移除敵人[H]&7發送中立化
+            請求給敵人。點擊複製。[/H][SC]{fullcmd}[/SC][/T]'
+
+lands:
+  message:
+    inbox:
+      new:
+        posts: |
+          &7你的領地&2 {land} &7的成員發佈了 {amount} 條新訊息。最新： {latest}
+            [T]&7✖ 查看： &e/{cmd} &8[點擊][H]&7點擊查看[/H][C]{cmd}[/C][/T]
+        general: |
+          &7領地&2 {land} &7有 {amount} 條新的收件箱訊息。最新： {latest}
+            [T]&7✖ 查看： &e/{cmd} &8[點擊][H]&7點擊查看[/H][C]{cmd}[/C][/T]
+    feature-disabled: '&c此功能已被管理員停用。 &8他們需要在配置中啟用 ''{setting}'' 設置，才能讓你使用此功能。'
+    war: '&c你現在不能這樣做。 &7{object} &7目前正在與 {enemy} &7交戰。 &7請在戰爭結束後重試。'
+    combat:
+      tag: '#b#[config]color:purple,style:solid[/config]&7戰鬥標記：&5 {time}'
+    flags:
+      block_place: '&c你不被允許在此放置方塊 (&c區域：&4 {area} &c領地：&4
+        {land}&c)。 &8標誌： {flag}'
+      block_break: '&c你不被允許在此破壞方塊 (&c區域：&4 {area} &c領地：&4
+        {land}&c)。 &8標誌： {flag}'
+      block_ignite: '&c你不被允許在此點燃方塊 (&c區域：&4 {area}
+        &c領地：&4 {land}&c)。 &8標誌： {flag}'
+      interact_general: '&c你不被允許在此互動 (&c區域：&4 {area}
+        &c領地：&4 {land}&c)。 &8標誌： {flag}'
+      interact_door: '&c你不被允許在此開門 (&c區域：&4 {area} &c領地：&4
+        {land}&c)。 &8標誌： {flag}'
+      interact_mechanism: '&c你不被允許在此使用機關 (&c區域：&4
+        {area} &c領地：&4 {land}&c)。 &8標誌： {flag}'
+      interact_container: '&c你不被允許在此打開容器 (&c區域：&4
+        {area} &c領地：&4 {land}&c)。 &8標誌： {flag}'
+      interact_villager: '&c你不被允許在此與村民交易 (&c區域：&4
+        {area} &c領地：&4 {land}&c)。 &8標誌： {flag}'
+      fly: '&c你不被允許在此飛行 (&c區域：&4 {area} &c領地：&4 {land}&c)。
+        &8標誌： {flag}'
+      spawn_teleport: '&c你不被允許傳送到領地&4 {land}&c 的重生點。
+        &7他們可以調整職位設置以允許你傳送到他們的重生點。 &8標誌： {flag}'
+      land_enter: '&c你不被允許進入領地&4 {land}&c 的區域&4 {area}
+        (&c區域：&4 {area} &c領地：&4 {land}&c)。 &7你已被傳送回之前的位置。 &8標誌： {flag}'
+      vehicle_use: '&c你不被允許在此使用載具 (&c區域：&4 {area} &c領地：&4
+        {land}&c)。 &8標誌： {flag}'
+      item_pickup: '&c你不被允許在此丟棄和撿拾物品 (&c區域：&4
+        {area} &c領地：&4 {land}&c)。 &8標誌： {flag}'
+      ender_pearl: '&c你不被允許使用此物品傳送進入領地&4 {land}&c 的區域&6
+        {area}。 &8標誌： {flag}'
+      attack_animal: '&c你不被允許在此攻擊動物 (&c區域：&4 {area}
+        &c領地：&4 {land}&c)。 &8標誌： {flag}'
+      attack_monster: '&c你不被允許在此攻擊怪物 (&c區域：&4 {area}
+        &c領地：&4 {land}&c)。 &7它們也無法攻擊你。 &8標誌： {flag}'
+    rented:
+      edit: '&c你不能在區域&4 {area}&c 被租用或出售時這樣做。
+        &7移除租戶： &e/{cmd}'
+      tenant: '&c你不能編輯區域&4 {area}&c 的租戶&4 {player}&c。 &7移除
+        租戶： &e/{cmd}'
+    noaccess:
+      wilderness: '&c你不被允許在荒野這樣做。 &8標誌： {flag}'
+      area: '&c你不被允許在此區域這樣做 (&c區域：&4 {area} &c領地：&4
+        {land}&c)。 &8標誌： {flag}'
+      banned: '&c你不被允許進入此區域。 &7你已被封禁
+        此區域 &8(&7區域：&6 {area} &7領地：&2 {land}&8)&7。'
+      claimblock: '&c你不擁有此佔領方塊。 &7它屬於&3 {player}&7。'
+      
+      combat:
+        attacker: '&c你不被允許在此攻擊玩家。 &7此區域屬於
+          領地&2 {land}&7。'
+        target: '&c你的目標不被允許在此攻擊玩家。 &7你不能在這裡
+          與他們戰鬥。 &7此區域屬於領地&2 {land}&7。'
+        ally: '&c你不能在荒野攻擊此玩家，因為他是你其中一個領地
+          的成員。 &7可以通過在職位設置中允許 PVP 來在你的領地進行競技場戰鬥。'
+        wilderness: '&c你不能攻擊此玩家，因為他在荒野，
+          而你站在已佔領的領地上。'
+    area:
+      exists: '&c領地&4 {land} &c中已存在名為&4 {area} &c的區域。'
+      max: '&c你的領地&4 {land}&7 已達到&4 {max}&c 個區域的上限，
+        且區域&6 {area}&7 尚未存在。'
+      not-exist: '&c領地&4 {land} &c中不存在區域&4 {area}&c。'
+      default: '&c你不能對領地&4 {land}&c 的預設區域&4 {area} &c執行此操作。'
+    introduction:
+      container-placement: |
+        &c你在荒野放置了一個容器。 &7其他玩家可能可以打開它並拿走物品。
+          [T]&7✖ 保護它： &e/{cmd} &8[點擊][H]&7在此位置佔領領地以保護它。[/H][C]{fullcmd}[/C][/T]
+    event:
+      fly:
+        counter: '#t#&6飛行模式停用中[newline]&7剩餘 &3{sec} &7秒'
+        disabled: '&c你的飛行模式已被停用。 &7你不被允許在此飛行。'
+      elytra:
+        counter: '#t#&6鞘翅停用中[newline]&7剩餘 &3{sec} &7秒'
+        disabled: '&c你的鞘翅滑翔已被停用。 &7你不被允許在此使用鞘翅。'
+      combat_tag:
+        disabled: '&c你的飛行模式已被停用。 &7戰鬥期間不允許飛行。'
+      enter:
+        land: '#t#[config]in:5,stay:40,out:2[/config]&2&l{land}[newline]&3{title}'
+        camp: '#t#[config]in:5,stay:40,out:2[/config]&2&l{land}[newline]&3{title}'
+        admin: '#t#[config]in:5,stay:40,out:2[/config]&2&l{land}[newline]{title}'
+        pvp-warning: '#a#&c你進入了 PVP 區域。'
+        permanent: '#a#&7你目前位於 {object}&7。'
+      leave:
+        land: '#t#[config]in:5,stay:30,out:2[/config]&2&l荒野[newline]&7感受大自然'
+        camp: '#t#[config]in:5,stay:30,out:2[/config]&2&l荒野[newline]&7感受大自然'
+        admin: '#t#[config]in:5,stay:30,out:2[/config]&2&l荒野[newline]&7感受大自然'
+      level:
+        up: '#t#&6{object}[newline]&7升級了： {level}'
+        down: '#t#&6{object}[newline]&7降級為： {level}'
+      inbox: '&e收件箱 &8- {object}&8： {message}'
+    teleportation:
+      already: '&c你不能開始第二次傳送。已有一個傳送
+        正在進行中。 &7請等待它完成。'
+      started: '&7傳送過程已開始。將在&5 {sec} 秒後傳送&7。
+        請勿移動。'
+      cmd: '&c你在傳送時不能使用任何指令。 &7請再等待&5
+        {sec} 秒 &7直到傳送完成。'
+      combat: '&c你不能在戰鬥中傳送。 &7請再等待&5
+        {time} &7且不要攻擊任何人。'
+      progress: '#b#[config]color:purple,style:solid[/config]&7等待&5 {time} &7秒後傳送。'
+      cancelled: '&c你的傳送已被取消。 &7在等待&5 {sec} &7秒傳送時
+        請勿移動。'
+      chunk: '#t#&6已傳送[newline]&7X: {x} Z: {z} 費用：&c {cost}'
+      plugin: '&c傳送已被第三方插件取消。 &7請檢查你的
+        其他插件。 &7這不是 Lands 的問題。'
+      unsafe: |
+        &7傳送已被取消，因為目的地不安全。
+          [T]&2✔ 強制傳送： &e/{cmd} &8[點擊][H]&7你有 {time}&7 來確認此傳送。警告：傳送目的地不安全，可能對你造成危險。[/H][C]{cmd}[/C][/T]
+      corrected: '&7原始傳送目的地不安全。 &7你的最終目的地
+        已修正為安全位置。'
+    claimblock:
+      dropped: '&c一些佔領方塊掉落在地上。 &7你的庫存沒有空間了。'
+      success: '&7你獲得了&3 {blocks} &7個佔領方塊。 &7將它們放置在一個區塊中以佔領它。'
+    capture:
+      dropped: '&c一些佔領旗幟掉落在地上。 &7你的庫存沒有空間了。'
+      success: '&7你獲得了&3 {blocks} &7個佔領旗幟。 &7在戰爭期間將它們放置在敵人領地中以開始佔領一個區域。'
+    camp:
+      dropped: '&c一些營地物品掉落在地上。 &7你的庫存沒有空間了。'
+      success: '&7你獲得了&3 {blocks} &7個營地物品。 &7放置它們以在該位置建立營地。'
+    blacklist:
+      untrusted: '&c你不被允許在這裡使用此指令。 &7你在領地&2 {land} &7的區域&6 {area} &7中不受信任。'
+      general: '&c你不被允許在已佔領的領地中使用此指令。'
+      war: '&c你不被允許在參與戰爭時使用此指令。'
+    auto-action:
+      started:
+        claim: '#t#&6自動佔領[newline]&7繼續行走以佔領區塊'
+        unclaim: '#t#&6自動取消佔領[newline]&7繼續行走以取消佔領區塊'
+      stopped:
+        claim: '#t#&6自動佔領[newline]&c已停止'
+        unclaim: '#t#&6自動取消佔領[newline]&c已停止'
+    role:
+      exists: '&c名為&4 {role} &c的職位已存在。 &7請選擇
+        不同的名稱。'
+      not-exist: '&c領地&4 {land}&c 的區域 &4{area} &c中不存在職位&4 {role}&c。 &7輸入錯誤？'
+      max: '&c你不能為此領地建立更多職位。 &7你已達到&3 {max} &7個職位的上限。[V] 權限： lands.roles.<number>[/V]'
+      player:
+        land: '&c你不能在領地&4 {land}&c 中編輯此玩家。 &7他們的職位&6
+          {role} &7優先級高於或等於你。'
+        area: '&c你不能在此區域編輯此玩家 (&c區域：&4 {area} &c領地：&4
+          {land}&c)。 &7他們的職位&6 {role} &7優先級高於或等於你。'
+      weight:
+        land: '&c你不能編輯領地&4 {land}&c 的職位&4 {role}&c。 &7該職位的
+          優先級高於或等於你。'
+        area: '&c你不能在此區域編輯職位&4 {role}&c (&c區域：&4 {area}
+          &c領地：&4 {land}&c)。 &7該職位的優先級高於或等於你。'
+      delete:
+        role: '&c你不能刪除職位&4 {role}&c。 &7此職位是必需的。'
+        entry: '&c你不能刪除入門職位&4 {role}&c。 &7新玩家需要它。'
+        visitor: '&c你不能刪除非信任職位&4 {role}&c。 &7非信任玩家需要它。'
+    menu-reopen: '#a#&6將在&5 {time}&6後打開上一個選單。'
+    chat-input:
+      general: '&7請在聊天中輸入你的內容。'
+      player: '#t#&6輸入名稱[newline]&7在聊天中輸入玩家名稱[newline]&7輸入
+        "cancel" 以中止。'
+      object: '#t#&6輸入名稱[newline]&7在聊天中輸入領地或國家名稱[newline]&7輸入
+        "cancel" 以中止。'
+      land: '#t#&6輸入名稱[newline]&7在聊天中輸入目標領地名稱[newline]&7輸入
+        "cancel" 以中止。'
+      title: '#t#&6輸入新標題[newline]&7在聊天中輸入此領地的新標題[newline]&7輸入
+        "cancel" 以中止。'
+      rename: '#t#&6輸入新名稱[newline]&7在聊天中輸入[newline]&7不允許包含空格。
+        輸入 "cancel" 以中止。'
+      name: '#t#&6輸入名稱[newline]&7在聊天中輸入[newline]&7輸入 "cancel" 以中止。'
+      text: '#t#&6輸入文字[newline]&7在聊天中輸入[newline]&7輸入 "cancel" 以中止。'
+    block-selection:
+      rental:
+        prompt: '#t#&6選擇一個告示牌[newline]&7在區域&6 {area} 內'
+        sign: '&c選擇的方塊必須是告示牌。'
+        area: '&c選擇的告示牌必須位於領地&4 {land}&c 的區域&4 {area} &c內。'
+  command:
+    menu:
+      invalid: '&c不存在名為&4 {shortcut}&c 的快捷方式。'
+    rent:
+      max-amount: '&c你不能在領地&4 {land}&c 中租用或購買更多區域。 &7你
+        已達到在此領地租用或購買&3 {max} &7個區域的上限。'
+      own: '&c你不能租用/購買你自己的優惠。 &7要移除優惠，請破壞
+        告示牌或 Shift + 點擊全息圖。'
+      edit: '&c你目前無法編輯領地&4 {land}&7 的區域&4 {area}&7，因為
+        它已租/賣給玩家&3 {player}&7。'
+      tenant: '&c你沒有租用當前位置的區域。 &7領地&2 {land} &7的區域&6 {area}
+        &7不是你租用的。'
+      none: '&c你當前位置的領地&4 {land} &c的區域&4 {area} &c
+        未被任何人租用或購買。'
+      status: '&c你當前位置的領地&4 {land} &c的區域&4 {area} &c
+        未設置為出租或出售。'
+      sign: |
+        &7你需要指定告示牌類型 (第 2 行)
+         &8第 1 行：&7 Lands
+         &8第 2 行：&3 rent &7或 &3sell &8[&7區域&8]
+      set:
+        land: '&c你不能將整個領地&4 {land} &c設置為出租。 &7你可以
+          建立子區域來設置出租，或者將其完全出售 (第二行：
+          sell)。'
+        already: '&c你目前不能再次將此區域設置為出租。 &7區域&6
+          {area} &7目前正由&3 {player}&7 租用。它將在&5
+          {time}&7 後過期。'
+        sold: '&c你不能將已出售的區域設置為出租。 &7區域&6
+          {area} &7已被玩家&3 {player}&7 購買。'
+        interval: '&c租用間隔必須短於最大總租用時間。
+          &7提供的值 - 間隔：&5 {interval}&7，最大總時間：&5 {max-time}'
+        success: |
+          &7你已將區域&6 {area} &7設置為出租。租戶將每&5 {time}&7 支付&c {cost}。
+            [T]&8✖ &7移除優惠： &e/{cmd} &8[點擊][H]&7點擊這裡移除出租優惠。[/H][C]{cmd}[/C][/T]
+        invalid: |
+          &7你的行格式無效 (第 {line} 行)
+           &8第 1 行：&7 Lands
+           &8第 2 行：&7 rent &8[&7區域&8]
+           &8第 3 行：&7 TIME maxTime (非必需)
+           &8第 4 行：&7 費用 (例如： 5 = 5)
+        info: |
+          [NoPrefix]
+          &7&m━━━━━━━━━<━&r &5&l出租區域 &7&m━>━━━━━━━━━
+          [T]&8• &7領地：&a {land} &8[點擊][H]&7點擊這裡可視化此區域。[/H][C]lands view here[/C][/T]
+           &8• &7區域：&6 {area}
+           &8• &7費用：&c {cost} &7每 {time}
+           &8• &8最大時間： {max}
+          &7&m━━━━━━━━━<━&r &5&l出租區域 &7&m━>━━━━━━━━━
+      rent:
+        expire: '&c你不能再為區域&4 {area}&c 的租約增加時間。
+          &7領地&2 {land} &7已移除其出租狀態。它將在&5 {time}&7 後過期。'
+        time: '&c你不能再為區域&4 {area}&c 的租約增加時間。 &7領地&2 {land} &7
+          配置的總時間上限為&5 {max}。'
+        add: '&7你為區域&6 {area} &7的租約增加了&5 {add}，花費&c {cost}&7。
+          它將在&5 {time}&7 後過期。'
+        success: |
+          &7你租用了領地&2 {land} &7的區域&6 {area}，花費&c {cost}&7。它將在&5 {time}&7 後過期。
+            &8✖ &7增加更多時間： 點擊告示牌或全息圖
+            [T]&8✖ &7取消租用： &e/{cmd} &8[點擊][H]&7點擊這裡取消你的租用。[/H][C]{cmd}[/C][/T]
+        info: |
+          [NoPrefix]
+          &7&m━━━━━━━━━<━&r &5&l已租用資訊 &7&m━>━━━━━━━━━
+          [T]&8• &7領地：&a {land} &8[點擊][H]&7點擊這裡可視化此區域。[/H][C]lands view here[/C][/T]
+           &8• &7區域：&6 {area}
+           &8• &7租戶： {player}
+           &8• &7剩餘時間：&5 {left}
+           &8• &8租金： {cost} 每 {time}
+          &7&m━━━━━━━━━<━&r &5&l已租用資訊 &7&m━>━━━━━━━━━
+      cancel:
+        success: '&7你取消了區域&6 {area}&7 的租用。你不再擁有
+          此區域的訪問權限。'
+      remove:
+        offer:
+          success:
+            land: '&7領地&2 {land} &7不再能夠被購買。'
+            area: '&7領地&2 {land} &7的區域&6 {area} &7不再能夠被租用
+              或購買。現有租戶將保留直到租期結束。'
+        tenant:
+          confirm: |
+            &c請確認你要支付&4 {cost} &c作為賠償金給租戶&4 {player} &c以移除他們：
+              [T]&2✔ 確認： &e/{cmd} &8[點擊][H]&7點擊這裡確認此操作和付款。[/H][C]{cmd}[/C][/T]
+          success: '&7你移除了領地&2 {land} &7的區域&6 {area} &7的租戶&3 {player}
+            並支付了&c {cost} &7作為賠償金。'
+          target: '&c你已被移除作為領地&4 {land}&c 的區域&4 {area} &4的
+            租戶。 &7他們支付了&c {compensation} &7作為對你的賠償。'
+    sell:
+      sell:
+        rented: '&c你不能出售一個正被玩家租用的區域。 &7區域&6 {area} &7
+          目前正由&3 {player}&7 租用。它將在&5 {time}&7 後過期。'
+        success:
+          area: |
+            &7你將區域&6 {area} &7設置為出售。費用：&c {cost}
+              [T]&8✖ &7移除優惠： &e/{cmd}[H]&7點擊移除此優惠。[/H][C]{cmd}[/C][/T]
+          land: |
+            &7你將整個領地&2 {land} &7設置為出售。費用：&c {cost}
+              [T]&8✖ &7移除優惠： &e/{cmd}[H]&7點擊移除此優惠。[/H][C]{cmd}[/C][/T]
+        invalid: |
+          &7你的行格式無效 (第 {line} 行)
+           &8第 1 行：&7 Lands
+           &8第 2 行：&7 sell &8[&7區域&8]
+           &8第 3 行：&7 費用 (例如： 5 = 5)
+      buy:
+        owner-cooldown: '&c領地所有者每&4 {cooldown}&c 可以更改一次。 &7你
+          必須再等待&5 {time} &7才能購買領地&2 {land}。'
+        success:
+          area: '&7你購買了領地&2 {land} &7的區域&6 {area}，花費&c {cost}&7。'
+          land: '&7你購買了領地&2 {land}，花費&c {cost}&7。'
+        info:
+          area: |
+            [NoPrefix]
+            &7&m━━━━━━━━━<━&r &5&l購買區域 &7&m━>━━━━━━━━━
+            [T]&7領地：&a {land} &8[點擊][H]&7點擊這裡可視化此區域。[/H][C]lands view here[/C][/T]
+             &7區域：&6 {area}
+             &7費用：&c {cost}
+            &7&m━━━━━━━━━<━&r &5&l購買區域 &7&m━>━━━━━━━━━
+          land: |
+            [NoPrefix]
+            &7&m━━━━━━━━━<━&r &5&l購買領地 &7&m━>━━━━━━━━━
+            [T]&7領地：&a {land} &8[點擊][H]&7點擊這裡可視化此領地。[/H][C]lands view[/C][/T]
+            &7費用：&c {cost}
+            &7&m━━━━━━━━━<━&r &5&l購買領地 &7&m━>━━━━━━━━━
+      sold: |
+        [NoPrefix]
+        &7---------<- &5&l區域已售 &7->---------
+        [T]&7領地：&a {land} &8[點擊][H]&7點擊這裡可視化此區域。[/H][C]lands view here[/C][/T]
+         &7區域：&6 {area}
+         &7出售給&3 {player} &7價格為&c {cost}&7。
+        &7---------<- &5&l區域已售 &7->---------
+    general:
+      no-permission: '&c你沒有權限這樣做。 &8你需要權限
+        {permission}。'
+      not-exist: '&c不存在名為&4 {object}&c 的領地或國家。 &7輸入錯誤？'
+      land-not-exist: '&c領地&2 {land} &c不存在。 &7沒有使用此名稱的領地。'
+      area-not-exist: '&c領地&4 {land}&c 中不存在區域&4 {area}。 &7你
+        可以在領地選單的區域部分建立新區域。 &7輸入錯誤？'
+      noaccess:
+        untrusted: '&c你在領地&4 {land}&c 中不被信任。 &7使用 &e/lands menu
+          &7查看你是成員的領地。'
+        land: '&c你不被允許對此領地&4 {land}&c 這樣做。 &8標誌：
+          {flag}'
+        owner: '&c你不被允許對領地&4 {land}&c 這樣做。 &7只有
+          領主可以這樣做。 &7選擇你自己的領地 &8(/&elands edit &8<&eland&8>)
+          &7或建立一個 &8(/&elands create &8<&ename&8>)&7。'
+        area: '&c你不被允許在領地&4 {land}&c 的區域&4 {area} &c中這樣做。'
+        position:
+          flag: '&c你不被允許在你當前位置對領地&4 {land} &c這樣做。 &8標誌： {flag}'
+          untrusted: '&c你不被允許在你當前位置對領地&4 {land} &c
+            這樣做。 &7你在這個領地不被信任。'
+      no-edit-land: '&c你尚未選擇你的編輯領地。 &7使用 &e/lands edit
+        &8<&eland&8> &7來選擇它。'
+      object:
+        name:
+          exist: '&c名稱或標籤&4 {name} &c已被使用。 &7你需要選擇
+            其他的。'
+          same: '&c名稱&4 {name} &c已設置。 &7這與當前設置的
+            名稱相同。'
+        tag:
+          name: '&c標籤不能與名稱&4 {name}&c 相同。'
+          same: '&c標籤&4 {tag} &c已設置。 &7這與當前設置的
+            標籤相同。'
+      swear-word: '&c檢測到髒話。 &7請勿使用不雅語言。詞彙：&c
+        {word}'
+      action:
+        cooldown: '&c你現在不能這樣做。 &7你需要等待&5 {time}&7。'
+        spam: '&c你目前有另一個指令或動作正在處理中。 &7請
+          等待它完成，不要刷指令。 &8動作： {action}'
+      wilderness: '&c你當前的位置沒有被佔領的領地。 &7請先進入
+        你的領地，以便執行此動作。 &7你可以使用 &e/view
+        &7可視化周圍的佔領區。'
+      player-self: '&c你不能對自己這樣做。'
+      banks-disabled: '&7銀行已被管理員停用。 &8他們可以在配置中啟用
+        它。'
+      land-not-trusted: '&c玩家&4 {player} &7不是領地&4 {land}&c 的成員。
+        你需要先使用 &e/lands trust&7 信任他。'
+      area-not-trusted: '&c你不能在這裡這樣做。 &7你在領地&2 {land} &7的區域&6
+        {area} &7中不受信任。'
+      number: '&c你的輸入&4 {input} &c不是數字。 &7參數&3 {argument}
+        &7必須是數字。'
+      none: |
+        &c你不是任何領地的成員。
+          [T]&8✖ &7建立你自己的： &e/{cmd} &8[點擊][H]&7點擊複製。[/H][SC]{cmd}[/SC][/T]
+             &7任何領地都可以使用以下指令邀請你： &e/lands trust
+      name:
+        number: '&c你不被允許在此名稱中使用數字。 &7請僅使用
+          字母。發現數字：&3 {invalid}'
+        reserved: '&c名稱&4 {reserved}&c 已保留作其他用途。 &7請
+          選擇不同的名稱。'
+        character: '&c你不能在名稱中使用無效字符。 &7請僅使用
+          字母和數字。 &7發現無效字符：&3 {invalid}'
+        color: '&c你不被允許在此名稱中使用顏色代碼。 &7請從你的輸入中移除
+          任何顏色代碼。'
+        format: '&c你不被允許在此名稱中使用格式化代碼（如粗體等）。
+          &7請從你的輸入中移除任何格式化代碼。'
+        length: '&c此名稱太長。 &7最大長度為&3 {max} &7個字符
+          &8(&7你的： {input}&8)&7。請提供更短的名稱。'
+        empty: '&c此名稱無效。 &7除顏色代碼外，你需要輸入至少一個字符。'
+      money:
+        fallback: '&7注意：已從你的個人賬戶扣除&c {cost}，
+          因為你的領地&2 {land} &7的銀行中沒有足夠的資金。存入： &e/{cmd}[T]&8[點擊][H]&7點擊這裡存入資金到領地 {land} 的銀行。[/H][SC]{cmd}[/SC][/T]'
+        failure:
+          bank: '&c你在領地銀行中沒有足夠的資金來支付費用。
+            &7存入&c {cost} &7到你的領地銀行： [T]&e/{cmd} &8[點擊][H]&7點擊
+            這裡存入 {cost} 到你的領地銀行。[/H][C]{cmd}[/C][/T]'
+          personal: '&c你沒有足夠的資金支付費用。 &7你需要&c {cost}&7。
+            你的餘額： {balance}'
+      input:
+        confirm: |
+          &7請點擊下方確認此操作 &8(&e/{input}&8)：
+            [T]&2✔ 確認： &e/{fullcmd} &8[點擊][H]&7點擊這裡確認此操作。[/H][C]{fullcmd}[/C][/T]
+        land: '&c領地&4 {input} &c不存在。 &7沒有使用此名稱的領地。'
+        nation: '&c國家&4 {input} &c不存在。 &7沒有使用此名稱的國家。'
+        holder: '&c不存在名為&4 {input}&c 的領地或國家。 &7輸入錯誤？'
+        number: '&c你的輸入&4 {input} &c不是數字。 &7參數 {pos}： {expected}'
+        category: '&c你的輸入&4 {input} &c不是分類。 &7參數 {pos}： {expected}'
+        funds: '&c你的輸入&4 {input} &c不匹配任何貨幣。 &7參數 {pos}：
+          {expected}'
+        player: '&c不存在名為&4 {input}&c 的玩家。 &7輸入錯誤？'
+        offline: '&c目前沒有名為&4 {input} &c的玩家在線。
+          &7輸入錯誤？'
+        world: '&c世界&4 {input} &c不存在。 &7參數 {pos}： {expected}'
+        permission: '&c你的輸入&4 {input} &c不是領地限制權限。 &7參數
+          {pos}： {expected}'
+        world-disabled:
+          general: '&c此功能在此世界已停用。[V] &8世界： {input}[/V]'
+          claiming: '&c你當前所在的世界已停用佔領功能。 &7請先進入
+            一個啟用佔領的世界。[V] &7你需要在配置檔案的 claim-worlds-list 選項中添加它。 &8當前世界： {input}[/V]'
+        time: '&c你的輸入&4 {input} &c不代表時間。 &7參數 {pos}：
+          {expected}。正確範例： 1h'
+    create:
+      land-other: '&c你不被允許在擁有自己的領地的同時成為
+        另一個領地的成員。 &7你需要先離開領地&2 {land}。'
+      max:
+        land: '&c你不能建立更多領地。 &7你已達到&3
+          {max} &7個擁有領地的上限。'
+        camp: '&c你不能建立更多營地。 &7你已達到&3
+          {max} &7個營地的上限。'
+      success:
+        land: |
+          &7成功建立了領地&2 {land}，花費&c {cost}&7。
+          已將領地 {land} &7設置為你未來操作的編輯領地。
+            [T]&7✖ 更改編輯領地： &e/{cmd_edit} &8[點擊][SC]{cmd_edit}[/SC][H]&7領地 {land} 已被設置為你的編輯領地，用於信任玩家等操作。要更改它請執行此指令。點擊複製。[/H][/T]
+            [T]&7✖ 佔領區塊： &e/{cmd_claim} &8[點擊][C]{cmd_claim}[/C][H]&7點擊這裡佔領你所在的區塊。[/H][/T]
+            [T]&7✖ 佔領選擇區域： &e/{cmd_selection} &8[點擊][C]{cmd_selection}[/C][H]&7點擊這裡佔領選擇的區塊。[/H][/T]
+            [T]&7✖ 信任玩家： &e/{cmd_trust} &8[點擊][SC]{cmd_trust}[/SC][H]&7點擊複製。[/H][/T]
+        camp: '&7你在當前位置建立了營地&2 {land}。 &7你支付了&c
+          {cost}&7。營地無法擴展，並將在&5 {time}&7 後過期。'
+      broadcast: '&7領地&2 {land} &7由&3 {player}&7 建立。'
+    rename:
+      success: '&7成功將領地&2 {land}&7 的新名稱設置為&3 {name}。
+        你支付了&c {cost}&7。'
+    edit:
+      success: '&7你進入了領地&2 {land}&7 的編輯模式。接下來的動作，
+        如 &e/lands claim &7或 &e/lands trust&7，將針對此領地執行。'
+    selection:
+      max: '&c你的選擇包含太多區塊。 &7大小：&3 {current} &7你的
+        最大大小是&3 {max} &7個區塊。'
+      too-far: '&c你看著的方塊太遠了。 &7請靠近一點。'
+      world: '&c兩個位置必須在同一個世界中。 &7請在同一個世界中設置位置一
+        和位置二。'
+      pos:
+        warn: '&c警告： &7此區塊屬於另一個管理插件。名稱：&3
+          {plugin}'
+        cancelled: '&c你不能在這裡設置選擇。 &7此區塊屬於另一個
+          管理插件。名稱：&3 {plugin}'
+      area:
+        conflicts: '&c發現&4 {conflicts} &c個衝突，區塊已分配
+          給其他區域。 &7使用 &e/lands selection assign {area} confirm &7來確認
+          覆蓋。衝突屬於這些區域： {areas}'
+      expand:
+        y: '&7將選擇的最低點擴展了&3 {y-min} &7以及最高點
+          擴展了&3 {y-max}&7。'
+        enabled: '&7已將你的選擇從底部擴展到頂部 (最小和最大佔領
+          高度)。'
+        disabled: '&7你的選擇不再從底部擴展到
+          頂部。'
+      status:
+        complete: '#t#&6選擇完成[newline]&7佔領： &e&l/claim &7取消佔領：
+          &e&l/unclaim[newline]&6&l將選擇分配給子區域： &e&l/assign'
+        progress: '#t#&6選擇[newline]&7左： {first} &7右： {second}[newline]&6&l設置
+          角落： &6左鍵/右鍵點擊或丟棄物品 &7&l取消： &7切換工具欄槽位'
+        reminder: |
+          &7選擇完成：可以執行以下動作：
+            [T]&7✖ 佔領： &e/claim &8[點擊][H]&7點擊這裡佔領此選擇區域。[/H][C]lands claim[/C][/T]
+            [T]&7✖ 取消佔領： &e/unclaim &8[點擊][H]&7點擊這裡取消佔領此選擇區域。[/H][C]lands unclaim[/C][/T]
+            [T]&7✖ 子區域： &e/assign &8[點擊][H]&7將此選擇分配給子區域。[/H][SC]lands assign <區域>[/SC][/T]
+        not-complete: '&c你的選擇未完成。 &7請確保兩個
+          位置都已設置。 [T]&7你可以通過執行 &e/lands
+          selection &8[點擊] &7切換選擇模式[H]&7點擊這裡切換選擇模式。[/H][C]lands
+          selection[/C][/T]'
+        disabled: '#t#&6選擇[newline]&c模式已停用'
+    claim:
+      camp: |
+        &c你的營地&4 {land} &c無法擴展。
+          [T]&7✖ 更改領地： &e/lands edit &8<&eland&8> &8[點擊][SC]lands edit[/SC][H]&7點擊複製此指令。[/H][/T]
+      create:
+        auto: |
+          &7自動建立了新領地&2 {land}&7，因為你沒有可以進行佔領的領地。
+            [T]&7✖ 重命名： &e/lands rename &8<&ename&8> &8[點擊][SC]lands rename[/SC][H]&7點擊複製此指令。[/H][/T]
+        force_near: |
+          &7自動建立了新領地&2 {land}&7，因為你之前的領地無法連接到此佔領區。
+            [T]&7✖ 重命名： &e/lands rename &8<&ename&8> &8[點擊][SC]lands rename[/SC][H]&7點擊複製此指令。[/H][/T]
+      region:
+        chunk: '&c你不能在這裡佔領土地。 &7此區塊已屬於另一個
+          區域管理插件： {plugin}'
+        selection: '&c你不能佔領此選擇區域。 &7它包含來自
+          另一個區域管理插件的區域部分： {plugin}'
+      war: '&c你不能在與 {object}&c 交戰時進行佔領。'
+      already: '&c你不能佔領此區塊。 &7它已屬於領地&2 {land}&7。'
+      initial:
+        world: "&c對於領地&4 {land}，&c你只能在最初建立它的世界中
+          進行佔領 &8(&4{world}&8)&c。 &7你可能想為你當前所在的世界 &8(&7{current}&8)&7 建立另一個
+          領地。 \n  [T]&7✖
+          \ 建立： &e/lands create &8<&ename&8> &8[點擊][SC]lands create[/SC][H]&7點擊
+          \ 複製此指令。[/H][/T]\n"
+        server: "&c對於領地&4 {land}，&c你只能在最初建立它的伺服器中
+          進行佔領 &8(&4{server}&8)&c。 &7你可能想為你當前所在的伺服器 &8(&7{current}&8)&7 建立另一個
+          領地。 \n\
+          \  [T]&7✖ 建立： &e/lands create &8<&ename&8> &8[點擊][SC]lands create[/SC][H]&7點擊
+          \ 複製此指令。[/H][/T]\n"
+      chunk-distance:
+        land: '&c這離領地&4 {land}&c 太近了。 &7不屬於國家的領地周圍的
+          最小距離為&3 {distance} 個區塊&7。'
+        nation: '&c這離領地&4 {land}&c 太近了。 &7最小距離為&3
+          {distance} 個區塊&7，因為它們屬於一個國家。'
+      force-near:
+        far-land: '&c你不能佔領此區塊。 &7你的佔領區需要連接
+          到你的領地&2 {land}&7。'
+        parts: '&c你不能佔領此區塊。 &7你的佔領區需要連接
+          到你的領地&2 {land}&7，因為它已達到 &c{max} &7個不相連
+          部分的限制。'
+      success: '&7成功佔領此區塊 &8(&7領地：&2 {land} &7X: {x} Z:
+        {z}&8) &7花費&c {cost}&7。下一次佔領將花費&c {next}&7。'
+      already-claimed: '&c你的選擇中有一個區塊已被佔領
+        且不屬於你的領地 &8(&7X: {x} Z: {z}&8)&c。 &7它屬於領地&2
+        {land}&7。'
+      max-chunk: '&c你不能為此領地再佔領&4 {chunks} &c個區塊。 &7領地&2 {land}
+        &7的上限是&3 {max} &7個區塊。[V] &8權限： lands.chunks.<number>[/V]'
+      selection:
+        success: '&7你成功為你的領地&2 {land}&7 佔領了&3 {chunks} &7個區塊。
+          你支付了&c {cost}&7。'
+      radius:
+        success: '&7你成功為你的領地&2 {land}&7 在你周圍&7
+          {radius} &7個區塊的半徑內佔領了&3 {chunks} &7個區塊。你支付了&c {cost}&7。'
+      fill:
+        none: '&c無法找到形狀。 &7請確保你站在被你的佔領區包圍的
+          未佔領區域中。'
+        success: '&7你成功為你的領地&2 {land} &7佔領了&3 {chunks} &7個區塊
+          以填充你所在的形狀。你支付了&c {cost}&7。'
+    merge:
+      confirm: |
+        &7請確認你要將領地&2 {merge} &7合併到&2 {land}&7 中，費用為 &c{cost}&7：
+          [T]&2✔ 確認： &e/{fullcmd} &8[點擊][H]&7點擊這裡確認此操作。[/H][C]{fullcmd}[/C][/T]
+      same: '&c你不能將領地&4 {merge} &c合併到它自己。 &7請指定不同的
+        領地。'
+      already: '&c你已經請求將領地&4 {merge}&c 合併到你的
+        領地&4 {land}&c。'
+      cost: '&c領地&4 {land}&c 目前無法支付&4 {cost}&c 的合併費用。'
+      max:
+        chunks: '&c你不能將領地&4 {merge} &c合併到&4 {land}&c。 &7他們的總
+          區塊數&3 {chunks} &7超過了你的領地&2 {land}&7 的&3 {max} &7個區塊的上限。'
+      connection: '&c你不能將領地&4 {merge} &c合併到&4 {land}&c。 &7他們的佔領區
+        在世界&3 {world}&7 中沒有連接。'
+      nation: |
+        &c你不能將領地&4 {merge} &c合併到&4 {land}&c。 &7領地&2 {merge} &7是國家&9 {nation}&7 的首都。
+          [T]&7✖ 更改首都： &e/nations setcapital &8<&eland&8>[H]&7點擊這裡更改國家首都。這將允許你合併領地 {merge}。點擊複製。[/H][SC]nations setcapital[/SC][/T]
+      requested: '&7你成功請求&3 {player}&7 將他們的領地&2
+        {merge} &7合併到你的領地&2 {land}&7。他們現在可以回應你的請求。'
+      success: '&7成功將領地&2 {merge}&7 合併到&2 {land}&7，花費&c {cost}&7。'
+    assign:
+      selection: '&c你需要先建立一個選擇。 &7使用 &e/lands selection
+        &7建立一個。然後再試一次。'
+      default: '&c你不能將選擇分配給預設區域。 &7可以在領地的區域選單中刪除
+        區域。'
+      confirm: |
+        &c你的選擇高度較低。 &7子區域與佔領區不同，它們有高度限制，預設情況下不會從底部延伸到頂部。
+          [T] &7✖ 繼續： &e/{cmd_confirm} &8[點擊][H]&7點擊這裡繼續。[/H][C]{cmd_confirm}[/C][/T]
+          [T] &7✖ 完全擴展： &e/{cmd_expand} &8[點擊][H]&7點擊這裡將選擇從佔領區底部擴展到頂部。[/H][C]{cmd_expand}[/C][/T]
+      size: '&c你的選擇太小了。 &7最小尺寸是&3 {min} &7個方塊
+        而你的是&3 {current}&7。'
+      success: '&7你成功調整了領地&2 {land}&7 的區域&6 {area} &7的大小。
+        更改已可視化。'
+      conflict:
+        land: '&c你的選擇與領地&4 {land}&c 衝突。 &7請調整你的
+          選擇。'
+        area: '&c你的選擇與區域&4 {area}&c 衝突。 &7請調整你的
+          選擇。'
+    leave:
+      owner: |
+        &c你不能離開此領地。 &7作為領主，你可以刪除領地或轉讓所有權。
+          [T]&c✘ 刪除 &8[點擊][C]lands delete[/C][H]&7點擊刪除領地&2 {land}&7。[/H][/T]
+          [T]&2✔ 轉讓所有權 &8[點擊][SC]lands setowner [/SC][H]&7點擊複製此指令。[/H][/T]
+      land:
+        untrusted: '&7你在領地&2 {land}&7 的任何區域都不被信任。'
+        success: '&7成功離開整個領地&2 {land}&7。'
+      area:
+        untrusted: '&7你在領地&2 {land}&7 的區域&6 {area} &7中不被信任。'
+        success: '&7成功離開領地&2 {land}&7 的區域&6 {area} &7。'
+      confirm: |
+        &7請點擊下方確認你要離開整個領地&2 {land} &7：
+          [T]&2✔ 確認： &e/{fullcmd} &8[點擊][H]&7點擊這裡確認此操作。[/H][C]{fullcmd}[/C][/T]
+    unclaim:
+      rental: '&c你不能取消佔領此區塊，&7因為它包含已租用或
+        已出售的區域&6 {area}&7。移除租戶&3 {player}&7： &e/{cmd}'
+      split: '&c你不能取消佔領此區塊，因為這會導致你的領地
+        分裂成多個部分。 &7將分裂的部分現在已可視化。'
+      success: '&7成功取消佔領此區塊 &8(&7領地：&2 {land} &7X: {x} Z:
+        {z}&8)&7。你獲得了&c {back} &7退款。'
+      all:
+        success: '&7你成功取消佔領領地&2 {land} &7的所有區塊，
+          並獲得&3 {back} &7退款。'
+        confirm: |
+          &7請確認你要取消佔領領地&2 {land}&7 的所有佔領區：
+            [T]&2✔ 確認： &e/{fullcmd} &8[點擊][H]&7點擊這裡確認此操作。[/H][C]{fullcmd}[/C][/T]
+      selection:
+        empty: '&c你沒有取消佔領任何區塊，因為它們未被佔領或
+          你不被允許取消佔領其中任何一個。'
+        rental: '&c你不能取消佔領此選擇區域，&7因為它包含領地&2 {land}&7 的已租用
+          或已出售區域&6 {area} &7。移除租戶&3 {player}&7：
+          &e/{cmd}'
+        split: '&7你取消佔領了此選擇區域的 {success} / {size} 個區塊，&c但
+          {failed} 個無法取消佔領，因為這會導致你的領地
+          分裂成多個部分 &8(管理員可以在配置中停用此功能)&7。將分裂的部分
+          現在已可視化。你獲得了&c {back} &7退款。'
+        partly: '&7你成功取消佔領了此選擇區域的 {success} / {size} 個區塊。
+          你獲得了&c {back} &7退款。'
+        success: '&7你成功取消佔領了此選擇區域的所有區塊。你獲得了&c
+          {back} &7退款。'
+    delete:
+      area:
+        sub: |
+          &c在你當前位置未找到子區域。 &7如果你想刪除整個領地，請執行以下指令。
+            [T]&7✖ 刪除領地： &e/{cmd} &8[點擊][H]&7刪除整個領地&2 {land}&7。[/H][C]{cmd}[/C][/T]
+        rented: "&c你不能刪除此區域，因為它已被&4 {player}&c 租用或購買。 \n\
+          \  [T]&7✖ 移除租戶： &e/{cmd} &8[點擊][H]&7點擊這裡移除租戶。[/H][C]{cmd}[/C][/T]'\n"
+        success: '&7成功刪除領地&2 {land}&7 的區域&6 {area} &7。'
+      land:
+        confirm: |
+          &7請點擊下方確認刪除領地&2 {land} &7：
+            [T]&2✔ 確認： &e/{fullcmd} &8[點擊][H]&7點擊這裡確認此操作。[/H][C]{fullcmd}[/C][/T]
+        nation: '&c你不能刪除此領地，因為它是國家&4 {nation}&c 的首都。
+          &7你需要先刪除國家： &e/nations delete'
+        broadcast: '&7領地&2 {land} &7已被&3 {player}&7 刪除。'
+        rented: "&c你不能刪除此領地，因為其區域&4 {area} &c已被&4 {player}&c 租用\
+          \ 或購買。 \n  [T]&7✖ &7要移除租戶，請站在該區域內執行\
+          \ &e/{cmd} &8[點擊][H]&7點擊這裡移除\
+          \ 租戶。[/H][C]{cmd}[/C][/T]'\n"
+        success: '&7成功刪除你的領地&2 {land}&7。你從佔領費用
+          和銀行餘額中獲得了&e {back} &7退款。'
+    trust:
+      own-land: '&c玩家&4 {player} &c不能被邀請加入其他領地。 &7他們
+        不被允許在擁有自己的領地的同時成為另一個領地的成員。
+        他們需要先刪除自己的領地&2 {land} &7。'
+      max-lands: '&7玩家&3 {player} &7已達到領地數量的上限。[V] &8權限： lands.lands.<number>[/V]'
+      max-members: '&c無法信任玩家&4 {player} &c加入領地&4 {land}&c。 &7你的
+        領地&2 {land} &7已達到&3 {members} &7名成員的上限。'
+      max: '&c玩家&4 {player} &c不能加入更多領地。 &7他們已達到&3 {max} &7個
+        加入領地的上限。[V] &8權限： lands.lands.<number>[/V]'
+      flag: '&c玩家&4 {player}&c 不想接收任何領地的邀請。
+        &7他們可以在選單中更改此設置，指令 &8/&3{cmd}&7。'
+      server-admin: '&7儘管已啟用邀請，但直接信任此玩家，
+        因為你有伺服器管理權限。 &8權限： {permission}'
+      area:
+        invited: '&c玩家&4 {player} &c已被邀請加入領地&4 {land}&c 的子區域&4 {area}
+          &c。 &7邀請已在&5 {time} &7前發送。'
+        trusted: |
+          &7玩家&3 {player} &7已在領地&2 {land}&7 的子區域&6 {area} &7中被信任。
+            [T]&7✖ 信任到整個領地： &3/{cmd_land} &8[點擊][H]&7點擊這裡將他們信任到整個領地，而不僅僅是這個特定子區域。[/H][C]{cmd_land}[/C][/T]
+        banned: |
+          &c你不能信任玩家&4 {player}&c 加入領地&4 {land}&c 的區域&4 {area}&c。 &7他們已被封禁。
+            [T]&2✔ 解封： &e/{cmd} &8[點擊][H]&7點擊這裡解封此玩家。[/H][C]{cmd}[/C][/T]
+        success: '&7成功邀請玩家&3 {player} &7加入領地&2 {land}&7 的區域&6 {area}
+          &7。他們現在可以接受你的邀請。'
+        target: |
+          [T]&7玩家&3 {player} &7邀請你加入他們領地&2 {land}&7 的區域&6 {area} &7。[H]&7點擊打開你的邀請選單。[/H][C]lands invites[/C][/T] &7稅金：&c {tax}
+            [T]&2✔ 接受： &e/{cmd_accept} &8[點擊][H]&7點擊這裡接受此邀請。[/H][C]{cmd_accept}[/C][/T]
+            [T]&c✘ 拒絕： &e/{cmd_deny} &8[點擊][H]&7點擊這裡拒絕此邀請。[/H][C]{cmd_deny}[/C][/T]
+      land:
+        invited: '&c玩家&4 {player} &c已被邀請加入整個領地&4
+          {land}&c。 &7邀請已在&5 {time} &7前發送。'
+        trusted: '&7玩家&3 {player} &7已在整個領地&2
+          {land}&7 中被信任。'
+        banned: |
+          &c你不能在領地&4 {land}&c 中信任玩家&4 {player}&c。 &7他們在整個領地都被封禁。
+            [T]&2✔ 解封： &e/{cmd} &8[點擊][H]&7點擊這裡從整個領地解封此玩家。[/H][C]{cmd}[/C][/T]
+        success: '&7成功邀請玩家&3 {player} &7加入整個領地&2
+          {land}&7。他們現在可以接受你的邀請。'
+        target: |
+          [T]&7玩家&3 {player} &7邀請你加入他們的領地&2 {land}&7。[H]&7點擊打開你的邀請選單。[/H][C]{cmd_invites}[/C][/T] &7稅金：&c {tax}
+            [T]&2✔ 接受： &e/{cmd_accept} &8[點擊][H]&7點擊這裡接受此邀請。[/H][C]{cmd_accept}[/C][/T]
+            [T]&c✘ 拒絕： &e/{cmd_deny} &8[點擊][H]&7點擊這裡拒絕此邀請。[/H][C]{cmd_deny}[/C][/T]
+    untrust:
+      owner: '&c領主不能被取消信任。 [T]&7可以使用
+        &e/{cmd}&7 設置新領主。 &8[點擊][H]&7點擊這裡複製此指令。[/H][SC]{cmd}[/SC][/T]'
+      area:
+        already: |
+          &7玩家&3 {player} &7在這個特定子區域 &8(&7區域：&6 {area} &7領地：&2 {land}&8) 中不受信任。
+            [T]&7✖ 從整個領地取消信任： &3/{cmd_land} &8[點擊][H]&7點擊這裡從整個領地取消信任他們，而不僅僅是這個特定子區域。[/H][C]{cmd_land}[/C][/T]
+        revoke: '&7成功撤銷了玩家&3 {player} &7在此區域 &8(&7區域：&6 {area} &7領地：&2 {land}&8)&7 的邀請。
+          該玩家未被信任。'
+        success: '&7成功在此區域 &8(&7區域：&6
+          {area} &7領地：&2 {land}&8)&7 取消信任玩家&3 {player} &7。'
+        rental: '&c你不能取消信任區域&4 {area}&c 的租戶&4 {player} &c。
+          &7要移除出租區域，請站在區域上使用 &e/lands rent remove &7。'
+      land:
+        already: '&7玩家&3 {player} &7在領地&2 {land} &7的任何區域都不受信任
+          且未收到任何邀請。'
+        revoke: '&7成功撤銷了玩家&3 {player} &7加入整個領地&2 {land}&7 的邀請。
+          該玩家在任何區域均未被信任。'
+        success: '&7成功在整個領地&2
+          {land}&7 中取消信任玩家&3 {player} &7，除了他們租用/購買的區域。'
+    setrole:
+      cant-set:
+        owner: |
+          &c你不能設置&4 {role} &c職位。 &7如果你想更換整個領地&2 {land}&7 的所有者，請使用以下指令：
+            [T]&7✖ 更改所有者： &e/{cmd} &8[點擊][H]&7點擊設置&3 {player} &7為領地&2 {land}&7 的所有者。[/H][C]{cmd}[/C][/T]
+        ally: '&c你不能設置&4 {role} &c職位。 &7此職位會自動分配
+          給屬於結盟領地或國家的玩家。'
+        nation: '&c你不能設置&4 {role} &c職位。 &7此職位會自動
+          分配給與領地 &2{land}&7 屬於同一國家的玩家。'
+        visitor: |
+          &c你不能設置&4 {role} &c職位。 &7如果你想取消信任此玩家，請使用以下指令：
+            [T]&7✖ 取消信任： &e/{cmd} &8[點擊][H]&7點擊取消信任玩家&3 {player}&7。[/H][C]{cmd}[/C][/T]
+        tenant: '&c你不能設置&4 {role} &c職位。 &7它必須通過
+          出租或出售告示牌獲得： {wiki}'
+      land:
+        untrusted: '&c玩家&4 {player} &c在領地&4 {land}&c 中不受信任。
+          &7請先信任他們。'
+        success: '&7成功為玩家&3 {player} &7在領地&2 {land}&7 中他們被信任的
+          區域設置職位&3 {role} &7。'
+      area:
+        untrusted: '&c玩家&4 {player} &c在領地&4 {land}&c 的區域&4 {area}
+          &c中不受信任。 &7請先信任他們。'
+        success: '&7成功為玩家&3 {player} &7在領地&2 {land}&7 的
+          區域&6 {area} &7設置職位&3 {role} &7。'
+    accept:
+      max: '&c你不能加入更多領地。 &7你已達到&3
+        {max} &7個領地的上限。[V] &8權限： lands.lands.<number>[/V]'
+      not-exist: '&c你沒有來自領地&4 {land} &c的邀請或邀請已過期。
+        &7請檢查你的輸入。'
+      own-land: '&c你不能加入其他領地。 &7你不被允許在擁有自己的
+        領地的同時成為另一個領地的成員。 &7你需要先刪除
+        你自己的領地&2 {land} &7。'
+      max-lands: '&c你不能加入更多領地。 &7你只能擁有&3 {max} &7個領地。[V]
+        &8權限： lands.lands.<number>[/V]'
+      banned: '&c你不能加入領地&4 {land}&c 的區域&4 {area}&7。 &7他們
+        已將你從此區域封禁。'
+      max-members: '&c你目前無法加入領地&4 {land}&c。 &7他們的
+        領地成員已達到&3 {members} &7人的上限。'
+      war: '&c你目前無法加入領地&4 {land}&c，因為它正在
+        與 {object}&c 交戰。 &7請在戰爭結束後重試。'
+      notification: "&7你有&3 {invites} &7個來自其他領地的邀請。 \n\n [T]&7查看\
+        \ 收到的邀請： &e/{cmd} &8[點擊][H]&7查看所有來自其他領地的邀請。[/H][C]{cmd}[/C][/T]\n"
+      area:
+        success: '&7成功接受領地&2 {land} &7對區域&6
+          {area}&7 的邀請。'
+        broadcast: '&2{land} &8| &7玩家&3 {player} &7現在是我們領地區域&6
+          {area} &7的成員。'
+      land:
+        success: '&7成功接受領地&2 {land} &7的邀請，成為
+          整個領地的信任成員。'
+        broadcast: '&2{land} &8| &7玩家&3 {player} &7現在是我們領地的成員。'
+        owner:
+          max: '&c你不能擁有更多領地。 &7你已達到&3 {max}&7 個領地的上限。'
+          success: '&7你接受了來自領地&2 {land}&7 的邀請。你現在是
+            領地&2 {land}&7 的所有者。'
+    setowner:
+      confirm: |
+        &7請確認你要將玩家 {player} 設置為領地&2 {land}&7 的新所有者：
+          [T]&2✔ 確認： &e/{fullcmd} &8[點擊][H]&7點擊這裡確認此操作。[/H][C]{fullcmd}[/C][/T]
+      max:
+        ownlands: '&c玩家&4 {player} &c不被允許擁有更多領地。
+          &7他們已達到&3 {max} &7個擁有領地的上限。'
+        chunks: '&c玩家&4 {player} &c不能擁有此領地。 &7它有&3 {chunks}
+          &7個區塊，超過了他們此領地的&4 {max} &7個區塊上限。'
+      cooldown: '&c所有者每&4 {cooldown}&c 只能更改一次。 &7你必須
+        再等待&5 {time}&7。'
+      success:
+        invited: '&7你成功邀請玩家&3 {player} &7成為
+          領地&2 {land}&7 的新所有者。'
+        set: '&7你成功將玩家&3 {player} &7設置為領地&2
+          {land}&7 的新所有者。'
+        target: |
+          [T]&7玩家&3 {player} &7邀請你成為領地&2 {land}&7 的新所有者。[H]&7點擊打開你的邀請選單。[/H][C]lands invites[/C][/T] &7維護費：&c {upkeep}
+            [T]&2✔ 接受： &e/{cmd_accept} &8[點擊][H]&7點擊這裡接受此邀請。[/H][C]{cmd_accept}[/C][/T]
+            [T]&c✘ 拒絕： &e/{cmd_deny} &8[點擊][H]&7點擊這裡拒絕此邀請。[/H][C]{cmd_deny}[/C][/T]
+    deny:
+      not-exist: '&c你沒有來自領地&4 {land} &c的邀請或邀請已過期。
+        &7輸入錯誤？'
+      success: '&7你成功拒絕了來自領地&2 {land}&7 的邀請。'
+    teleport:
+      chunk-not-claimed: '&c目的地區塊未被佔領 &8(&7X: {x} &7Z:
+        {z}&8)&c。'
+      not-trusted: '&c你不能傳送到此位置。 &7你在
+        領地&2 {land}&7 中不受信任。'
+      success: '&7成功傳送到 X:&3 {x} &7Z:&3 {z} &7已佔領： {claimed}'
+    setspawn:
+      wilderness: '&c你只能在你的領地中設置領地重生點。 &7你需要
+        向上或向下移動進入你的領地&2 {land}&7。'
+      success: '#t#&6重生點已設置[newline]&7費用：&c {cost}'
+    spawn:
+      not-exist: '&c領地&4 {land}&c 未設置重生點。 &7需要有人
+        先通過執行 &e/lands setspawn&7 設置它。'
+      not-allowed: '&c你不被允許傳送到領地&4 {land}&c 的重生點。
+        &7他們需要在職位設置中給你權限才能這樣做。'
+      war: '&c你目前無法傳送到領地&4 {land}&c 的重生點。 &7他們
+        目前正在交戰，戰爭將在&5 {time}&7 後結束。'
+      chunk: '&7領地&2 {land} &7尚未設置領地重生點 &8(&e/lands setspawn&8)。
+        &7已將你傳送到此領地的初始佔領區塊。'
+      success: '&7成功傳送到領地&2 {land} &7的重生點 費用：&c
+        {cost}'
+      area:
+        cooldown: '&c你現在不能傳送到區域重生點。 &7你需要再等待
+          &5{time} &7才能再次傳送到區域。'
+        none: '&c領地&4 {land} &c的區域&4 {area} &c沒有設置重生點。'
+        teleport: '&c你不被允許傳送到此區域。 &7領主
+          可以給你權限這樣做。'
+        enter: '&c你不被允許進入此區域。 &7領主
+          可以給你權限這樣做。'
+        success: '&7成功傳送到領地&2 {land}&7 的區域&6 {area} &7的重生點。'
+    wild:
+      perm: '&c你不被允許在世界&4 {world}&c 使用隨機傳送。
+        &8你缺少此世界的權限 {perm}。'
+      no-location: '&c無法為你找到符合配置中過濾條件的安全位置。 &8請調整你的最大和最小距離設置並設置
+        世界重生點 (/setworldspawn)。'
+      end: '&c隨機傳送不能在終末之界使用。'
+      searching: '#t#&6搜尋中[newline]&7目的地...'
+      success: '&7你被隨機傳送了 &8(&7X: {x} Z: {z}&8)&7。你支付了&c
+        {cost}&7。'
+    deposit:
+      number: '&7你需要指定金額。使用 &e/lands deposit &8<&e金額&8>
+        &7或 &e/lands deposit &8<&e領地&8> <&3金額&8>&7。'
+      partly: '&c只存入了提供的&4 {input}&7 中的&4 {cost} &c，因為
+        領地&2 {land} &7的銀行達到了&3 {max}&7 的餘額上限。'
+      success: '&7你成功將&3 {cost} &7存入領地&2 {land}&7 的銀行。
+        &7銀行新餘額：&3 {bank}'
+    withdraw:
+      number: '&7你需要指定金額。使用 &e/lands withdraw &8<&e金額&8>
+        &7或 &e/lands withdraw &8<&e領地&8> <&3金額&8>&7。'
+      balance: '&c領地&4 {land}&c 的銀行中沒有足夠的錢。 &7只有
+        &3{bank} &7可用。預期：&3 {take}'
+      failed: '&c取出失敗。 &7伺服器可能限制了你可以取出的
+        資金額度。'
+      success: '&7你成功從領地&2 {land}&7 的銀行取出了&3 {cost}。
+        &7銀行新餘額：&3 {bank}'
+    balance: '&7領地&2 {land} &7的餘額是&3 {balance}'
+    ban:
+      area:
+        already: |
+          &7玩家&3 {player} &7已在領地&2 {land}&7 的特定子區域&6 {area} &7中被封禁。
+            [T]&7✖ 從整個領地封禁： &3/{cmd_land} &8[點擊][H]&7點擊這裡從整個領地封禁他們，而不僅僅是這個特定子區域。[/H][C]{cmd_land}[/C][/T]
+        success: '&7成功在領地&2 {land}&7 的區域&6 {area} &7中封禁玩家&3 {player}
+          。他們將無法進入該區域或傳送到重生點
+          （如果位於此區域）。'
+        target: '&c領地&4 {land} &c將你從其內部的區域&4 {area} &c封禁。 &7你將無法
+          進入該區域或傳送到重生點（如果位於此區域）。'
+      land:
+        already: '&7玩家&3 {player} &7已在整個領地&2 {land}&7 中被封禁。'
+        success: '&7成功將玩家&3 {player} &7從整個領地&2
+          {land}&7 封禁。他們將無法進入任何區域或傳送到重生點。'
+        tenant: '&c你不能將玩家&4 {player}&c 從整個領地&4 {land}&c 封禁，
+          因為他們是區域&4 {area}&c 的租戶。 &7移除租戶： &e/{cmd}'
+        target: '&c領地&4 {land} &c將你從整個領地封禁&c。 &7你將無法
+          進入其任何區域或傳送到重生點。'
+    unban:
+      area:
+        success: '&7成功將玩家&3 {player} &7從此區域 &8(&7區域：&6
+          {area} &7領地：&2 {land}&8)&7 解封。'
+      land:
+        success: '&7成功將玩家&3 {player} &7從領地&2 {land}&7 解封。'
+    chat:
+      activated: '&7已啟用領地聊天。在公共聊天中發送訊息以與
+        你的領地聊天。'
+      deactivated: '&7成功停用領地聊天。'
+      none: "&c未找到用於領地聊天的領地。 \n  [T]&7✖ &7停用聊天模式： &e/{cmd}\
+        \ &8[點擊][H]&7點擊這裡停用聊天模式。[/H][C]{cmd}[/C][/T]\n"
+      format:
+        minecraft: '[NoPrefix]&2{land} &8| {role} &7{player_display} &8»&f {message}'
+        discord: '[NoPrefix]&2{land} &8| &9Discord &7{player_display} &8»&f {message}'
+        spy: '[NoPrefix]&8[&cChatSpy&8] &2{land} &8| {role} &7{player_display} &8»&f
+          {message}'
+    view:
+      disabled: '&7你成功停用了當前的可視化。'
+      wilderness: '&7已啟用佔領區可視化。 &7你當前的位置是荒野。'
+      tool: '&7你指向的位置是荒野。 [T]&7佔領它： &e/{cmd}
+        &8[點擊][H]&7點擊佔領你指向的區塊。[/H][C]{fullcmd}[/C][/T]'
+      y-level: '&7當前位置是荒野，但該區塊已被領地&2 {land}
+        &7在不同的 Y 軸高度佔領。'
+      y-lock:
+        enabled: '&c切換 Y 軸鎖定模式： &7領地邊界將不再跟隨
+          你的位置上下移動。'
+        disabled: '&a切換 Y 軸鎖定模式： &7領地邊界將跟隨你的位置
+          上下移動。'
+      info: |
+        [NoPrefix]
+        &7&m━━━━━━━━━<━&r &5&l領地視圖 &7&m━>━━━━━━━━━
+        [T]&8• &7領地： &2{land} &8[點擊][H]&7點擊這裡獲取更多關於此領地的資訊。[/H][C]{cmd}[/C][/T]
+        &8• &7等級： {level}
+        &8• &7國家： {nation}
+        &8• &7區塊 &7X: {x}, Z: {z}, 佔領於 {date}
+        &7&l區域：&6 {area}
+         &8• &7稅金：&c {tax}
+         &8• &7玩家：&7 {players}
+         &8• &7描述：&r {description}
+        &7&m━━━━━━━━━<━&r &5&l領地視圖 &7&m━>━━━━━━━━━
+      area: |
+        [NoPrefix]
+        &7&m━━━━━━━━━<━&r &5&l區域視圖 &7&m━>━━━━━━━━━
+        [T]&8• &7領地： &2{land} &8[點擊][H]&7點擊這裡獲取更多關於此領地的資訊。[/H][C]lands info {land}[/C][/T]
+        &8• &7等級： {level}
+        [T]&7&l區域：&6 {area} &8[點擊][H]&7點擊這裡獲取更多關於此區域的資訊。[/H][C]lands menu here[/C][/T]
+         &8• &7稅金：&c {tax}
+         &8• &7玩家：&7 {players}
+         &8• &7描述：&r {description}
+        &7&m━━━━━━━━━<━&r &5&l區域視圖 &7&m━>━━━━━━━━━
+    map:
+      header: '&7&m━━━━━━━━━━<━&r &2領地地圖 &7&m━>━━━━━━━━━━[newline]'
+      footer: '[newline]&7&m━━━━━━━━━━<━&r &2領地地圖 &7&m━>━━━━━━━━━━'
+      link: '[T]&7Dynmap 連結： &8[點擊][H]&7點擊打開 Dynmap。[/H][URL]{dynmap}[/URL][/T]'
+    unstuck:
+      success: '&7成功傳送到最近的未佔領位置。'
+    taxes:
+      none: '&7你沒有任何即將到來的稅款。'
+      upcoming:
+        header: '[NoPrefix]&7&m━━━━━━━━━<━&r &c即將到來的稅款 &7&m━>━━━━━━━━━'
+        entry: '[NoPrefix]&8- &7{land}： &c{tax}'
+        footer: |
+          [NoPrefix]&7你需要在 &5{next}&7 內支付總計 {total}。
+          &7餘額： {balance}
+          &7&m━━━━━━━━━<━&r &c即將到來的稅款 &7&m━>━━━━━━━━━
+      changes:
+        header: |
+          [NoPrefix]
+          &7&m━━━━━━━━━<━&r &4稅金變更 &7&m━>━━━━━━━━━
+          &c一些領地的稅金已變更：
+        entry: '[NoPrefix]&8- &7{land}： {color}{tax} &8(之前： {previous})'
+        footer: |
+          [NoPrefix]
+          &7支付時間：&5 {next}
+          &7餘額： {balance}
+          &8更多資訊： /lands taxes
+          &7&m━━━━━━━━━<━&r &4稅金變更 &7&m━>━━━━━━━━━
+    upkeep:
+      broadcast:
+        reminder: '&c維護費將在&4 {time}&c 後收取。 &7確保你的領地
+          或國家首都銀行有足夠的錢。'
+        collected: "[NoPrefix][I]&7&m━━━━━━━━━<━&r &c已收取維護費 &7&m━>━━━━━━\
+          ━━━[/I]\n&8• &2領地：&c {lands_upkeep} &7來自&3 {lands} &7個領地 \n   &7總共取消佔領了&3 {chunks} &7個區塊。 [I]&8[資訊&8][H]&7如果領地無法支付維護費，區塊將被取消佔領。[/H][/I]\n&8• &9國家：&c\
+          \ {nations_upkeep} &7來自&3 {nations} &7個國家\n   &7刪除了&3 {nations_deleted}\
+          \ &7個國家。 [I]&8[資訊&8][H]&7如果國家無法支付維護費，將被刪除。[/H][/I]\n[I]&7&m━━━━━━━━━<━&r &c已收取維護費\
+          \ &7&m━>━━━━━━━━━[/I]\n"
+      none: '&7你目前不需要為任何領地支付維護費。'
+      header: '[NoPrefix]&7&m━━━━━━━━━<━&r &c即將到來的維護費 &7&m━>━━━━━━━━━'
+      entry: '[NoPrefix][T]{covered} {land}: {upkeep_form} &8[點擊][C]{cmd}[/C][H]&7點擊
+        這裡存入所需資金。[/H][/T]'
+      footer: |
+        [NoPrefix]&7你的領地需要在 &5{next} &7內支付總計 {total} 以保留所有佔領區或國家成員資格。 &7點擊上方存入資金到你的領地銀行。
+        &7&m━━━━━━━━━<━&r &c即將到來的維護費 &7&m━>━━━━━━━━━
+    relations:
+      self: '&c你不能添加&4 {object} &c作為自己的盟友或敵人。'
+      nation: '&c所有關係由你的領地所屬的國家&4 {nation}&c 管理。'
+      allies:
+        add:
+          max: '&4{object} &c不能擁有更多盟友。 &7它已達到&3 {max} &7個盟友的
+            上限。'
+          already: '&7{target} &7已經是 {object}&7 的盟友。'
+          sent: '&7你在&5 {time}&7 前已經向 {target} 發送了關係請求。'
+          nation: |
+            &c你不能與領地&4 {land}&c 結盟。 &7該領地由國家&9 {nation}&7 管轄。
+              [T]&7✖ 向國家&9 {nation} &7發送結盟請求： &e/{cmd} &8[點擊][H]&7點擊這裡向國家&9 {nation}&7 發送結盟請求。[/H][C]{cmd}[/C][/T]
+          broadcast: '&7{object} &7和 {target} &7現在是盟友了。'
+          success: '&7成功向 {target}&7 發送盟友請求。如果他們接受
+            它，你 &8(&7{object}&8) &7將與他們結盟。'
+        remove:
+          already: '&7{target} &7不是 {object}&7 的盟友。'
+          revoked: '&7你 &8(&7{object}&8) 撤銷了對 {target}&7 的盟友請求。'
+          broadcast: '&7{object} &7和 {target} &7不再結盟。'
+          success: '&7成功將 {target}&7 從你的盟友中移除。你 &8(&7{object}&8)
+            &7不再與他們結盟。'
+      enemies:
+        add:
+          max: '&4{object} &c不能擁有更多敵人。 &7它已達到&3 {max} &7個敵人的
+            上限。'
+          already: '&7{target} &7已經是 {object}&7 的敵人。'
+          revoked: '&7你 &8(&7{object}&8) 撤銷了對 {target}&7 的中立化請求。'
+          nation: |
+            &c你不能宣告領地&4 {land} &c為敵人。 &7該領地由國家&9 {nation}&7 管轄。
+              [T]&7✖ 宣告國家&9 {nation} &7為敵人： &e/{cmd} &8[點擊][H]&7點擊這裡宣告國家&9 {nation} &7為敵人。[/H][C]{cmd}[/C][/T]
+          success: '&7你 &8(&7{object}&8) &7和 {target} &7現在是敵人了。'
+          broadcast: '&7{object} &7和 {target} &7現在是敵人了。'
+        remove:
+          already: '&7{target} &7不是&7 {object}&7 的敵人。'
+          sent: '&7你在&5 {time}&7 前已經向 {target} 發送了中立化請求。'
+          broadcast: '&7{object} &7和 {target} &7不再是敵人。'
+          success: '&7成功向 {target}&7 發送中立化請求。如果
+            他們接受，你 &8(&7{object}&8) &7將不再是敵人。'
+    confirmtp:
+      none: '&c你沒有進行中的傳送。'
+    admin:
+      listperms:
+        header: '[NoPrefix][T]&7----------&e&l<<<<&7-[H]&7點擊這裡導航到
+          上一頁。[/H][C]{cmd} {player} {previous}[/C][/T] &2權限列表 &7第 &3
+          {page} &7頁，共 &3{pages} &7頁 [T]&7-&e&l>>>>&7----------[H]&7點擊這裡跳轉到
+          下一頁。[/H][C]{cmd} {player} {next}[/C][/T]'
+        footer: |
+          [NoPrefix]
+          &c玩家 &4{player} &c擁有這些權限，因為他們或他們的通配符 (perm.*) 權限在你的權限插件中設置了。 &7點擊下方的箭頭進行導航。
+
+           &c紅色 = 通配符權限
+           &e黃色 = 數字權限
+          [T]&7----------&e&l<<<<&7-[H]&7點擊這裡導航到上一頁。[/H][C]{cmd} {player} {previous}[/C][/T] &2權限列表 &7第 &3{page} &7頁，共 &3{pages} &7頁 [T]&7-&e&l>>>>&7----------[H]&7點擊這裡跳轉到下一頁。[/H][C]{cmd} {player} {next}[/C][/T]
+      land:
+        addrole:
+          confirm: |
+            &c執行此指令可能導致領地擁有多個相同的職位。 &7例如新建立的領地已經從 roles.yml 繼承了此職位。此外，多次執行此指令將導致受影響的領地出現職位重複。 &7請確認此操作：
+              [T]&2✔ 確認： &e/{fullcmd} &8[點擊][H]&7點擊這裡確認此操作。[/H][C]{fullcmd}[/C][/T]
+wars:
+  message:
+    noaccess:
+      wilderness: '&c你不被允許在參與戰爭時在荒野這樣做。 &8標誌： {flag}'
+      general: '&c你不被允許在當前對抗領地&4 {land}&c 的戰爭中這樣做。 &8標誌：
+        {flag}'
+      pillage: '&c你不能在沒有足夠防禦者在線時掠奪領地&4 {land}。
+        &7請等待領地&2 {land} &7至少有&3 {defenders} &7名防禦者
+        在線。'
+      allies: '&c在這場戰爭中你只能入侵攻擊者&4 {attacker}&c 和防禦者&4 {defender}&c。
+        &7任何一方的盟友都不能被入侵。'
+    start:
+      broadcast: '&7{attacker} &7與 {defender} &7之間的戰爭已經開始。它將在&5
+        {time}&7 後結束。'
+    end:
+      broadcast:
+        won: '&7{winner}&7 贏得了對 {loser}&7 的戰爭，得分&3 {winner_points}&7
+          對&3 {loser_points}&7 分。戰爭耗時&5 {time}&7。'
+        surrendered:
+          war: '{loser} &7投降了，得分&3 {loser_points}&7 分。戰爭結束
+            他們支付了&c {tribute} &7給敵人 {winner} &8(&3{winner_points}&7
+            分&8)&7。戰爭持續了&5 {time}&7。'
+          preparation: '{loser} &7在戰爭準備期間投降，
+            並支付了&c {tribute} &7給敵人 {winner}&7。'
+        draw: '&7{attacker} &7與 {defender} &7之間的戰爭以平局結束，得分&3
+          {points}&7 分。戰爭耗時&5 {time}&7。'
+    kill:
+      target:
+        attackers: '&7我們的隊友&a {attacker} &7被防禦者&c {defender}&7 殺死。'
+        defenders: '&7我們的隊友&a {defender} &7被攻擊者&c {attacker}&7 殺死。'
+      killer:
+        attackers: '&7我們的隊友&a {attacker} &7殺死了防禦者&c {defender}&7：
+          &a+ {points} 分'
+        defenders: '&7我們的隊友&a {defender} &7殺死了攻擊者&c {attacker}&7：
+          &a+ {points} 分'
+    capture:
+      place:
+        wilderness: '&c你不能在荒野放置佔領旗幟。 &7你需要
+          將其放置在敵人領地內。'
+        overlap: '&c佔領方塊必須放置在信標光束不會
+          與荒野重疊的位置。'
+        region: '&c無法在此放置佔領旗幟。 &7它與另一個佔領旗幟的佔領區域
+          重疊。'
+        outskirts: '&c無法在此放置佔領旗幟。 &7你必須將其放置在領地的
+          外圍。'
+        state: '&c你目前沒有與領地&4 {land} &c交戰，或者戰爭
+          尚未開始。'
+        y: '&c無法在此放置佔領旗幟。 &7它必須放置在高度&3 {min}
+          &7到&3 {max} &7之間。'
+        already: '&c無法在此放置佔領旗幟。 &7此區塊中已放置了
+          一個佔領旗幟。'
+        space: '&c無法在此放置佔領旗幟。 &7此位置沒有足夠的
+          空間。'
+        cooldown: '&c你需要等待&4 {time} &c，你的團隊才能再次放置
+          佔領旗幟。'
+        max: '&c你的團隊已達到&4 {max} &c個同時放置
+          佔領旗幟的上限。'
+        invader: '#t#&a佔領點[newline]&a已放置在敵人領地： {land}, {x},
+          {y}, {z}[newline]&a加入他們以佔領區域。'
+        defender: '#t#&c佔領點[newline]&c已放置在我們的領地： {land}, {x}, {y},
+          {z}[newline]&c前往那裡加入防禦者。'
+      destroy:
+        presense: '&c你目前無法破壞此佔領旗幟。 &7此區域仍有&3
+          {players} &7名敵方玩家。'
+        invader: '#t#&c佔領點[newline]&c在敵人領地 {land} 中已被摧毀'
+        defender: '#t#&a佔領點[newline]&a已從我們的領地 {land} 移除[newline]&2&l+
+          {points} 分'
+        invaders-break: '&c入侵者不被允許破壞他們自己的佔領旗幟。'
+      progress:
+        none:
+          area: '#b#[config]style:solid,color:white[/config]&7佔領暫停 - {progress}%
+            - 沒有團隊擁有多數'
+          broadcast: '#b#[config]style:solid,color:white[/config]&7佔領暫停
+            - {progress}%, x: {x}, y: {y}, z: {z}'
+        invaders:
+          broadcast: '#b#[config]style:solid,color:red[/config]&c敵人正在佔領
+            - {progress}%, {invaders} 入侵者, x: {x}, y: {y}, z: {z}'
+          invaders: '#b#[config]style:solid,color:red[/config]&c我們正在佔領 -
+            {progress}%, {defenders} 防禦者'
+          defenders: '#b#[config]style:solid,color:red[/config]&c敵人正在佔領
+            - {progress}%, {invaders} 入侵者'
+        defenders:
+          broadcast: '#b#[config]style:solid,color:green[/config]&a我們正在反佔領
+            - {progress}%, {invaders} 入侵者, x: {x}, y: {y}, z: {z}'
+          invaders: '#b#[config]style:solid,color:red[/config]&c防禦者正在反佔領
+            - {progress}%, {defenders} 防禦者'
+          defenders: '#b#[config]style:solid,color:green[/config]&a我們正在反佔領
+            - {progress}%, {invaders} 入侵者'
+      online: '#a#&c無法佔領：領地 {land} 至少需要 {min} 名玩家
+        在線。'
+      success:
+        invader: '#t#&a佔領點[newline]&a我們從 {land} 佔領了 {chunks} 個區塊[newline]&2&l+ {points} 分'
+        defender: '#t#&c佔領點[newline]&c敵人佔領了 {land} 的 {chunks} 個區塊'
+  command:
+    general:
+      no-war: '&c{object}&c 沒有任何即將到來或進行中的戰爭。 &7一切
+        都很和平。'
+    declare:
+      confirm: |
+        &7請確認你 &8(&7{attacker}&8) &7要對 {defender} 宣戰：
+          [T]&2✔ 確認： &e/{fullcmd} &8[點擊][H]&7點擊這裡確認此操作。[/H][C]{fullcmd}[/C][/T]
+      not-allowed: '&c你不被允許代表 {object}&c 發動戰爭。 &7需要
+        {object} &7的領袖來做這件事。'
+      member: '&c你不能對 {object}&c 宣戰。 &7你或敵方領袖
+        在共同的領地和/或國家中受到信任。'
+      hours: '&c你只能在以下時間宣戰： {hours} &8(&7當前
+        時間：&5 {current}&7，時區： {timezone}&8)'
+      days: '&c你只能在以下日子宣戰：&5 {days} &8(&7當前
+        日期：&5 {current}&7，時區： {timezone}&8)'
+      enemies: |
+        &c你必須先添加&4 {object} &c為敵人。
+          [T]&7✖ 添加為敵人： &e/{cmd} &8[點擊][H]&7點擊這裡添加 {object} &7為敵人以對其宣戰。[/H][C]{cmd}[/C][/T]
+      ally: |
+        &c你不能對你的盟友 {object}&c 宣戰。
+          [T]&7✖ 管理關係： &e/{cmd} &8[點擊][H]&7點擊這裡管理你的關係。[/H][C]{cmd}[/C][/T]
+      war-shield: '&c你目前不能對 {object}&c 宣戰。 &7他們在接下來的&5 {time}&7 內
+        擁有戰爭護盾。'
+      no-nation: '&c你不能攻擊領地&4 {land}&c。 &7他們必須屬於一個國家
+        才能參與戰爭。'
+      admin: '&c你不能對管理員領地宣戰。'
+      peaceful: '&c此領地已被伺服器管理員標記為和平。 &7它
+        不能參與任何戰爭。'
+      nation: '&c你不能對 {object}&c 宣戰。 &7他們屬於
+        同一個國家&9 {nation}&7。'
+      min-balance:
+        attacker: '&c無法發送此宣言。 &7攻擊者 {object} &7需要
+          至少&c {min} &7的餘額才能發動戰爭。存入資金到
+          你的領地銀行： [T]&e/{cmd} &8[點擊][H]&7點擊這裡存入 {min} 到
+          你的領地銀行。[/H][C]{cmd}[/C][/T]'
+        defender: '&c防禦者 {object} &c的餘額太低。 &7你只能
+          攻擊擁有至少&c {min}&7 餘額的目標。'
+      min-chunks:
+        attacker: '&c無法發送此宣言。 &7攻擊者 {object} &7需要
+          至少&c {min} &7個區塊才能發動戰爭。佔領： [T]{cmd}
+          &8[點擊][H]&7點擊這裡佔領。[/H][C]{cmd}[/C][/T]'
+        defender: '&c防禦者 {object} &c的佔領數量太低。 &7你只能
+          攻擊擁有至少&c {min} &7個區塊的目標。'
+      min-age:
+        attacker: '&c無法發送此宣言。 &7攻擊者 {object} &7需要
+          至少&5 {min} &7的存在時間才能發動戰爭。'
+        defender: '&c防禦者 {object} &c的存在時間太低。 &7你只能
+          攻擊至少存在&5 {min} &7的目標。'
+      online: '&c無法發送此宣言。 &7{object} &7至少需要有一名玩家
+        在線。'
+      broadcast: '&7{attacker} &7已對 {defender}&7 宣戰。戰爭將在&5
+        {time}&7 後開始。'
+      success:
+        normal: '&7你 &8({object}&8) &7成功對 {enemy}&7 宣戰。
+          戰爭將在&5 {time}&7 後開始。'
+        mutual:
+          accepted: '&7你 &8({object}&8) &7接受了對 {enemy}&7 的戰爭。戰爭
+            將在&5 {time}&7 後開始。'
+          sent: '&7你 &8({object}&8) &7向 {enemy}&7 發送了戰爭請求。他們需要
+            接受它，戰爭才能開始。'
+      target: '&7敵人 {attacker} &7已對 {defender} &8(&7你&8)&7 宣戰。
+        戰爭將在&5 {time}&7 後開始。'
+      mutual:
+        success: '&7你 &8({attacker}&8) &7成功向 {defender}&7 發送了宣戰聲明。
+          &7他們現在需要接受或拒絕它，戰爭才能開始。
+          &7如果防禦者在戰爭中投降，他們將需要支付&c {tribute}
+          &7給攻擊者。'
+        target: |
+          &7敵人 {attacker} &7向 {defender} &8(&7你&8)&7 發送了宣戰聲明。 &7如果防禦者在戰爭中投降，他們將需要支付&c {tribute} &7給攻擊者。
+           [T]&2✔ 接受 &8[點擊][H]&7點擊這裡接受宣戰。[/H][C]wars declare {input}[/C][/T]
+           [T]&c✘ 拒絕 &8[點擊][H]&7點擊這裡拒絕宣戰。[/H][C]wars deny[/C][/T]
+      already:
+        attacker: '&c無法加入另一場戰爭。 &7{object} &7當前的戰爭需要
+          先結束。'
+        defender: '&c你目前無法對他們宣戰。 &7目標 {object}
+          &7已經在參與一場戰爭。'
+      min-players:
+        attacker: '&c你不能參與戰爭，因為 {object} &c需要更多受信任的
+          玩家。 &7攻擊者宣戰所需的最低人數為&3 {min}
+          &7名玩家。'
+        defender: '&c你不能對 {object}&c 宣戰，因為他們需要
+          更多受信任的玩家。 &7防禦者接收宣戰所需的最低人數為&3 {min}
+          &7名玩家。'
+    deny:
+      attacker: '&c攻擊者不能拒絕自己的宣戰。 &7只有防禦者
+        可以這樣做。'
+      ongoing: '&c你不能拒絕與 {enemy}&c 正在進行的戰爭。 &7你只能
+        拒絕針對 {object}&7 的宣戰。'
+      success: '&7你成功拒絕了針對 {object} &7的來自敵人 {enemy}&7 的宣戰。'
+    menu:
+      mutual: '&c你現在不能打開戰爭選單。 &7對 {object}
+        &7的宣戰尚未被接受。'
+    spawn:
+      none: '&c敵人 {enemy} &c沒有可以傳送的佔領區。'
+      success: '&7你被傳送到了敵人 {enemy}&7 的邊界附近。'
+    info:
+      war: |
+        &4當前戰爭：
+        &8- &7攻擊者 {attacker}&7：
+             &8• &7佔領： {att_cap}
+             &8• &7擊殺： {att_kills}
+               &3= {att_points} / {towin} &7勝利點數
+               {att_bar}
+        &8- &7防禦者 {defender}&7：
+             &8• &7佔領： {def_cap}
+             &8• &7擊殺： {def_kills}
+               &3= {def_points} / {towin} &7勝利點數
+               {def_bar}
+
+        &7超時：&5 ~{time}
+        [T]&7更多資訊： &e/{cmd} &8[點擊][H]&7點擊這裡打開戰爭選單。[/H][C]{cmd}[/C][/T]
+      declaration:
+        normal: |
+          &4宣戰聲明：
+            &8• &7攻擊者： {attacker}
+            &8• &7防禦者： {defender}
+            &8• &7開始於：
+              &5~{time}
+
+          [T]&7更多資訊： &e/{cmd} &8[點擊][H]&7點擊這裡打開戰爭選單。[/H][C]{cmd}[/C][/T]
+        mutual:
+          defender: |
+            &4宣戰聲明：
+              &8• &7攻擊者： {attacker}
+              &8• &7防禦者： {defender}
+              &8• &7如果你在戰爭中投降：
+                &7賠款：&c {tribute}
+
+            [T]&2✔ 接受： &e/{cmd_accept} &8[點擊][H]&7點擊這裡接受宣戰。[/H][C]{cmd_accept}[/C][/T]
+            [T]&c✘ 拒絕： &e/{cmd_deny} &8[點擊][H]&7點擊這裡拒絕宣戰。[/H][C]{cmd_deny}[/C][/T]
+          attacker: |
+            &4宣戰聲明：
+              &8• &7攻擊者： {attacker}
+              &8• &7防禦者： {defender}
+              &8• &7如果防禦者投降：
+                &7賠款：&c {tribute}
+
+            &c防禦者尚未接受
+            &c聲明。
+nations:
+  message:
+    current-war: '&c你現在不能這樣做。 &7你的國家&9 {nation} &7目前
+      正在交戰。 &7請在戰爭結束後重試。'
+    untrusted: '&c你不是國家&4 {nation}&c 的成員。'
+  command:
+    chat:
+      activated: '&7已啟用國家聊天。在公共聊天中發送訊息以與
+        你的國家聊天。'
+      deactivated: '&7成功停用國家聊天。'
+      none: "&c未找到用於國家聊天的國家。 \n  [T]&7✖ &7停用聊天模式： &e/{cmd}\
+        \ &8[點擊][H]&7點擊這裡停用聊天模式。[/H][C]{cmd}[/C][/T]\n"
+      format:
+        minecraft: '[NoPrefix]&9國家 {nation} &8| &7{player_display} &8»&f {message}'
+        discord: '[NoPrefix]&9國家 {nation} &8| &9Discord &7{player_display} &8»&f
+          {message}'
+        spy: '[NoPrefix]&8[&cChatSpy&8] &9國家 {nation} &8| &7{player_display} &8»&f
+          {message}'
+    general:
+      not-exist: '&c國家&9 {nation} &c不存在。 &7沒有使用此名稱的國家。'
+      no-member: '&c你不是此國家的成員&c。 &7你的領地沒有一個
+        屬於國家&9 {nation}&7。'
+      none: |
+        &c你的領地&4 {land} &c不屬於任何國家。
+
+          &7任何國家都可以邀請你的領地： &e/nations trust
+          [T]&7建立你自己的國家： &e/{cmd} &8[點擊][H]&7點擊複製。[/H][SC]{cmd}[/SC][/T]
+      noaccess: '&c你不被允許對國家&4 {nation}&c 這樣做。 &8標誌：
+        {flag}'
+      not-trusted: '&c領地&4 {land} &c不是你的國家&4 {nation}&c 的成員。'
+    create:
+      camp: |
+        &c你不能使用營地 &8(&4{land}&8) &c作為首都來建立國家。
+          [T]&7✖ 建立領地： &e/{cmd_create} &8[點擊][SC]{cmd_create}[/SC][H]&7建立一個領地。點擊複製。[/H][/T]
+          [T]&7✖ 更改編輯領地： &e/{cmd_edit} &8[點擊][SC]{cmd_edit}[/SC][H]&7使用此指令更改你想作為國家首都的編輯領地。點擊複製。[/H][/T]
+      already: '&c你的領地&4 {land} &c已經是國家&4 {nation}&c 的一部分。
+        &7你的領地需要先執行 &e/nations leave&7 離開它。'
+      war: '&c你不能在領地&4 {land} &c作為首都與&4 {object}&c 交戰時
+        建立國家。 &7請在戰爭結束後重試。'
+      level: '&c你目前無法建立國家。 &7你的領地&2 {land} &7需要
+        至少達到等級&3 {level} &8(&7當前： {current}&8)&7。'
+      success: '&7你成功建立了國家&9 {nation} &7並以領地&2
+        {land} &7作為首都。 [T]&7點擊這裡打開選單。[H]&7打開選單。[/H][C]nations
+        menu[/C][/T]'
+    trust:
+      camp: '&c營地不能成為國家的一部分。 &7領地&2 {land} &7是一個營地。'
+      max-distance: '&c領地&4 {land} &c距離國家&4 {nation}&c 的首都太遠。
+        &7最大：&3 {max} 個方塊&7，實際距離：&3 {distance} 個方塊&7'
+      already: '&c領地&4 {land} &c已經是國家&4 {nation}&c 的一部分。
+        &7他們需要先使用 &e/nations leave&7 離開它。'
+      added: '&7你成功添加了你的領地&2 {land} &7作為你的國家&9
+        {nation}&7 的成員。'
+      success: '&7你成功邀請領地&2 {land} &7加入你的國家&9 {nation}&7。'
+      target: |
+        &7國家&9 {nation} &7邀請你的領地&2 {land} &7加入他們。
+          [T]&2✔ 接受： &e/{cmd_accept} &8[點擊][H]&7點擊這裡接受此邀請。[/H][C]{cmd_accept}[/C][/T]
+          [T]&c✘ 拒絕： &e/{cmd_deny} &8[點擊][H]&7點擊這裡拒絕此邀請。[/H][C]{cmd_deny}[/C][/T]
+    accept:
+      war: '&c你現在不能加入此國家。 &7國家&9 {nation} &7目前
+        正在與 {object}&7 交戰。請在他們的戰爭結束後重試。'
+      none: '&c你的領地&4 {land} &c未收到來自國家&9 {nation}&c 的任何邀請。
+        &7他們可以通過執行 &e/nations trust&7 邀請你的領地。'
+      already: '&c你的領地&4 {land} &c已經是國家&4 {nation}&c 的一部分。 &7你
+        需要先執行 &e/nations leave&7 離開它。'
+      success: '&7你的領地&2 {land} &7現在是國家&9 {nation}&7 的一部分。'
+    deny:
+      success: '&7你成功拒絕了來自國家&9 {nation}&7 的邀請。'
+    untrust:
+      capital: '&c你不能移除此領地。 &7領地&2 {land} &7是國家&9
+        {nation}&7 的首都。'
+      already: '&c領地&4 {land} &c在國家&4 {nation}&c 中不受信任。'
+      success: '&7你成功將領地&2 {land} &7從國家&9 {nation}&7 中移除。'
+    delete:
+      confirm: |
+        &7請點擊下方確認刪除國家&9 {nation} &7：
+          [T]&2✔ 確認： &e/{fullcmd} &8[點擊][H]&7點擊這裡確認此操作。[/H][C]{fullcmd}[/C][/T]
+      war: '&c你目前不能刪除你的國家。 &7國家&9 {nation} &7目前
+        正在與 {object}&7 交戰。請在戰爭結束後重試。'
+      success: '&7成功刪除了此國家 &8(&7國家：&2 {nation}&8)&7。'
+    leave:
+      confirm: |
+        &7請確認你要將領地&2 {land} &7從國家&9 {nation}&7 中移除：
+          [T]&2✔ 確認： &e/{fullcmd} &8[點擊][H]&7點擊這裡確認此操作。[/H][C]{fullcmd}[/C][/T]
+      capital: '&c你的領地&4 {land} &c不能離開國家&4 {nation}&c，因為該
+        領地是此國家的首都。 &7要刪除你的國家，請執行 &e/nations
+        delete&7。'
+      war: '&c你現在不能離開此國家。 &7國家&9 {nation} &7目前
+        正在與 {object}&7 交戰。你的戰爭將在&5 {time}&7 後結束。'
+      success: '&7你的領地&2 {land}&7 成功離開了國家&9 {nation} &7。'
+    rename:
+      success: '&7成功為此國家設置新名稱&3 {name} &8(&7國家：&9
+        {nation}&8)&7。你支付了&c {cost}&7。'
+    setcapital:
+      confirm: |
+        &7請確認你要將領地&2 {land} &7設置為國家&9 {nation}&7 的新首都：
+          [T]&2✔ 確認： &e/{fullcmd} &8[點擊][H]&7點擊這裡確認此操作。[/H][C]{fullcmd}[/C][/T]
+      level: '&c你不能將領地&4 {land} &c設置為國家&4
+        {nation}&c 的新首都。 &7它至少需要達到等級&3 {level} &8(&7當前： {current}&8)&7。'
+      success: '&7成功將領地&2 {land} &7設置為國家&9
+        {nation}&7 的新首都。'
+
+list:
+  swear-words: []
+  hologram:
+    landblock:
+      main:
+      - '&7領地&2 {land}'
+      - '&7訊息：&r {inbox}'
+      - '&7區塊： {chunks} / {chunks_max}'
+      - '&7成員： {members} / {members_max}'
+      - '&7餘額： {balance}'
+      - '&7維護費和稅金於： {upkeep_next}'
+      main_camp:
+      - '&7領地&2 {land}'
+      - '&7訊息：&r {inbox}'
+      - '&7成員： {members} / {members_max}'
+      - '&7過期於：&5 {expiration}'
+    rent:
+    - '&6出租 {area}'
+    - '&c{cost} &7每 &5{time}'
+    - '&7最大時長： {max}'
+    - '&8點擊租用。'
+    sell:
+      area:
+      - '&a購買'
+      - '&7區域： &6{area}'
+      - '&c{cost} &7總計'
+      - '&8點擊購買。'
+      land:
+      - '&a購買'
+      - '&7領地： &2{land}'
+      - '&c{cost} &7總計'
+      - '&8點擊購買。'
+    rented:
+    - '&7區域&6 {area}'
+    - '&7租戶： {player}'
+    - '&5{time} &7剩餘'
+    - '&c{cost} &7每 &5{time}'
+    - '&8Shift + 點擊： 取消'
+    - '&8點擊： 增加時間'
+    sold:
+      area:
+      - '&a已售'
+      - '&7區域： &6{area}'
+      - '&7給： {player}'
+      - '&8Shift + 點擊： 取消'
+      land:
+      - '&a已售'
+      - '&7領地： &2{land}'
+      - '&7給： {player}'
+  sign:
+    top:
+      entry:
+      - '&6&l#{pos} {object}'
+      - '&7屬於 {owner}'
+      - '&7{sorting}：'
+      - '&3{value}'
+      none:
+      - ''
+      - '&c無'
+      - ''
+      - ''
+    rent:
+    - '&6&l出租 {area}'
+    - '&c{cost} &7/'
+    - '&5{time}'
+    - '&8最大： {max}'
+    sell:
+      area:
+      - '&a&l購買 {area}'
+      - '&7方塊： {blocks}'
+      - '&7費用： &c{cost}'
+      - '&8點擊購買。'
+      land:
+      - '&a&l購買領地'
+      - '&2&l{land}'
+      - '&7費用： &c{cost}'
+      - '&8點擊購買。'
+    rented:
+    - '&6&l已租用'
+    - '&7區域： &6{area}'
+    - '&7給： {player}'
+    - '&5{time} &7剩餘'
+    sold:
+      area:
+      - '&7&l已售'
+      - '&7區域： &6{area}'
+      - '&7給： {player}'
+      land:
+      - '&7&l已售'
+      - '&7領地： &2{land}'
+      - '&7給： {player}'

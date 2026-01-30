@@ -1,0 +1,478 @@
+# 在此文件中，您可以編輯/新增預設的領地與國家等級。
+# 請注意，每個配置區塊（等級區塊）的名稱與等級名稱必須是唯一的。
+# 您必須插入有效的 YAML 格式。要驗證您的格式，可以將此文件的內容粘貼到這裡：https://yaml-online-parser.appspot.com
+
+# 預設領地與國家等級。您也可以添加自己的等級。
+# 等級順序為升序（最低等級 -> 最高等級）。
+# 此文件無法透過 /lands reload 重新載入。
+
+general:
+  # 如果啟用，當領地與國家不再滿足當前等級要求時，將不會降級。
+  keep-level: false
+
+land:
+  # 是否啟用領地等級？
+  enabled: true
+  # 在這裡您可以編輯現有或新增等級。
+  levels:
+    1:
+      # 設定等級名稱。
+      title: '墾荒地 (Settlement)'
+      # 這些數值僅在領地不屬於任何國家時生效。
+      # 等級屬性將疊加在領地或國家當前的數值之上。
+      attributes:
+        # chunks 屬性將增加或減少（負值）領地的區塊上限。這意味著領地可以在 /claim 時領取更多（或更少）區塊。
+        chunks:
+          description: '&7{value} 額外領取上限'
+          value: 0
+        members:
+          description: '&7{value} 額外成員上限'
+          value: 0
+        # upkeep 屬性將根據給定數值提高或降低（負值）維護費用。
+        # 如果領地是國家的一部分，此屬性將不生效。
+        upkeep:
+          description: '&7{value}% 維護費用'
+          # 增加或減少是以百分比計算。因此，將此值設定為 5 將使總維護費用增加 5%（不是按區塊計算）。
+          value: 0
+    2:
+      title: '村莊 (Village)'
+      requirements:
+        # 分配此等級所需的成員數。
+        members:
+          required: 4
+          title: '信任 {req} 位玩家'
+          description:
+            - '&7在此領地中信任 {req} 位玩家。'
+            - '&7指令: &e/lands trust'
+        # 分配此等級所需的區塊數。
+        chunks:
+          required: 0
+          title: '領取 {req} 個區塊'
+          description:
+            - '&7為此領地領取 {req} 個區塊。'
+            - '&7指令: &e/claim'
+        # 分配此等級所需的銀行餘額 (/lands balance)。
+        balance:
+          required: 7500
+          title: '銀行餘額 ${req}'
+          description:
+            - '&7在領地銀行中存入 ${req}。'
+            - '&7指令: &e/lands deposit'
+        # 插件：https://www.spigotmc.org/resources/67627
+        betterfarming:
+          farms:
+            required: 1
+            title: '{req} 個可升級農場'
+            description:
+              - '&7在您的領地中擁有 {req} 個可升級農場。'
+              - '&7指令: &e/farm get'
+        # 插件：https://www.spigotmc.org/resources/69201
+        upgradeablehoppers:
+          hoppers:
+            required: 5
+            title: '{req} 個可升級漏斗'
+            description:
+              - '&7在您的領地中擁有 {req} 個可升級漏斗。'
+              - '&7指令: &e/hopper get'
+        # 插件：https://www.spigotmc.org/resources/77717
+        upgradeablespawners:
+          spawners:
+            required: 3
+            title: '{req} 個可升級生怪磚'
+            description:
+              - '&7在您的領地中擁有 {req} 個可升級生怪磚。'
+              - '&7指令: &e/spawner get'
+      attributes:
+        chunks:
+          description: '&7{value} 額外領取上限'
+          value: 1
+        members:
+          description: '&7{value} 額外成員上限'
+          value: 1
+        upkeep:
+          description: '&7{value}% 維護費用'
+          value: 5
+      # 如果領地達到此等級，或從下一等級降級到此等級，則執行後台指令。
+      # 可用佔位符：
+      # {level}: 等級名稱
+      # {land}: 領地的參數名稱 = 不含空格。
+      # {land_name}: 領地名稱，可能包含空格。
+      # {owner}: 領地所有者的玩家名稱。
+      # {member}: 領地成員的玩家名稱。
+      # 如果指令包含 {member} 佔位符，則會針對領地中受信任的每位玩家執行該指令。
+      commands:
+        # 當領地達到此等級時。
+        reached: [ ]
+        # 當領地從上一級降級到此級時。
+        down: [ ]
+    3:
+      title: '城鎮 (Town)'
+      requirements:
+        members:
+          required: 8
+          title: '信任 {req} 位玩家'
+          description:
+            - '&7在此領地中信任 {req} 位玩家。'
+            - '&7指令: &e/lands trust'
+        chunks:
+          required: 0
+          title: '領取 {req} 個區塊'
+          description:
+            - '&7為此領地領取 {req} 個區塊。'
+            - '&7指令: &e/claim'
+        balance:
+          required: 17000
+          title: '銀行餘額 ${req}'
+          description:
+            - '&7在領地銀行中存入 ${req}。'
+            - '&7指令: &e/lands deposit'
+        betterfarming:
+          farms:
+            required: 3
+            title: '{req} 個可升級農場'
+            description:
+              - '&7在您的領地中擁有 {req} 個可升級農場。'
+              - '&7指令: &e/farm get'
+        upgradeablehoppers:
+          hoppers:
+            required: 8
+            title: '{req} 個可升級漏斗'
+            description:
+              - '&7在您的領地中擁有 {req} 個可升級漏斗。'
+              - '&7指令: &e/hopper get'
+        upgradeablespawners:
+          spawners:
+            required: 3
+            title: '{req} 個可升級生怪磚'
+            description:
+              - '&7在您的領地中擁有 {req} 個可升級生怪磚。'
+              - '&7指令: &e/spawner get'
+      attributes:
+        chunks:
+          description: '&7{value} 額外領取上限'
+          value: 2
+        members:
+          description: '&7{value} 額外成員上限'
+          value: 2
+        upkeep:
+          description: '&7{value}% 維護費用'
+          value: 10
+      commands:
+        reached: [ ]
+        down: [ ]
+    4:
+      title: '省邦 (Province)'
+      requirements:
+        members:
+          required: 14
+          title: '信任 {req} 位玩家'
+          description:
+            - '&7在此領地中信任 {req} 位玩家。'
+            - '&7指令: &e/lands trust'
+        chunks:
+          required: 0
+          title: '領取 {req} 個區塊'
+          description:
+            - '&7為此領地領取 {req} 個區塊。'
+            - '&7指令: &e/claim'
+        balance:
+          required: 30000
+          title: '銀行餘額 ${req}'
+          description:
+            - '&7在領地銀行中存入 ${req}。'
+            - '&7指令: &e/lands deposit'
+        betterfarming:
+          farms:
+            required: 5
+            title: '{req} 個可升級農場'
+            description:
+              - '&7在您的領地中擁有 {req} 個可升級農場。'
+              - '&7指令: &e/farm get'
+        upgradeablehoppers:
+          hoppers:
+            required: 15
+            title: '{req} 個可升級漏斗'
+            description:
+              - '&7在您的領地中擁有 {req} 個可升級漏斗。'
+              - '&7指令: &e/hopper get'
+        upgradeablespawners:
+          spawners:
+            required: 5
+            title: '{req} 個可升級生怪磚'
+            description:
+              - '&7在您的領地中擁有 {req} 個可升級生怪磚。'
+              - '&7指令: &e/spawner get'
+      attributes:
+        chunks:
+          description: '&7{value} 額外領取上限'
+          value: 4
+        members:
+          description: '&7{value} 額外成員上限'
+          value: 3
+        upkeep:
+          description: '&7{value}% 維護費用'
+          value: 25
+      commands:
+        reached: [ ]
+        down: [ ]
+    5:
+      title: '領土 (Land)'
+      requirements:
+        members:
+          required: 24
+          title: '信任 {req} 位玩家'
+          description:
+            - '&7在此領地中信任 {req} 位玩家。'
+            - '&7指令: &e/lands trust'
+        chunks:
+          required: 0
+          title: '領取 {req} 個區塊'
+          description:
+            - '&7為此領地領取 {req} 個區塊。'
+            - '&7指令: &e/claim'
+        balance:
+          required: 55000
+          title: '銀行餘額 ${req}'
+          description:
+            - '&7在領地銀行中存入 ${req}。'
+            - '&7指令: &e/lands deposit'
+        betterfarming:
+          farms:
+            required: 6
+            title: '{req} 個可升級農場'
+            description:
+              - '&7在您的領地中擁有 {req} 個可升級農場。'
+              - '&7指令: &e/farm get'
+        upgradeablehoppers:
+          hoppers:
+            required: 25
+            title: '{req} 個可升級漏斗'
+            description:
+              - '&7在您的領地中擁有 {req} 個可升級漏斗。'
+              - '&7指令: &e/hopper get'
+        upgradeablespawners:
+          spawners:
+            required: 6
+            title: '{req} 個可升級生怪磚'
+            description:
+              - '&7在您的領地中擁有 {req} 個可升級生怪磚。'
+              - '&7指令: &e/spawner get'
+      attributes:
+        chunks:
+          description: '&7{value} 額外領取上限'
+          value: 8
+        members:
+          description: '&7{value} 額外成員上限'
+          value: 4
+        upkeep:
+          description: '&7{value}% 維護費用'
+          value: 30
+      commands:
+        reached: [ ]
+        down: [ ]
+
+
+nation:
+  # 是否啟用國家等級？
+  enabled: true
+  # 在這裡您可以編輯現有或新增國家等級。
+  levels:
+    1:
+      # 設定等級名稱。
+      title: '聯邦 (Federation)'
+      # 對於初始等級，沒有設定屬性。但如果您修改數值選項，仍然可以添加它們。
+      # 等級屬性將疊加在領地或國家當前的數值之上。
+      attributes:
+        chunks:
+          description: '&7{value} 額外領取上限'
+          value: 0
+        lands:
+          description: '&7{value} 額外領地數'
+          value: 0
+        upkeep:
+          description: '&7{value}% 維護費用'
+          value: 0
+        effects:
+          description: '&a+ 解鎖效果: {value}'
+          value: [ ]
+        effects_amount:
+          description: '&a+ 可同時激活 {value} 個效果'
+          value: 0
+    2:
+      title: '國家 (Nation)'
+      requirements:
+        # 國家中所需的最小獨立領地數量。
+        # 這不包括首都領地。
+        lands:
+          required: 3
+          title: '{req} 個領地'
+          description:
+            - '&7邀請 {req} 個領地加入您的國家'
+            - '&7並讓他們接受邀請。'
+            - '&7指令: &e/nation trust'
+        # 分配此等級所需的總成員數（總獨立玩家）。
+        members:
+          required: 32
+          title: '{req} 位獨立玩家'
+          description:
+            - '&7總共擁有 {req} 位受信任的玩家。'
+            - '&7指令: &e/lands trust'
+        # 分配此等級所需的總區塊數。
+        chunks:
+          required: 0
+          title: '領取 {req} 個區塊'
+          description:
+            - '&7總共擁有 {req} 個區塊。'
+            - '&7指令: &e/claim'
+        # 分配此等級所需的總餘額（所有領地的餘額總和）。
+        balance:
+          required: 100000
+          title: '總銀行餘額 ${req}'
+          description:
+            - '&7在所有領地中總共存入 ${req}。'
+            - '&7指令: &e/lands deposit'
+        betterfarming:
+          farms:
+            required: 9
+            title: '{req} 個可升級農場'
+            description:
+              - '&7在您的領地中擁有 {req} 個可升級農場。'
+              - '&7指令: &e/farm get'
+        upgradeablehoppers:
+          hoppers:
+            required: 24
+            title: '{req} 個可升級漏斗'
+            description:
+              - '&7在您的領地中擁有 {req} 個可升級漏斗。'
+              - '&7指令: &e/hopper get'
+        upgradeablespawners:
+          spawners:
+            required: 9
+            title: '{req} 個可升級生怪磚'
+            description:
+              - '&7在您的領地中擁有 {req} 個可升級生怪磚。'
+              - '&7指令: &e/spawner get'
+      attributes:
+        # 給予國家的每個領地 x 數量的額外區塊。
+        chunks:
+          description: '&7{value} 額外領取上限'
+          value: 20
+        lands:
+          description: '&7{value} 額外領地上限'
+          value: 1
+        # 修改維護費用的百分比。這也支持負值。
+        # 國家向伺服器支付維護費。
+        upkeep:
+          description: '&7{value}% 維護費用'
+          value: 20
+        # 允許國家在其國家中激活特定數量的效果。效果可以透過等級提升來解鎖。
+        effects:
+          description: '&a+ 解鎖效果: {value}'
+          # 配置此等級解鎖的效果列表。有效效果：https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionEffectType.html
+          # 格式: EFFECT:AMPLIFIER
+          # AMPLIFIER 是效果強度（等級）。例如: JUMP:2 -> 跳躍提升 II
+          value:
+            - JUMP
+            - SPEED
+            - FAST_DIGGING
+            - DOLPHINS_GRACE
+        # 修改可以同時激活的效果數量。
+        effects_amount:
+          description: '&a+ 可同時激活 {value} 個效果'
+          value: 1
+      # 如果國家達到此等級，或從下一等級降級到此等級，則執行後台指令。
+      # 可用佔位符：
+      # {level}: 等級名稱
+      # {nation}: 國家名稱
+      # {owner}: 國家所有者的玩家名稱。
+      # {land}: 屬於國家一部分的領地參數名稱。不含空格。
+      # {land_name}: 屬於國家一部分的領地名稱。可能包含空格。
+      # 如果指令包含 {land} 佔位符，則會針對國家的每個領地執行該指令。
+      commands:
+        reached: [ ]
+        down: [ ]
+    3:
+      title: '帝國 (Empire)'
+      requirements:
+        lands:
+          required: 6
+          title: '{req} 個領地'
+          description:
+            - '&7邀請 {req} 個領地加入您的國家'
+            - '&7並讓他們接受邀請。'
+            - '&7指令: &e/nations trust'
+        members:
+          required: 64
+          title: '{req} 位獨立玩家'
+          description:
+            - '&7總共擁有 {req} 位受信任的玩家。'
+            - '&7指令: &e/lands trust'
+        chunks:
+          required: 0
+          title: '領取 {req} 個區塊'
+          description:
+            - '&7總共擁有 {req} 個區塊。'
+            - '&7指令: &e/claim'
+        balance:
+          required: 250000
+          title: '總銀行餘額 ${req}'
+          description:
+            - '&7在所有領地中總共存入 ${req}。'
+            - '&7指令: &e/lands deposit'
+        betterfarming:
+          farms:
+            required: 18
+            title: '{req} 個可升級農場'
+            description:
+              - '&7在您的領地中擁有 {req} 個可升級農場。'
+              - '&7指令: &e/farm get'
+        upgradeablehoppers:
+          hoppers:
+            required: 30
+            title: '{req} 個可升級漏斗'
+            description:
+              - '&7在您的領地中擁有 {req} 個可升級漏斗。'
+              - '&7指令: &e/hopper get'
+        upgradeablespawners:
+          spawners:
+            required: 18
+            title: '{req} 個可升級生怪磚'
+            description:
+              - '&7在您的領地中擁有 {req} 個可升級生怪磚。'
+              - '&7指令: &e/spawner get'
+      attributes:
+        chunks:
+          description: '&7{value} 額外領取上限'
+          value: 35
+        lands:
+          description: '&7{value} 額外領地上限'
+          value: 3
+        upkeep:
+          description: '&7{value}% 維護費用'
+          value: 35
+        effects:
+          description: '&a+ 解鎖效果: {value}'
+          value:
+            - JUMP:2
+            - SPEED:2
+            - FAST_DIGGING:2
+            - DOLPHINS_GRACE:2
+            - ABSORPTION
+            - NIGHT_VISION
+            - LUCK
+            - INCREASE_DAMAGE
+            - HEALTH_BOOST
+        effects_amount:
+          description: '&a+ 可同時激活 {value} 個效果'
+          value: 3
+      commands:
+        reached: [ ]
+        down: [ ]
+
+
+# 您可以透過將音效設定為 '' 來禁用它們
+sound:
+  # 領地或國家升級時對每位玩家播放。
+  up: 'block.bell.use'
+  # 領地或國家降級時對每位玩家播放。
+  down: 'block.anvil.destroy'
